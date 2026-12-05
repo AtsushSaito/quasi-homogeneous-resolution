@@ -9,7 +9,9 @@ Rules for this file (see docs/HANDOFF.md):
 
 STATUS 2026-12-06: drafted by an AI assistant, NOT yet compiled, NOT yet reviewed by a human.
 -/
-import Mathlib
+import Mathlib.GroupTheory.OrderOfElement
+import Mathlib.Algebra.GCDMonoid.Finset
+import Mathlib.Data.ZMod.Basic
 
 namespace QHKernels.Spec
 
