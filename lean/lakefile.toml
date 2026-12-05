@@ -1,0 +1,10 @@
+name = "QHKernels"
+defaultTargets = ["QHKernels"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+# After the first successful build, pin `rev` to the commit recorded in lake-manifest.json.
+
+[[lean_lib]]
+name = "QHKernels"
