@@ -1,0 +1,9 @@
+# One line per proved statement:  <theorem name>  <Spec proposition>
+# verify.sh checks, for each line, that the theorem has exactly that type and uses only standard axioms.
+# Agents may ADD lines for newly proved statements; they may not remove or weaken existing lines.
+QHKernels.k1 QHKernels.Spec.K1
+QHKernels.k2 QHKernels.Spec.K2
+QHKernels.k3 QHKernels.Spec.K3
+QHKernels.k4 QHKernels.Spec.K4
+QHKernels.k5 QHKernels.Spec.K5
+QHKernels.k6 QHKernels.Spec.K6
