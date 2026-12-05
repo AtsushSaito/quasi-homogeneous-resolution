@@ -30,3 +30,12 @@ Human decisions needed (agents stop and ask; they do not decide):
 1. Every change to a reviewed spec/definition file, and every new line in spec.lock.
 2. The choice in P3 (algebraic space vs scheme version of M).
 3. Whether a definition is upstreamed to Mathlib or kept local.
+
+## Extensions beyond the quasi-homogeneous case (tasks tagged `ext`)
+
+* **M′ (semi-quasi-homogeneous)**: f = f_d + terms of higher weighted degree, f_d satisfying (A4).
+  Paper argument drafted 2026-12-06 (not reviewed, not checked by computation); expected to be a
+  case of Włodarczyk's "almost homogeneous" theorem.  Tasks T010–T012.
+* **R_0 not a field** (singular locus inside the fixed locus): not written down yet.  Task T013.
+* Out of reach by this method: general singularities in characteristic p (open in dimension ≥ 4),
+  "regular" instead of "smooth" over non-perfect fields, non-tame stabilisers.

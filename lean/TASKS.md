@@ -15,3 +15,7 @@ New tasks may be appended; existing lines are never deleted (mark them done or b
 | T007 | P3 | Spec draft: Statement M, scheme version; list every definition it needs that Mathlib lacks | T004 | todo |
 | T008 | P6 | Spec draft: stacky fans, star subdivision, root construction, Algorithms A/B (combinatorial) | T004 | todo |
 | T009 | — | Read Bergh arXiv:1409.5713 §7 (Algorithm E): do centres avoid points with trivial stabiliser off the boundary? Report with page references | — | todo |
+| T010 | ext | Semi-quasi-homogeneous extension (Statement M′: f = f_d + higher-weight terms, f_d with (A4)). Macaulay2: add 10–20 samples (chars 2,3,5; dims 2–4; include p dividing a weight) and check chart by chart that the strict transform is smooth along the exceptional divisor; record results, including failures | — | todo |
+| T011 | ext | Compare M′ with Włodarczyk arXiv:2203.03090 Def 4.2.1 / Thm 4.2.2 (read the PDF): is M′ a special case? Which hypotheses differ? Report with page references | — | todo |
+| T012 | ext | Lean kernel for M′: Spec draft for "f(s^w u) = s^d · F(u,s) with F(u,0) = f_d(u)" for weighted polynomials (MvPolynomial), and "∂F/∂u_i at s=0 equals ∂f_d/∂u_i" | T001 | todo |
+| T013 | ext | Write the R_0 ≠ k version on paper (singular locus inside V(R_+)); list which steps of the Statement M proof change | — | todo |
