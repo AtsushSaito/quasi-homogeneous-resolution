@@ -1,6 +1,7 @@
 # Rules for work in lean/
 
 Read lean/ROADMAP.md, lean/TASKS.md and the last 3 entries of lean/JOURNAL.md before doing anything.
+The paper arguments behind the tasks (unreviewed) are in docs/notes-ja/proof-gaps-2026-12-06.md.
 
 ## What "verified" means
 Only this: `sh lean/scripts/verify.sh --strict` exits 0 in CI on main.  A local draft pass is
