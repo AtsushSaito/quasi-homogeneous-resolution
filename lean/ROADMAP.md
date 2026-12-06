@@ -39,3 +39,14 @@ Human decisions needed (agents stop and ask; they do not decide):
 * **R_0 not a field** (singular locus inside the fixed locus): not written down yet.  Task T013.
 * Out of reach by this method: general singularities in characteristic p (open in dimension ≥ 4),
   "regular" instead of "smooth" over non-perfect fields, non-tame stabilisers.
+
+## Applications of the resolution (tasks tagged `rat`)
+
+Questions about the singularity answered through the resolution, not part of the Lean target:
+* **Rationality**: conjectured criterion `d < Σ w_i` for hypersurfaces in every characteristic
+  (a-invariant negative in general).  Sketch only, 2026-12-06; probably known (Flenner, Watanabe).
+  Tasks T014–T016, T019.
+* **Grauert–Riemenschneider vanishing**: conjectured equivalent to Kodaira-type vanishing on
+  Proj R, hence automatic for Cohen–Macaulay R.  Sketch only.  Tasks T017–T018.
+These are paper/Macaulay2 tasks; the rules of lean/CLAUDE.md about reporting failures and not
+overstating results apply to them as well.
