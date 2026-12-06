@@ -16,6 +16,7 @@ unreviewed=""
 for f in $spec_files; do
   want=$(grep -E "^[0-9a-f]{64}  $f\$" spec.lock | cut -d' ' -f1 || true)
   have=$(sha256sum "$f" | cut -d' ' -f1)
+  if [ -n "$want" ] && [ "$want" != "$have" ]; then echo "FAIL: $f changed since review"; exit 1; fi
   if [ -z "$want" ]; then
     if grep -qE "  $f\$" spec.lock; then echo "FAIL: $f changed since review"; exit 1; fi
     unreviewed="$unreviewed $f"

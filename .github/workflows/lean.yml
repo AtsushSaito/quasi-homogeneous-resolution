@@ -1,0 +1,36 @@
+name: lean
+on:
+  pull_request:
+    paths: ["lean/**", ".github/workflows/lean.yml"]
+  push:
+    branches: [main]
+    paths: ["lean/**"]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Human-only files must not change in agent PRs
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'human-reviewed')
+        run: |
+          changed=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          bad=$(echo "$changed" | grep -E '^(lean/spec\.lock|lean/scripts/verify\.sh|lean/CLAUDE\.md|\.github/workflows/|\.claude/agents/)' || true)
+          for f in $(grep -vE '^#|^$' lean/spec.lock | awk '{print "lean/"$2}'); do
+            echo "$changed" | grep -qx "$f" && bad="$bad $f"
+          done
+          if [ -n "$bad" ]; then echo "Human-only files changed: $bad"; exit 1; fi
+          if git diff origin/${{ github.base_ref }}...HEAD -- lean/targets.txt | grep -E '^-[^-]'; then
+            echo "targets.txt: lines removed or changed"; exit 1; fi
+      - name: Install elan
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Mathlib cache
+        working-directory: lean
+        run: lake exe cache get
+      - name: Verify (strict on main, draft on pull requests)
+        working-directory: lean
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then sh scripts/verify.sh --strict; else sh scripts/verify.sh; fi
