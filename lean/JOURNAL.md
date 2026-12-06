@@ -20,3 +20,13 @@ in the note, instead of the elimination with generic coefficients the task sugge
 CONFIRM and route 2 (berghArms) OK for all 4.  No example with route 1 failing and route 2 succeeding.
 Limits: only graded coordinate changes; only the search range above; "not found" ≠ "none".
 No Lean file touched, so verify.sh was not rerun on this branch.
+
+## 2026-12-06 — T029 (autonomous run)
+Literature note docs/notes-ja/toric-limits-2026-12-06.md, written by a subagent from arXiv PDFs it
+downloaded (page numbers are arXiv-version pages).  Read: 2202.10874 (AGM: perfect field, Def 1.2
+closed-cone non-degeneracy, Thm 1.3 needs a subdivision compatible with the Gröbner fan), 2110.11276
+(dFGPM: curves, any char, re-embedding), 1401.5204, 1208.3173 (Tevelev, char 0 projective), 0711.2833
+(plane branch non-degenerate iff ≤ 1 characteristic pair, over C), 1511.03907, Goldin–Teissier preprint.
+Not read (marked 未読): Varchenko, Khovanskii, Kouchnirenko, Oka; Math. Ann. volume of dFGPM unchecked.
+Open as stated in the sources: local, higher-dimensional, char p version of Teissier's question.
+No Lean file touched.
