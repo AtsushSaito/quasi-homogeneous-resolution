@@ -1,0 +1,1917 @@
+ -- setting random seed to 1
+DEGCAND	2	S	x^2+y^2+y*z+z^2	{1, 1, 1}	2	true	{x^2+y^2, x^2+z^2}
+DEGCAND	2	P	x^2+y^2+x*z+z^2	{1, 1, 1}	2	true	{x^2+y^2, y^2+z^2}
+DEGCAND	2	P	x^2+x*y+y^2+z^2	{1, 1, 1}	2	true	{x^2+z^2, y^2+z^2}
+DEGCAND	2	P	x^2+y^2+y*z	{1, 1, 1}	2	false	{x^2+y^2}
+DEGCAND	2	P	x^4+x^3*y+y^4+y^2*z^2+x*z^3	{1, 1, 1}	4	false	{y^4+y^2*z^2}
+DEGCAND	2	P	x^4+y^4+x^3*z+y*z^3	{1, 1, 1}	4	false	{x^4+y^4}
+DEGCAND	2	P	x^6+y^6+x^4*y*z+y^2*z^4+x*z^5	{1, 1, 1}	6	false	{x^6+y^6, y^6+y^2*z^4}
+DEGCAND	2	S	x^3+x*y^2+y*z	{1, 1, 2}	3	false	{x^3+x*y^2}
+DEGCAND	2	S	x^3*y+x*y^3+y^4+x^2*z+z^2	{1, 1, 2}	4	false	{y^4+z^2}
+DEGCAND	2	P	x^4+y^4+x*y*z+z^2	{1, 1, 2}	4	true	{x^4+y^4, x^4+z^2, y^4+z^2}
+DEGCAND	2	T	x^4+x^2*y^2+y^4+x^2*z+x*y*z+z^2	{1, 1, 2}	4	true	{x^4+x^2*y^2+y^4, y^4+z^2}
+DEGCAND	2	S	x^3*y+x^2*y^2+x*y^3+y^4+x*z	{1, 1, 3}	4	false	{x^3*y+x^2*y^2+x*y^3+y^4}
+DEGCAND	2	P	x^4+x^2*y^2+y^4+y*z	{1, 1, 3}	4	false	{x^4+x^2*y^2+y^4}
+DEGCAND	2	P	x^4+y^4+x*z	{1, 1, 3}	4	false	{x^4+y^4}
+DEGCAND	2	P	x^4+x^2*y^2+y^4+x*z	{1, 1, 3}	4	false	{x^4+x^2*y^2+y^4}
+DEGCAND	2	T	x^8+x*y^7+y^8+x^3*y*z+z^2	{1, 1, 4}	8	true	{x^8+z^2, y^8+z^2}
+DEGCAND	2	S	x^6+x^4*y^2+x^2*y^4+y^6+x*z	{1, 1, 5}	6	false	{x^6+x^4*y^2+x^2*y^4+y^6}
+DEGCAND	2	P	x^6+x^3*y^3+x*y^5+y^6+x*z	{1, 1, 5}	6	false	{x^6+x^3*y^3+x*y^5+y^6}
+DEGCAND	2	S	x^7+x^3*y^4+x^2*y^5+y^7+y*z	{1, 1, 6}	7	false	{x^7+x^3*y^4+x^2*y^5+y^7}
+DEGCAND	2	S	x^3*y^4+x^2*y^5+x*y^6+y^7+x*z	{1, 1, 6}	7	false	{x^3*y^4+x^2*y^5+x*y^6+y^7}
+DEGCAND	2	P	x^4+x^3*z+y*z^2+y^2	{1, 2, 1}	4	false	{x^4+y^2}
+DEGCAND	2	P	x^4+z^4+x*y*z+y^2	{1, 2, 1}	4	true	{x^4+z^4, x^4+y^2, z^4+y^2}
+DEGCAND	2	P	x^8+x^6*z^2+y*z^6+x^3*y^2*z+y^4	{1, 2, 1}	8	false	{x^8+x^6*z^2, x^8+y^4}
+DEGCAND	2	P	x^8+x^5*z^3+x^5*y*z+y*z^6+y^4	{1, 2, 1}	8	false	{x^8+y^4}
+DEGCAND	2	P	x^12+y*z^10+x^7*y^2*z+y^5*z^2+y^6	{1, 2, 1}	12	false	{x^12+y^6}
+DEGCAND	2	S	x^4+y^2+y*z	{1, 2, 2}	4	false	{x^4+y^2}
+DEGCAND	2	P	x^4+y^2+y*z+z^2	{1, 2, 2}	4	true	{x^4+y^2, x^4+z^2}
+DEGCAND	2	P	x^8+x^6*z+x^2*z^3+y^4+y*z^3	{1, 2, 2}	8	false	{x^8+y^4}
+DEGCAND	2	P	x^8+x^2*z^3+y^4+y^3*z+z^4	{1, 2, 2}	8	true	{x^8+y^4}
+DEGCAND	2	S	x^4+y^2+x*z	{1, 2, 3}	4	false	{x^4+y^2}
+DEGCAND	2	S	x^6+y^3+x*y*z+z^2	{1, 2, 3}	6	true	{x^6+z^2}
+DEGCAND	2	S	x^7+x^5*y+x*y^3+y^2*z+x*z^2	{1, 2, 3}	7	false	{x^7+x*z^2}
+DEGCAND	2	P	x^8+y^4+x*y^2*z+x^2*z^2+y*z^2	{1, 2, 3}	8	false	{x^8+y^4, x^8+x^2*z^2}
+DEGCAND	2	S	x^6+x^2*y^2+y*z	{1, 2, 4}	6	false	{x^6+x^2*y^2}
+DEGCAND	2	S	x^6+x^4*y+x^2*y^2+y^3+y*z	{1, 2, 4}	6	false	{x^6+x^4*y+x^2*y^2+y^3}
+DEGCAND	2	P	x^12+y^6+x^2*y^3*z+z^3	{1, 2, 4}	12	true	{x^12+y^6}
+DEGCAND	2	S	x^6+x^4*y+x^2*y^2+y^3+x*z	{1, 2, 5}	6	false	{x^6+x^4*y+x^2*y^2+y^3}
+DEGCAND	2	S	x^12+y^6+x^3*y^2*z+y*z^2	{1, 2, 5}	12	false	{x^12+y^6}
+DEGCAND	2	P	x^8+y^4+y*z	{1, 2, 6}	8	false	{x^8+y^4}
+DEGCAND	2	P	x^8+x^4*y^2+y^4+x^2*z+y*z	{1, 2, 6}	8	false	{x^8+x^4*y^2+y^4}
+DEGCAND	2	P	x^8+x^4*y^2+y^4+y*z	{1, 2, 6}	8	false	{x^8+x^4*y^2+y^4}
+DEGCAND	2	P	x^20+x^14*z+y^10+y*z^3	{1, 2, 6}	20	false	{x^20+y^10}
+DEGCAND	2	S	x^4+x^2*z^2+z^4+x*y	{1, 3, 1}	4	false	{x^4+x^2*z^2+z^4}
+DEGCAND	2	P	x^6+x^5*z+x*y*z^2+y*z^3+y^2	{1, 3, 1}	6	false	{x^6+y^2}
+DEGCAND	2	S	x^4+x*y+z^2	{1, 3, 2}	4	false	{x^4+z^2}
+DEGCAND	2	S	x^7+x^5*z+x^3*z^2+x*y^2+y*z^2	{1, 3, 2}	7	false	{x^7+x*y^2}
+DEGCAND	2	P	x^6+y^2+y*z+z^2	{1, 3, 3}	6	true	{x^6+y^2, x^6+z^2}
+DEGCAND	2	P	x^6+y^2+y*z	{1, 3, 3}	6	false	{x^6+y^2}
+DEGCAND	2	T	x^6+y*z+z^2	{1, 3, 3}	6	false	{x^6+z^2}
+DEGCAND	2	S	x^9*z+x^4*y^3+x^2*y*z^2+y^3*z+x*z^3	{1, 3, 4}	13	false	{x^9*z+x*z^3}
+DEGCAND	2	S	x^6+y^2+x*z	{1, 3, 5}	6	false	{x^6+y^2}
+DEGCAND	2	S	x^8+x^2*y^2+y*z	{1, 3, 5}	8	false	{x^8+x^2*y^2}
+DEGCAND	2	P	x^18+x^4*y^3*z+x^5*y*z^2+y^6+y*z^3	{1, 3, 5}	18	false	{x^18+y^6}
+DEGCAND	2	S	x^17*y+x^5*y^5+x^7*y*z^2+y^5*z+z^4	{1, 3, 5}	20	false	{x^17*y+x^5*y^5}
+DEGCAND	2	S	x^9+x^6*y+x^3*y^2+y^3+y*z	{1, 3, 6}	9	false	{x^9+x^6*y+x^3*y^2+y^3}
+DEGCAND	2	S	x^9*y+x^3*y^3+y^2*z+z^2	{1, 3, 6}	12	false	{x^9*y+x^3*y^3}
+DEGCAND	2	S	x^6+x^2*z^2+y*z	{1, 4, 2}	6	false	{x^6+x^2*z^2}
+DEGCAND	2	P	x^16+x^14*z+y*z^6+y^4	{1, 4, 2}	16	false	{x^16+y^4}
+DEGCAND	2	S	x^7+x*z^2+y*z	{1, 4, 3}	7	false	{x^7+x*z^2}
+DEGCAND	2	S	x^9*z+x^8*y+x^2*y*z^2+z^4+y^3	{1, 4, 3}	12	false	{x^8*y+y^3}
+DEGCAND	2	P	x^16+x*z^5+x*y^3*z+y^4	{1, 4, 3}	16	false	{x^16+y^4}
+DEGCAND	2	P	x^8+y^2+y*z	{1, 4, 4}	8	false	{x^8+y^2}
+DEGCAND	2	T	x^8+y*z+z^2	{1, 4, 4}	8	false	{x^8+z^2}
+DEGCAND	2	S	x^9+x*y^2+y*z	{1, 4, 5}	9	false	{x^9+x*y^2}
+DEGCAND	2	T	x^12+x^2*y*z+y^3+z^2	{1, 4, 6}	12	true	{x^12+z^2}
+DEGCAND	2	S	x^5*z+x^3*z^3+x^2*z^4+z^6+x*y	{1, 5, 1}	6	false	{x^5*z+x^3*z^3+x^2*z^4+z^6}
+DEGCAND	2	S	x^5*z+x^3*z^3+x*z^5+x*y+y*z	{1, 5, 1}	6	false	{x^5*z+x^3*z^3+x*z^5}
+DEGCAND	2	S	x^6+x^4*z+x^2*z^2+z^3+x*y	{1, 5, 2}	6	false	{x^6+x^4*z+x^2*z^2+z^3}
+DEGCAND	2	P	x^10+x^4*z^2+x^2*y*z+x*z^3+y^2	{1, 5, 3}	10	false	{x^10+y^2}
+DEGCAND	2	P	x^10+y^2+y*z	{1, 5, 5}	10	false	{x^10+y^2}
+DEGCAND	2	T	x^10+y*z+z^2	{1, 5, 5}	10	false	{x^10+z^2}
+DEGCAND	2	T	x^10+y^2+y*z+z^2	{1, 5, 5}	10	true	{x^10+y^2, x^10+z^2}
+DEGCAND	2	S	x^7+x^2*z^5+x*z^6+z^7+x*y	{1, 6, 1}	7	false	{x^7+x^2*z^5+x*z^6+z^7}
+DEGCAND	2	S	x^7+x^5*z^2+y*z	{1, 6, 1}	7	false	{x^7+x^5*z^2}
+DEGCAND	2	S	x^8+x^4*z^2+z^4+x^2*y+y*z	{1, 6, 2}	8	false	{x^8+x^4*z^2+z^4}
+DEGCAND	2	P	x^12+x^10*z+z^6+y*z^3+y^2	{1, 6, 2}	12	true	{x^12+y^2}
+DEGCAND	2	P	x^12+x^9*z+y*z^2+y^2	{1, 6, 3}	12	false	{x^12+y^2}
+DEGCAND	2	P	x^24+x^21*z+y*z^6+y^4	{1, 6, 3}	24	false	{x^24+y^4}
+DEGCAND	2	S	x^10+x^2*z^2+y*z	{1, 6, 4}	10	false	{x^10+x^2*z^2}
+DEGCAND	2	P	x^12+y^2+y*z	{1, 6, 6}	12	false	{x^12+y^2}
+DEGCAND	2	P	x^12+y^2+y*z+z^2	{1, 6, 6}	12	true	{x^12+y^2, x^12+z^2}
+DEGCAND	2	P	x^24+x^6*z^3+y^4+y^3*z+z^4	{1, 6, 6}	24	true	{x^24+y^4}
+DEGCAND	2	S	x^7+y^7+x^3*y*z^2+y^4*z^2+x*z^4	{2, 2, 3}	14	false	{x^7+x*z^4}
+DEGCAND	2	S	z^5+x^2*z+x*y	{2, 3, 1}	5	false	{z^5+x^2*z}
+DEGCAND	2	S	z^7+x*z^5+x^3*z+x^2*y+y^2*z	{2, 3, 1}	7	false	{z^7+y^2*z}
+DEGCAND	2	S	x^6+x^5*z+z^6+y^2*z^3+y^4	{2, 3, 2}	12	true	{x^6+y^4}
+DEGCAND	2	P	x^6+y^4+x*y^2*z+x^2*z^2+z^3	{2, 3, 4}	12	true	{x^6+y^4}
+DEGCAND	2	P	x^6+y^4+x^2*y*z+x*z^2	{2, 3, 5}	12	false	{x^6+y^4}
+DEGCAND	2	S	x^11+x^5*z^4+x^2*y^3*z^2+y*z^6+x*y^5	{2, 4, 3}	22	false	{x^11+x^5*z^4}
+DEGCAND	2	S	z^6+x*z^4+x^2*z^2+x^3+y*z	{2, 5, 1}	6	false	{z^6+x*z^4+x^2*z^2+x^3}
+DEGCAND	2	S	z^7+x^2*z^3+x*y	{2, 5, 1}	7	false	{z^7+x^2*z^3}
+DEGCAND	2	S	z^10+x*z^8+x^5+x^2*y*z+y^2	{2, 5, 1}	10	true	{z^10+y^2}
+DEGCAND	2	P	x*z^18+x*y*z^13+x^10+x^2*y^3*z+y^4	{2, 5, 1}	20	false	{x^10+y^4}
+DEGCAND	2	S	x^6+x^2*y*z+z^4+x*y^2	{2, 5, 3}	12	false	{x^6+z^4}
+DEGCAND	2	S	x^6*z+x^5*y+z^5+x*y^2*z+y^3	{2, 5, 3}	15	false	{x^6*z+z^5}
+DEGCAND	2	P	x^10+x^7*z^2+y*z^5+x*y^3*z+y^4	{2, 5, 3}	20	false	{x^10+y^4}
+DEGCAND	2	P	x^10+x^2*y^2*z+y^4+x*z^3	{2, 5, 6}	20	false	{x^10+y^4}
+DEGCAND	2	P	x^10+x^4*z^2+x^2*y^2*z+y^4+x*z^3	{2, 5, 6}	20	false	{x^10+y^4}
+DEGCAND	2	P	z^6+x^2+x*y+y^2	{3, 3, 1}	6	true	{z^6+x^2, z^6+y^2}
+DEGCAND	2	S	z^9+x*y*z^2+x^3+y^2*z	{3, 4, 1}	9	false	{z^9+y^2*z}
+DEGCAND	2	P	x^8+y^6+x*y^4*z+y*z^4	{3, 4, 5}	24	false	{x^8+y^6}
+DEGCAND	2	S	z^6+x^2+y*z	{3, 5, 1}	6	false	{z^6+x^2}
+DEGCAND	2	S	x*z^6+y*z^5+x^5+x*y^2*z+y^3	{3, 5, 2}	15	false	{x*z^6+x^5}
+DEGCAND	2	S	x^8+x^5*y*z+x^3*y^3+z^6+y^4*z	{3, 5, 4}	24	false	{x^8+z^6}
+DEGCAND	2	P	z^12+x*z^9+x^4+x^2*y+y^2	{3, 6, 1}	12	true	{z^12+y^2}
+DEGCAND	2	S	z^8+x*y+y^2	{4, 4, 1}	8	false	{z^8+y^2}
+DEGCAND	2	S	z^8+x^2+x*y+y^2	{4, 4, 1}	8	true	{z^8+x^2, z^8+y^2}
+DEGCAND	2	S	x*z^8+x*y*z^2+x^3+y^2	{4, 6, 1}	12	false	{x*z^8+x^3}
+DEGCAND	2	S	z^10+x^2+x*y	{5, 5, 1}	10	false	{z^10+x^2}
+DEGCAND	2	S	z^10+x*y+y^2	{5, 5, 1}	10	false	{z^10+y^2}
+DEGCAND	2	P	z^20+x^2*y*z^5+x^4+x*y^3+y^4	{5, 5, 1}	20	true	{z^20+x^4, z^20+y^4}
+DEGCAND	2	S	z^12+x^2+x*y	{6, 6, 1}	12	false	{z^12+x^2}
+DEGCAND	2	S	z^12+x^2+x*y+y^2	{6, 6, 1}	12	true	{z^12+x^2, z^12+y^2}
+SUMMARY	p=2	tried=24876	A4=1210	A4&degenerate=113
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          2    2          2
+char k = 2,  n = 3,  f = x  + y  + y*z + z
+weights w = {1, 1, 1},  degree d = 2
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              2    2
+  degenerate face: In_v(f) = x  + y
+                              2    2
+  degenerate face: In_v(f) = x  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 1} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^2+y^2+y*z+z^2	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          2    2          2
+char k = 2,  n = 3,  f = x  + y  + x*z + z
+weights w = {1, 1, 1},  degree d = 2
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              2    2
+  degenerate face: In_v(f) = x  + y
+                              2    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 1} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^2+y^2+x*z+z^2	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          2          2    2
+char k = 2,  n = 3,  f = x  + x*y + y  + z
+weights w = {1, 1, 1},  degree d = 2
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              2    2
+  degenerate face: In_v(f) = x  + z
+                              2    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 1} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^2+x*y+y^2+z^2	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          2    2
+char k = 2,  n = 3,  f = x  + y  + y*z
+weights w = {1, 1, 1},  degree d = 2
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              2    2
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 1} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^2+y^2+y*z	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    3     4    2 2      3
+char k = 2,  n = 3,  f = x  + x y + y  + y z  + x*z
+weights w = {1, 1, 1},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2 2
+  degenerate face: In_v(f) = y  + y z
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 1)
+exceptional curves:
+  C_5: in D_{1, 1, 1} (central Y)  mult {1}  p_a 3  closureSmooth true  self -4
+intersection matrix of the exceptional curves:
+| -4 |
+negative definite: true
+central curve C_5 : self -4, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^4+x^3*y+y^4+y^2*z^2+x*z^3	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    4    3       3
+char k = 2,  n = 3,  f = x  + y  + x z + y*z
+weights w = {1, 1, 1},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 1)
+exceptional curves:
+  C_5: in D_{1, 1, 1} (central Y)  mult {1}  p_a 3  closureSmooth true  self -4
+intersection matrix of the exceptional curves:
+| -4 |
+negative definite: true
+central curve C_5 : self -4, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^4+y^4+x^3*z+y*z^3	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    6    4       2 4      5
+char k = 2,  n = 3,  f = x  + y  + x y*z + y z  + x*z
+weights w = {1, 1, 1},  degree d = 6
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    6
+  degenerate face: In_v(f) = x  + y
+                              6    2 4
+  degenerate face: In_v(f) = y  + y z
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 10 with Y^2 = -6,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 4 rays, 3 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 3 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 7  (exceptional: 1)
+exceptional curves:
+  C_6: in D_{1, 1, 1} (central Y)  mult {1}  p_a 10  closureSmooth true  self -6
+intersection matrix of the exceptional curves:
+| -6 |
+negative definite: true
+central curve C_6 : self -6, p_a 10
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^6+y^6+x^4*y*z+y^2*z^4+x*z^5	{1, 1, 1}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          3      2
+char k = 2,  n = 3,  f = x  + x*y  + y*z
+weights w = {1, 1, 2},  degree d = 3
+p | w_i for i in {2}    p | d : false
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              3      2
+  degenerate face: In_v(f) = x  + x*y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_2  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2})},  total exceptional curves 2
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 1, 2}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 2)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: in D_{1, 1, 2} (central Y)  mult {1}  p_a 1  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 1  |
+| 1  -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 1
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^3+x*y^2+y*z	{1, 1, 2}	CONFIRM	p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          3       3    4    2     2
+char k = 2,  n = 3,  f = x y + x*y  + y  + x z + z
+weights w = {1, 1, 2},  degree d = 4
+p | w_i for i in {2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 1)
+exceptional curves:
+  C_4: in D_{1, 1, 2} (central Y)  mult {1}  p_a 1  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 1
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^3*y+x*y^3+y^4+x^2*z+z^2	{1, 1, 2}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    4            2
+char k = 2,  n = 3,  f = x  + y  + x*y*z + z
+weights w = {1, 1, 2},  degree d = 4
+p | w_i for i in {2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              4    4
+  degenerate face: In_v(f) = x  + y
+                              4    2
+  degenerate face: In_v(f) = x  + z
+                              4    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 2} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^4+y^4+x*y*z+z^2	{1, 1, 2}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2 2    4    2             2
+char k = 2,  n = 3,  f = x  + x y  + y  + x z + x*y*z + z
+weights w = {1, 1, 2},  degree d = 4
+p | w_i for i in {2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              4    2 2    4
+  degenerate face: In_v(f) = x  + x y  + y
+                              4    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 1, 2} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^4+x^2*y^2+y^4+x^2*z+x*y*z+z^2	{1, 1, 2}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          3     2 2      3    4
+char k = 2,  n = 3,  f = x y + x y  + x*y  + y  + x*z
+weights w = {1, 1, 3},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              3     2 2      3    4
+  degenerate face: In_v(f) = x y + x y  + x*y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 2}  ->  1/3(1,2)  HJ chain {2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 6 rays, 7 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 7 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 1, 3}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 3} (central Y)  mult {1}  p_a 1  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  |
+| 1  -2 1  |
+| 0  1  -2 |
+negative definite: true
+central curve C_5 : self -2, p_a 1
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^3*y+x^2*y^2+x*y^3+y^4+x*z	{1, 1, 3}	CONFIRM	p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2 2    4
+char k = 2,  n = 3,  f = x  + x y  + y  + y*z
+weights w = {1, 1, 3},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2 2    4
+  degenerate face: In_v(f) = x  + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 2}  ->  1/3(1,2)  HJ chain {2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 6 rays, 7 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 7 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 1, 3}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 3} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  |
+| 1  -2 1  |
+| 0  1  -2 |
+negative definite: true
+central curve C_5 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^4+x^2*y^2+y^4+y*z	{1, 1, 3}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    4
+char k = 2,  n = 3,  f = x  + y  + x*z
+weights w = {1, 1, 3},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 2}  ->  1/3(1,2)  HJ chain {2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 6 rays, 7 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 7 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 1, 3}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 3} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  |
+| 1  -2 1  |
+| 0  1  -2 |
+negative definite: true
+central curve C_5 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^4+y^4+x*z	{1, 1, 3}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2 2    4
+char k = 2,  n = 3,  f = x  + x y  + y  + x*z
+weights w = {1, 1, 3},  degree d = 4
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2 2    4
+  degenerate face: In_v(f) = x  + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 2}  ->  1/3(1,2)  HJ chain {2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 6 rays, 7 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 7 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 1, 3}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 3} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  |
+| 1  -2 1  |
+| 0  1  -2 |
+negative definite: true
+central curve C_5 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^4+x^2*y^2+y^4+x*z	{1, 1, 3}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8      7    8    3       2
+char k = 2,  n = 3,  f = x  + x*y  + y  + x y*z + z
+weights w = {1, 1, 4},  degree d = 8
+p | w_i for i in {2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              8    2
+  degenerate face: In_v(f) = x  + z
+                              8    2
+  degenerate face: In_v(f) = y  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 3 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 1, 4}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 1)
+exceptional curves:
+  C_4: in D_{1, 1, 4} (central Y)  mult {1}  p_a 21  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 21
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 21 vs predicted genus 3 (closure may be singular)
+L2RESULT	2	x^8+x*y^7+y^8+x^3*y*z+z^2	{1, 1, 4}	CONFIRM	p_a(closure of Y) = 21 vs predicted genus 3 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    4 2    2 4    6
+char k = 2,  n = 3,  f = x  + x y  + x y  + y  + x*z
+weights w = {1, 1, 5},  degree d = 6
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    4 2    2 4    6
+  degenerate face: In_v(f) = x  + x y  + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_5  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_5  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 4}  ->  1/5(1,4)  HJ chain {2, 2, 2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 8 rays, 11 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 11 charts : true
+exceptional divisors meeting the strict transform: 5  rays {{1, 1, 5}, {1, 1, 1}, {1, 1, 2}, {1, 1, 3}, {1, 1, 4}}
+curve components of the divisors D_u meeting the strict transform: 8  (exceptional: 5)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 4}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_3: V{{1, 0, 0}, {1, 1, 2}}  mult {3, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{1, 0, 0}, {1, 1, 3}}  mult {2, 1}  p_a 0  closureSmooth true  self -2
+  C_7: in D_{1, 1, 5} (central Y)  mult {1}  p_a 10  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  |
+| 0  -2 0  1  1  |
+| 1  0  -2 1  0  |
+| 0  1  1  -2 0  |
+| 0  1  0  0  -2 |
+negative definite: true
+central curve C_7 : self -2, p_a 10
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2}, {1, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^6+x^4*y^2+x^2*y^4+y^6+x*z	{1, 1, 5}	CONFIRM	p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    3 3      5    6
+char k = 2,  n = 3,  f = x  + x y  + x*y  + y  + x*z
+weights w = {1, 1, 5},  degree d = 6
+p | w_i for i in {}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    3 3      5    6
+  degenerate face: In_v(f) = x  + x y  + x*y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_5  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_5  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 4}  ->  1/5(1,4)  HJ chain {2, 2, 2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 8 rays, 11 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 11 charts : true
+exceptional divisors meeting the strict transform: 5  rays {{1, 1, 5}, {1, 1, 1}, {1, 1, 2}, {1, 1, 3}, {1, 1, 4}}
+curve components of the divisors D_u meeting the strict transform: 9  (exceptional: 5)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 4}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_3: V{{1, 0, 0}, {1, 1, 2}}  mult {3, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{1, 0, 0}, {1, 1, 3}}  mult {2, 1}  p_a 0  closureSmooth true  self -2
+  C_8: in D_{1, 1, 5} (central Y)  mult {1}  p_a 10  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  |
+| 0  -2 0  1  1  |
+| 1  0  -2 1  0  |
+| 0  1  1  -2 0  |
+| 0  1  0  0  -2 |
+negative definite: true
+central curve C_8 : self -2, p_a 10
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2}, {1, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^6+x^3*y^3+x*y^5+y^6+x*z	{1, 1, 5}	CONFIRM	p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          7    3 4    2 5    7
+char k = 2,  n = 3,  f = x  + x y  + x y  + y  + y*z
+weights w = {1, 1, 6},  degree d = 7
+p | w_i for i in {2}    p | d : false
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              7    3 4    2 5    7
+  degenerate face: In_v(f) = x  + x y  + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_6  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_6  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 5}  ->  1/6(1,5)  HJ chain {2, 2, 2, 2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2, 2})},  total exceptional curves 6
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 9 rays, 13 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 13 charts : true
+exceptional divisors meeting the strict transform: 6  rays {{1, 1, 6}, {1, 1, 1}, {1, 1, 2}, {1, 1, 3}, {1, 1, 4}, {1, 1, 5}}
+curve components of the divisors D_u meeting the strict transform: 10  (exceptional: 6)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 5}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 1, 5}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 1, 2}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_5: V{{0, 1, 0}, {1, 1, 3}}  mult {3, 1}  p_a 0  closureSmooth true  self -2
+  C_6: V{{0, 1, 0}, {1, 1, 4}}  mult {2, 1}  p_a 0  closureSmooth true  self -2
+  C_9: in D_{1, 1, 6} (central Y)  mult {1}  p_a 15  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  0  |
+| 0  -2 0  0  1  1  |
+| 1  0  -2 1  0  0  |
+| 0  0  1  -2 1  0  |
+| 0  1  0  1  -2 0  |
+| 0  1  0  0  0  -2 |
+negative definite: true
+central curve C_9 : self -2, p_a 15
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2, 2}, {1, 0, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 15 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^7+x^3*y^4+x^2*y^5+y^7+y*z	{1, 1, 6}	CONFIRM	p_a(closure of Y) = 15 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          3 4    2 5      6    7
+char k = 2,  n = 3,  f = x y  + x y  + x*y  + y  + x*z
+weights w = {1, 1, 6},  degree d = 7
+p | w_i for i in {2}    p | d : false
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              3 4    2 5      6    7
+  degenerate face: In_v(f) = x y  + x y  + x*y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_6  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_6  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 5}  ->  1/6(1,5)  HJ chain {2, 2, 2, 2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2, 2})},  total exceptional curves 6
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 9 rays, 13 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 13 charts : true
+exceptional divisors meeting the strict transform: 6  rays {{1, 1, 6}, {1, 1, 1}, {1, 1, 2}, {1, 1, 3}, {1, 1, 4}, {1, 1, 5}}
+curve components of the divisors D_u meeting the strict transform: 9  (exceptional: 6)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 5}  p_a 0  closureSmooth true  self -2
+  C_2: V{{1, 0, 0}, {1, 1, 5}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_3: V{{1, 0, 0}, {1, 1, 2}}  mult {4, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{1, 0, 0}, {1, 1, 3}}  mult {3, 1}  p_a 0  closureSmooth true  self -2
+  C_5: V{{1, 0, 0}, {1, 1, 4}}  mult {2, 1}  p_a 0  closureSmooth true  self -2
+  C_8: in D_{1, 1, 6} (central Y)  mult {1}  p_a 1  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  0  |
+| 0  -2 0  0  1  1  |
+| 1  0  -2 1  0  0  |
+| 0  0  1  -2 1  0  |
+| 0  1  0  1  -2 0  |
+| 0  1  0  0  0  -2 |
+negative definite: true
+central curve C_8 : self -2, p_a 1
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2, 2}, {1, 0, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^3*y^4+x^2*y^5+x*y^6+y^7+x*z	{1, 1, 6}	CONFIRM	p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    3       2    2
+char k = 2,  n = 3,  f = x  + x z + y*z  + y
+weights w = {1, 2, 1},  degree d = 4
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 1}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 1)
+exceptional curves:
+  C_4: in D_{1, 2, 1} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^4+x^3*z+y*z^2+y^2	{1, 2, 1}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    4            2
+char k = 2,  n = 3,  f = x  + z  + x*y*z + y
+weights w = {1, 2, 1},  degree d = 4
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              4    4
+  degenerate face: In_v(f) = x  + z
+                              4    2
+  degenerate face: In_v(f) = x  + y
+                              4    2
+  degenerate face: In_v(f) = z  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 1}}
+curve components of the divisors D_u meeting the strict transform: 4  (exceptional: 1)
+exceptional curves:
+  C_3: in D_{1, 2, 1} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 |
+negative definite: true
+central curve C_3 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^4+z^4+x*y*z+y^2	{1, 2, 1}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    6 2      6    3 2     4
+char k = 2,  n = 3,  f = x  + x z  + y*z  + x y z + y
+weights w = {1, 2, 1},  degree d = 8
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    6 2
+  degenerate face: In_v(f) = x  + x z
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 9 with Y^2 = -4,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 1}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 1)
+exceptional curves:
+  C_5: in D_{1, 2, 1} (central Y)  mult {1}  p_a 21  closureSmooth false  self -4
+intersection matrix of the exceptional curves:
+| -4 |
+negative definite: true
+central curve C_5 : self -4, p_a 21
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 21 vs predicted genus 9 (closure may be singular)
+L2RESULT	2	x^8+x^6*z^2+y*z^6+x^3*y^2*z+y^4	{1, 2, 1}	CONFIRM	p_a(closure of Y) = 21 vs predicted genus 9 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    5 3    5         6    4
+char k = 2,  n = 3,  f = x  + x z  + x y*z + y*z  + y
+weights w = {1, 2, 1},  degree d = 8
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 9 with Y^2 = -4,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 1}}
+curve components of the divisors D_u meeting the strict transform: 7  (exceptional: 1)
+exceptional curves:
+  C_6: in D_{1, 2, 1} (central Y)  mult {1}  p_a 21  closureSmooth false  self -4
+intersection matrix of the exceptional curves:
+| -4 |
+negative definite: true
+central curve C_6 : self -4, p_a 21
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 21 vs predicted genus 9 (closure may be singular)
+L2RESULT	2	x^8+x^5*z^3+x^5*y*z+y*z^6+y^4	{1, 2, 1}	CONFIRM	p_a(closure of Y) = 21 vs predicted genus 9 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          12      10    7 2     5 2    6
+char k = 2,  n = 3,  f = x   + y*z   + x y z + y z  + y
+weights w = {1, 2, 1},  degree d = 12
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              12    6
+  degenerate face: In_v(f) = x   + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 25 with Y^2 = -6,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 1}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 1)
+exceptional curves:
+  C_5: in D_{1, 2, 1} (central Y)  mult {1}  p_a 55  closureSmooth false  self -6
+intersection matrix of the exceptional curves:
+| -6 |
+negative definite: true
+central curve C_5 : self -6, p_a 55
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 55 vs predicted genus 25 (closure may be singular)
+L2RESULT	2	x^12+y*z^10+x^7*y^2*z+y^5*z^2+y^6	{1, 2, 1}	CONFIRM	p_a(closure of Y) = 55 vs predicted genus 25 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2
+char k = 2,  n = 3,  f = x  + y  + y*z
+weights w = {1, 2, 2},  degree d = 4
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_2  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2}), (1, {2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 2}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_4: in D_{1, 2, 2} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  |
+| 1  -2 1  |
+| 0  1  -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^4+y^2+y*z	{1, 2, 2}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2          2
+char k = 2,  n = 3,  f = x  + y  + y*z + z
+weights w = {1, 2, 2},  degree d = 4
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              4    2
+  degenerate face: In_v(f) = x  + y
+                              4    2
+  degenerate face: In_v(f) = x  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+                                        2          2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + y*z + z )  residue deg 2  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(2, {2})},  total exceptional curves 3
+
+(strata have points of residue degree up to 2: working over GF(2^2))
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2          2
+char k = 2,  n = 3,  f = x  + y  + y*z + z
+weights w = {1, 2, 2},  degree d = 4
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              4    2
+  degenerate face: In_v(f) = x  + y
+                              4    2
+  degenerate face: In_v(f) = x  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {1, 2}  mu_2  point(s) ideal (y + a*z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + (a + 1)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2}), (1, {2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 2}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 7  (exceptional: 3)
+exceptional curves:
+  C_4: in D_{1, 2, 2} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_6: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 1  1  |
+| 1  -2 0  |
+| 1  0  -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^4+y^2+y*z+z^2	{1, 2, 2}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    6     2 3    4      3
+char k = 2,  n = 3,  f = x  + x z + x z  + y  + y*z
+weights w = {1, 2, 2},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_2  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                        2          2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + y*z + z )  residue deg 2  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {(1, {2}), (1, {2}), (2, {2})},  total exceptional curves 5
+
+(strata have points of residue degree up to 2: working over GF(2^2))
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    6     2 3    4      3
+char k = 2,  n = 3,  f = x  + x z + x z  + y  + y*z
+weights w = {1, 2, 2},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_2  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + a*z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {1, 2}  mu_2  point(s) ideal (y + (a + 1)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {(1, {2}), (1, {2}), (1, {2}), (1, {2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 2}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 11  (exceptional: 5)
+exceptional curves:
+  C_5: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_7: in D_{1, 2, 2} (central Y)  mult {1}  p_a 3  closureSmooth true  self -4
+  C_8: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_9: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_10: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 1  0  0  0  |
+| 1  -4 1  1  1  |
+| 0  1  -2 0  0  |
+| 0  1  0  -2 0  |
+| 0  1  0  0  -2 |
+negative definite: true
+central curve C_7 : self -4, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2}, {1}), (true, {2}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^8+x^6*z+x^2*z^3+y^4+y*z^3	{1, 2, 2}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    2 3    4    3     4
+char k = 2,  n = 3,  f = x  + x z  + y  + y z + z
+weights w = {1, 2, 2},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+                                        4    3     4
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + y z + z )  residue deg 4  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {(4, {2})},  total exceptional curves 5
+
+(strata have points of residue degree up to 4: working over GF(2^4))
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    2 3    4    3     4
+char k = 2,  n = 3,  f = x  + x z  + y  + y z + z
+weights w = {1, 2, 2},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+                                          3
+  K = {1, 2}  mu_2  point(s) ideal (y + (a  + a + 1)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                          3    2
+  K = {1, 2}  mu_2  point(s) ideal (y + (a  + a  + a)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                          3    2
+  K = {1, 2}  mu_2  point(s) ideal (y + (a  + a  + 1)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                          3
+  K = {1, 2}  mu_2  point(s) ideal (y + (a  + 1)z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 3 with Y^2 = -4,  arms {(1, {2}), (1, {2}), (1, {2}), (1, {2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 5 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 5 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 2}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 14  (exceptional: 5)
+exceptional curves:
+  C_9: in D_{1, 2, 2} (central Y)  mult {1}  p_a 3  closureSmooth true  self -4
+  C_10: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_11: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_12: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_13: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -4 1  1  1  1  |
+| 1  -2 0  0  0  |
+| 1  0  -2 0  0  |
+| 1  0  0  -2 0  |
+| 1  0  0  0  -2 |
+negative definite: true
+central curve C_9 : self -4, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2}, {1}), (true, {2}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^8+x^2*z^3+y^4+y^3*z+z^4	{1, 2, 2}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          4    2
+char k = 2,  n = 3,  f = x  + y  + x*z
+weights w = {1, 2, 3},  degree d = 4
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              4    2
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {2, 2}  ->  1/3(1,1)  HJ chain {3}
+
+predicted: central curve Y of genus 0 with Y^2 = -1,  arms {(1, {3})},  total exceptional curves 2
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 3}, {1, 1, 1}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 2)
+exceptional curves:
+  C_3: in D_{1, 2, 3} (central Y)  mult {1}  p_a 10  closureSmooth false  self -1
+  C_4: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -3
+intersection matrix of the exceptional curves:
+| -1 1  |
+| 1  -3 |
+negative definite: true
+central curve C_3 : self -1, p_a 10
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {3}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^4+y^2+x*z	{1, 2, 3}	CONFIRM	p_a(closure of Y) = 10 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    3            2
+char k = 2,  n = 3,  f = x  + y  + x*y*z + z
+weights w = {1, 2, 3},  degree d = 6
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              6    2
+  degenerate face: In_v(f) = x  + z
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  (none)
+
+==== P: predicted local structure of X' (from tangent weights) ====
+
+predicted: central curve Y of genus 1 with Y^2 = -1,  arms {},  total exceptional curves 1
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{1, 2, 3}}
+curve components of the divisors D_u meeting the strict transform: 5  (exceptional: 1)
+exceptional curves:
+  C_4: in D_{1, 2, 3} (central Y)  mult {1}  p_a 36  closureSmooth false  self -1
+intersection matrix of the exceptional curves:
+| -1 |
+negative definite: true
+central curve C_4 : self -1, p_a 36
+arms from the centre (chain?, -self-intersections, intersection with centre): {}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 36 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^6+y^3+x*y*z+z^2	{1, 2, 3}	CONFIRM	p_a(closure of Y) = 36 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          7    5       3    2       2
+char k = 2,  n = 3,  f = x  + x y + x*y  + y z + x*z
+weights w = {1, 2, 3},  degree d = 7
+p | w_i for i in {1}    p | d : false
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              7      2
+  degenerate face: In_v(f) = x  + x*z
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {1}  mu_2  point(s) ideal (z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {2, 2}  ->  1/3(1,1)  HJ chain {3}
+
+predicted: central curve Y of genus 1 with Y^2 = -2,  arms {(1, {2}), (1, {3})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 2, 3}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 7  (exceptional: 3)
+exceptional curves:
+  C_4: in D_{1, 2, 3} (central Y)  mult {1}  p_a 45  closureSmooth false  self -2
+  C_5: in D_{1, 1, 1}  mult {1}  p_a 0  closureSmooth true  self -3
+  C_6: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 1  1  |
+| 1  -3 0  |
+| 1  0  -2 |
+negative definite: true
+central curve C_4 : self -2, p_a 45
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {3}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 45 vs predicted genus 1 (closure may be singular)
+L2RESULT	2	x^7+x^5*y+x*y^3+y^2*z+x*z^2	{1, 2, 3}	CONFIRM	p_a(closure of Y) = 45 vs predicted genus 1 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    4      2     2 2      2
+char k = 2,  n = 3,  f = x  + y  + x*y z + x z  + y*z
+weights w = {1, 2, 3},  degree d = 8
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4
+  degenerate face: In_v(f) = x  + y
+                              8    2 2
+  degenerate face: In_v(f) = x  + x z
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_3  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_3  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 2}  ->  1/3(1,2)  HJ chain {2, 2}
+
+predicted: central curve Y of genus 2 with Y^2 = -2,  arms {(1, {2, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 2, 3}, {1, 1, 1}, {1, 2, 2}}
+curve components of the divisors D_u meeting the strict transform: 7  (exceptional: 3)
+exceptional curves:
+  C_3: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: in D_{1, 2, 3} (central Y)  mult {1}  p_a 66  closureSmooth false  self -2
+  C_6: in D_{1, 2, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  |
+| 0  -2 1  |
+| 1  1  -2 |
+negative definite: true
+central curve C_5 : self -2, p_a 66
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 66 vs predicted genus 2 (closure may be singular)
+L2RESULT	2	x^8+y^4+x*y^2*z+x^2*z^2+y*z^2	{1, 2, 3}	CONFIRM	p_a(closure of Y) = 66 vs predicted genus 2 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    2 2
+char k = 2,  n = 3,  f = x  + x y  + y*z
+weights w = {1, 2, 4},  degree d = 6
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    2 2
+  degenerate face: In_v(f) = x  + x y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {2}  mu_4  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {1}  mu_2  point(s) ideal (z, x)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+  K = {2}  mu_4  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 3}  ->  1/4(1,3)  HJ chain {2, 2, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2}), (1, {2, 2, 2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 4  rays {{1, 2, 4}, {1, 1, 2}, {1, 1, 1}, {1, 2, 3}}
+curve components of the divisors D_u meeting the strict transform: 8  (exceptional: 5)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 2, 3}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 1, 2}}  mult {1, 3}  p_a 0  closureSmooth true  self -2
+  C_6: V{{0, 0, 1}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_7: in D_{1, 2, 4} (central Y)  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  |
+| 0  -2 1  0  1  |
+| 1  1  -2 0  0  |
+| 0  0  0  -2 1  |
+| 0  1  0  1  -2 |
+negative definite: true
+central curve C_7 : self -2, p_a 0
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2}, {1, 0, 0}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM
+L2RESULT	2	x^6+x^2*y^2+y*z	{1, 2, 4}	CONFIRM	
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    4     2 2    3
+char k = 2,  n = 3,  f = x  + x y + x y  + y  + y*z
+weights w = {1, 2, 4},  degree d = 6
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    4     2 2    3
+  degenerate face: In_v(f) = x  + x y + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_4  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_4  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 3}  ->  1/4(1,3)  HJ chain {2, 2, 2}
+                                        2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2}), (1, {2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 4  rays {{1, 2, 4}, {1, 1, 2}, {1, 1, 1}, {1, 2, 3}}
+curve components of the divisors D_u meeting the strict transform: 8  (exceptional: 5)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 2, 3}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 1, 2}}  mult {1, 3}  p_a 0  closureSmooth true  self -2
+  C_6: in D_{1, 2, 4} (central Y)  mult {1}  p_a 1  closureSmooth false  self -2
+  C_7: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  |
+| 0  -2 1  1  0  |
+| 1  1  -2 0  0  |
+| 0  1  0  -2 1  |
+| 0  0  0  1  -2 |
+negative definite: true
+central curve C_6 : self -2, p_a 1
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2}, {1, 0, 0}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^6+x^4*y+x^2*y^2+y^3+y*z	{1, 2, 4}	CONFIRM	p_a(closure of Y) = 1 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          12    6    2 3     3
+char k = 2,  n = 3,  f = x   + y  + x y z + z
+weights w = {1, 2, 4},  degree d = 12
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              12    6
+  degenerate face: In_v(f) = x   + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+                                        2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                        4    2     2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + y z + z )  residue deg 2  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 4 with Y^2 = -3,  arms {(1, {2}), (2, {2})},  total exceptional curves 4
+
+(strata have points of residue degree up to 2: working over GF(2^2))
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          12    6    2 3     3
+char k = 2,  n = 3,  f = x   + y  + x y z + z
+weights w = {1, 2, 4},  degree d = 12
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): true
+                              12    6
+  degenerate face: In_v(f) = x   + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+                                        2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                        2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + a*z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+                                        2
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + (a + 1)z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 4 with Y^2 = -3,  arms {(1, {2}), (1, {2}), (1, {2})},  total exceptional curves 4
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 7 rays, 9 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 9 charts : true
+exceptional divisors meeting the strict transform: 2  rays {{1, 2, 4}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 13  (exceptional: 4)
+exceptional curves:
+  C_9: in D_{1, 2, 4} (central Y)  mult {1}  p_a 10  closureSmooth false  self -3
+  C_10: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_11: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_12: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -3 1  1  1  |
+| 1  -2 0  0  |
+| 1  0  -2 0  |
+| 1  0  0  -2 |
+negative definite: true
+central curve C_9 : self -3, p_a 10
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2}, {1}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 10 vs predicted genus 4 (closure may be singular)
+L2RESULT	2	x^12+y^6+x^2*y^3*z+z^3	{1, 2, 4}	CONFIRM	p_a(closure of Y) = 10 vs predicted genus 4 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          6    4     2 2    3
+char k = 2,  n = 3,  f = x  + x y + x y  + y  + x*z
+weights w = {1, 2, 5},  degree d = 6
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              6    4     2 2    3
+  degenerate face: In_v(f) = x  + x y + x y  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_5  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_5  point(s) ideal (y, x)  residue deg 1  tangent weights {2, 4}  ->  1/5(1,2)  HJ chain {3, 2}
+
+predicted: central curve Y of genus 0 with Y^2 = -1,  arms {(1, {3, 2})},  total exceptional curves 3
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 10 rays, 15 maximal cones, smooth = true  (1 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 15 charts : true
+exceptional divisors meeting the strict transform: 3  rays {{1, 2, 5}, {1, 1, 1}, {1, 1, 2}}
+curve components of the divisors D_u meeting the strict transform: 6  (exceptional: 3)
+exceptional curves:
+  C_1: V{{1, 0, 0}, {1, 1, 1}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: in D_{1, 2, 5} (central Y)  mult {1}  p_a 28  closureSmooth false  self -1
+  C_5: in D_{1, 1, 2}  mult {1}  p_a 0  closureSmooth true  self -3
+intersection matrix of the exceptional curves:
+| -2 0  1  |
+| 0  -1 1  |
+| 1  1  -3 |
+negative definite: true
+central curve C_4 : self -1, p_a 28
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {3, 2}, {1, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 28 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^6+x^4*y+x^2*y^2+y^3+x*z	{1, 2, 5}	CONFIRM	p_a(closure of Y) = 28 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          12    6    3 2       2
+char k = 2,  n = 3,  f = x   + y  + x y z + y*z
+weights w = {1, 2, 5},  degree d = 12
+p | w_i for i in {1}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              12    6
+  degenerate face: In_v(f) = x   + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_5  dim in Proj = 0
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_5  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 4}  ->  1/5(1,4)  HJ chain {2, 2, 2, 2}
+
+predicted: central curve Y of genus 3 with Y^2 = -2,  arms {(1, {2, 2, 2, 2})},  total exceptional curves 5
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 10 rays, 15 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 15 charts : true
+exceptional divisors meeting the strict transform: 5  rays {{1, 2, 5}, {1, 1, 1}, {1, 2, 2}, {1, 2, 3}, {1, 2, 4}}
+curve components of the divisors D_u meeting the strict transform: 9  (exceptional: 5)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 9}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 2, 4}}  mult {1, 2}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 2, 2}}  mult {6, 1}  p_a 0  closureSmooth true  self -2
+  C_5: V{{0, 1, 0}, {1, 2, 3}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_8: in D_{1, 2, 5} (central Y)  mult {1}  p_a 136  closureSmooth false  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  |
+| 0  -2 0  1  1  |
+| 1  0  -2 1  0  |
+| 0  1  1  -2 0  |
+| 0  1  0  0  -2 |
+negative definite: true
+central curve C_8 : self -2, p_a 136
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2}, {1, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 136 vs predicted genus 3 (closure may be singular)
+L2RESULT	2	x^12+y^6+x^3*y^2*z+y*z^2	{1, 2, 5}	CONFIRM	p_a(closure of Y) = 136 vs predicted genus 3 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    4
+char k = 2,  n = 3,  f = x  + y  + y*z
+weights w = {1, 2, 6},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4
+  degenerate face: In_v(f) = x  + y
+Newton non-degenerate: false (7 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_6  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_6  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 5}  ->  1/6(1,5)  HJ chain {2, 2, 2, 2, 2}
+                                        3
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2, 2}), (1, {2})},  total exceptional curves 7
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 9 rays, 13 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 13 charts : true
+exceptional divisors meeting the strict transform: 6  rays {{1, 2, 6}, {1, 1, 3}, {1, 1, 1}, {1, 1, 2}, {1, 2, 4}, {1, 2, 5}}
+curve components of the divisors D_u meeting the strict transform: 10  (exceptional: 7)
+exceptional curves:
+  C_2: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 6}  p_a 0  closureSmooth true  self -2
+  C_3: V{{0, 1, 0}, {1, 2, 5}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 1, 3}}  mult {1, 4}  p_a 0  closureSmooth true  self -2
+  C_5: V{{0, 1, 0}, {1, 1, 2}}  mult {5, 1}  p_a 0  closureSmooth true  self -2
+  C_6: V{{0, 1, 0}, {1, 2, 4}}  mult {2, 1}  p_a 0  closureSmooth true  self -2
+  C_8: in D_{1, 2, 6} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+  C_9: in D_{1, 1, 3}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 0  0  1  0  0  0  |
+| 0  -2 0  0  1  1  0  |
+| 0  0  -2 1  1  0  0  |
+| 1  0  1  -2 0  0  0  |
+| 0  1  1  0  -2 0  0  |
+| 0  1  0  0  0  -2 1  |
+| 0  0  0  0  0  1  -2 |
+negative definite: true
+central curve C_8 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2, 2, 2, 2, 2}, {1, 0, 0, 0, 0}), (true, {2}, {1})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^8+y^4+y*z	{1, 2, 6}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+
+==== L0: quasi-homogeneity and isolatedness ====
+                          8    4 2    4    2
+char k = 2,  n = 3,  f = x  + x y  + y  + x z + y*z
+weights w = {1, 2, 6},  degree d = 8
+p | w_i for i in {1, 2}    p | d : true
+Sing(X) = V(f, df) has dimension 0  ->  A4 (isolated) : OK
+convenient (pure power of every variable present): false
+                              8    4 2    4
+  degenerate face: In_v(f) = x  + x y  + y
+Newton non-degenerate: false (9 initial forms checked)  (L2 may fail; not a counterexample to M)
+
+Stabilizer strata on Y = Proj R (K = indices of nonzero coordinates):
+  K = {2}  mu_6  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+  K = {1, 2}  mu_2  dim in Proj = 0   <-- p | r : not etale, tame but not DM
+
+==== P: predicted local structure of X' (from tangent weights) ====
+  K = {2}  mu_6  point(s) ideal (y, x)  residue deg 1  tangent weights {1, 5}  ->  1/6(1,5)  HJ chain {2, 2, 2, 2, 2}
+                                        3
+  K = {1, 2}  mu_2  point(s) ideal (x, y  + z)  residue deg 1  tangent weights {1, 1}  ->  1/2(1,1)  HJ chain {2}
+
+predicted: central curve Y of genus 0 with Y^2 = -2,  arms {(1, {2, 2, 2, 2, 2}), (1, {2})},  total exceptional curves 7
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 9 rays, 13 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 13 charts : true
+exceptional divisors meeting the strict transform: 6  rays {{1, 2, 6}, {1, 1, 3}, {1, 1, 1}, {1, 1, 2}, {1, 2, 4}, {1, 2, 5}}
+curve components of the divisors D_u meeting the strict transform: 11  (exceptional: 7)
+exceptional curves:
+  C_3: V{{0, 1, 0}, {1, 1, 1}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_4: V{{0, 1, 0}, {1, 1, 3}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_5: V{{0, 1, 0}, {1, 1, 2}}  mult {1, 1}  p_a 0  closureSmooth true  self -2
+  C_7: in D_{1, 2, 6} (central Y)  mult {1}  p_a 3  closureSmooth false  self -2
+  C_8: in D_{1, 1, 3}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_9: in D_{1, 2, 4}  mult {1}  p_a 0  closureSmooth true  self -2
+  C_10: in D_{1, 2, 5}  mult {1}  p_a 0  closureSmooth true  self -2
+intersection matrix of the exceptional curves:
+| -2 0  1  0  0  0  0  |
+| 0  -2 1  0  0  1  0  |
+| 1  1  -2 0  0  0  0  |
+| 0  0  0  -2 1  0  1  |
+| 0  0  0  1  -2 0  0  |
+| 0  1  0  0  0  -2 1  |
+| 0  0  0  1  0  1  -2 |
+negative definite: true
+central curve C_7 : self -2, p_a 3
+arms from the centre (chain?, -self-intersections, intersection with centre): {(true, {2}, {1}), (true, {2, 2, 2, 2, 2}, {1, 0, 0, 0, 0})}
+
+==== verdict ====
+verdict: CONFIRM   p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
+L2RESULT	2	x^8+x^4*y^2+y^4+x^2*z+y*z	{1, 2, 6}	CONFIRM	p_a(closure of Y) = 3 vs predicted genus 0 (closure may be singular)
