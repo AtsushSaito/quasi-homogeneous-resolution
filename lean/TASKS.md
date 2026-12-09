@@ -55,8 +55,8 @@ New tasks may be appended; existing lines are never deleted (mark them done or b
 | T047 | C | (C01) Paper: write §3 of lean/PLAN-scheme-M.md as a full proof (docs/notes-ja), every lemma with all hypotheses | T044 | doing(2026-12-10) |
 | T048 | C | (C01b) Independent adversarial review of T047: try to break the index computation (d), the certificates (g), Lemma 2 and Lemma F1 (linearisation for p | r, definition of G″); go/no-go for route C | T047 | todo |
 | T049 | C | (C02) Macaulay2: implement one step A ↦ A″ for graded quotients of polynomial rings, iterate, test smoothness of the final charts; ≥ 10 catalog samples incl. p | r, a non-hypersurface, dimension 3; record failures | T044 | doing(2026-12-10) |
-| T050 | C/M1 | (C03, C04) Spec + proof: GradedUnitsRetract (L1, L2), ProjSmoothOfAway (L5) from the appendix of the plan | T044 | doing(2026-12-10) |
-| T051 | C/M1 | (C07) Spec + proof: IsRaySubring, RaySubringFiniteType (L6) with AddSubmonoid.fg_eqLocusM; existence of a ray subring | T044 | doing(2026-12-10) |
-| T052 | C/M1 | (C05, C06) grading type decision; stabLattice, StabMonoidIsGroup (L3); FreeQuotientSmooth (L4) | T050, T051 | todo |
+| T050 | C/M1 | (C03, C04) Spec + proof: GradedUnitsRetract (L1, L2), ProjSmoothOfAway (L5) from the appendix of the plan | T044 | done(branch lean/auto-queue-2026-12-09) — 7 props in Spec/RouteCUnits.lean, Spec/RouteCProjSmooth.lean, all compile locally (draft), genuine Algebra.Smooth; not stated: units only on a finite-index subgroup (needed for L4) |
+| T051 | C/M1 | (C07) Spec + proof: IsRaySubring, RaySubringFiniteType (L6) with AddSubmonoid.fg_eqLocusM; existence of a ray subring | T044 | done(branch lean/auto-queue-2026-12-09) — 4 props in Spec/RouteCRay.lean compile locally (draft); FINDING: unrestricted existence is false (χ = 0), RaySubringExists carries injectivity of j ↦ j•χ |
+| T052 | C/M1 | (C05, C06) grading type decision; stabLattice, StabMonoidIsGroup (L3); FreeQuotientSmooth (L4) | T050, T051 | doing(2026-12-10) |
 | T053 | C/M2 | (C08, C09) R[s] as ℤ-graded algebra, PuncturedSmoothAway (L9), ProjDomainIrreducible (L7), ProjIsoOverUnitLocus (L10), StatementMSchemeFree (T1) | T052 | todo |
 | T054 | C/M3 | (C10) Spec draft: WeightedReesSmooth, MonomialWeightedRees, Linearisation; experiments | T048 | todo |

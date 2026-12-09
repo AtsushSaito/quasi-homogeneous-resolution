@@ -269,3 +269,18 @@ Ideal.IsPrime.homogeneousCore needs a linearly ordered grading type.  T033/T045/
 route C; T039 is.  The human asked for "stacks and destackification from scratch"; route C replaces
 them, so its adoption is needs-human.  Meanwhile started: T047 (full paper proof), T049 (Macaulay2
 test), T050, T051 (milestone M1, needed by route B as well).
+
+## 2026-12-10 — T050, T051 (route C milestone M1, first half)
+T050: Spec/RouteCUnits.lean (RouteCFormallySmoothOfRetract, RouteCSmoothOfRetract,
+RouteCGradedUnitsFormallySmooth, RouteCGradedUnitsSmooth, RouteCGradedUnitsSmoothOfBasis) and
+Spec/RouteCProjSmooth.lean (RouteCProjSmoothOfAwayCover, RouteCProjSmoothOfAway); proofs in
+RouteC/Units.lean, RouteC/ProjSmooth.lean.  The smooth versions are genuine Algebra.Smooth: a retract of
+a finitely presented algebra is finitely presented.  No erw.  Base k any commutative ring.  Not stated:
+L2 with homogeneous units only on a subgroup of finite index (needed for L4).
+T051: Spec/RouteCRay.lean (IsRaySubring; RaySubringExists, RayGradeZeroFiniteType,
+RaySubringFiniteTypeOver, RaySubringFiniteType); proofs in RouteC/Ray.lean via Gordan
+(AddSubmonoid.fg_eqLocusM).  FINDING: with φ landing in A the predicate is the internal sum, so
+unrestricted existence is false (A = ℤ trivially graded, χ = 0); RaySubringExists carries
+`Function.Injective (fun j : ℕ => j • χ)`.  Not stated: finite presentation, torsion χ.
+verify.sh (draft), last lines: `coverage: 33 targets proved / 35 propositions stated`,
+`DRAFT PASS: 33 targets (not yet 'verified': spec review pending)`.

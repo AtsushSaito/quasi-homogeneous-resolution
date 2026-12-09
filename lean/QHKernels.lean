@@ -14,3 +14,9 @@ import QHKernels.StackyFan.Step
 import QHKernels.StackyFan.Box
 import QHKernels.StackyFan.AlgB
 import QHKernels.StackyFan.AlgA
+import QHKernels.Spec.RouteCUnits
+import QHKernels.Spec.RouteCProjSmooth
+import QHKernels.RouteC.Units
+import QHKernels.RouteC.ProjSmooth
+import QHKernels.Spec.RouteCRay
+import QHKernels.RouteC.Ray
