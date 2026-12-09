@@ -1,0 +1,28 @@
+CURVE	p=3	a=6	f=x^6*y+x^6+x^3*y^2+y^4
+STEP1-CENTRE	p=3	a=6	order nu=4	(2.1) holds: true	delta=3/2	delta integer (necessary for solvable): false	in_delta(f)=x^6+x^3*y^2+y^4	invariant=(4,6)
+STEP1-WEIGHTS	p=3	a=6	w(x)=2	w(y)=3
+STEP1-TRANSFORM	p=3	a=6	f(s^2 x1, s^3 y1) = s^12 * (x1^6*y1*s^3+x1^6+x1^3*y1^2+y1^4)
+STEP1-SING	p=3	a=6	singular locus of V(f1) on B_+ : ideal(s,x1^3-y1^2)	non-transverse locus of V(f1) and E1={s=0} : ideal(s,x1^3-y1^2)
+STEP1-ORDER	p=3	a=6	P0=(1,1,0) lies on the non-transverse locus: true	order of f1 at P0 (on B_+) = 2	log order (order of f1 restricted to s=0) = 2	(order before = 4)
+STEP1-SLICE-WARNING	p=3	a=6	on the slice x1=1 at y1=1: order of f1 = 2, of f1 restricted to s=0 = 2	slice etale over the stack: true
+STEP1-STAB	p=3	a=6	point (1,0,0): mu_2 on (y1,s) weights {1, 1}  f1 there = 1	point (0,1,0): mu_3 on (x1,s) weights {2, 2}  f1 there = 1	p divides a weight: that stabiliser is not reduced (tame, not Deligne-Mumford)
+LOCAL	p=3	a=6	A=y1^2/x1^3, b=s*y1/x1, t=A-1 :  f1/x1^6 * A^1 == t^3+b^3+t^2 : true	E1 = {b=0} near P=(t,b)=(0,0)
+STEP2-AQS	p=3	a=6	curve at P: t^3+b^3+t^2	order nu=2	(2.1) holds: true	delta=3/2	in_delta=b^3+t^2	invariant=(2,3)  second AQS centre (t^2, b^3)
+STEP2-WEIGHTS	p=3	a=6	w(t)=3	w(b)=2	source: AQS centre
+STEP2-TRANSFORM	p=3	a=6	g(sg^3 t1, sg^2 b1) = sg^6 * (t1^3*sg^3+b1^3+t1^2)	E2={sg=0}, E1'={b1=0}
+STEP2-SNC	p=3	a=6	stratum C2	nonempty	normal crossings there: true
+STEP2-SNC	p=3	a=6	stratum C2,E2	nonempty	normal crossings there: true
+STEP2-SNC	p=3	a=6	stratum C2,E1'	empty	normal crossings there: true
+STEP2-SNC	p=3	a=6	stratum C2,E1',E2	empty	normal crossings there: true
+STEP2-SNC	p=3	a=6	stratum E1',E2	nonempty	normal crossings there: true
+STEP2-RESULT	p=3	a=6	C2 + E1' + E2 has simple normal crossings on the stack: true
+STEP2-STAB	p=3	a=6	point (t1,b1,sg)=(1,0,0) [on E1' and E2]: mu_3 on (b1,sg) weights {2, 2}  g2 there = 1	point (0,1,0) [on E2 and the curvette t1=0]: mu_2 on (t1,sg) weights {1, 1}  g2 there = 1	p divides a weight: that stabiliser is not reduced
+DESTACK-GLOBAL1	p=3	a=6	stacky fan of the first weighted blow-up: smooth after destackify: true	rays={{1, 0}, {2, 3}, {0, 1}, {1, 2}, {1, 1}}	labels={1, 1, 1, 2, 3}	chain (-self-intersections of interior rays, from (1,0) to (0,1)) = {3, 1, 2}
+DESTACK-LOCAL	p=3	a=6	Q1 = [A^2/mu_2] weights {1, 1}	axes: x-axis' , E1	stacky fan rays {{0, 1}, {2, 1}} labels {1, 1}	after destackify: smooth true, 3 rays	chain {2}	minimal {2}	Hirzebruch-Jung 1/2(1,1) = {2}	agree: true
+DESTACK-LOCAL	p=3	a=6	Q2 = [A^2/mu_3] weights {2, 2}	axes: y-axis' , E1	stacky fan rays {{0, 1}, {3, 2}} labels {1, 1}	after destackify: smooth true, 3 rays	chain {3}	minimal {3}	Hirzebruch-Jung 1/3(1,1) = {3}	agree: true
+DESTACK-LOCAL	p=3	a=6	Q3 = [A^2/mu_3] weights {2, 2}	axes: E1 , E2	stacky fan rays {{0, 1}, {3, 2}} labels {1, 1}	after destackify: smooth true, 3 rays	chain {3}	minimal {3}	Hirzebruch-Jung 1/3(1,1) = {3}	agree: true
+DESTACK-LOCAL	p=3	a=6	Q4 = [A^2/mu_2] weights {1, 1}	axes: cuspidal curvette {t=0}' , E2	stacky fan rays {{0, 1}, {2, 1}} labels {1, 1}	after destackify: smooth true, 3 rays	chain {2}	minimal {2}	Hirzebruch-Jung 1/2(1,1) = {2}	agree: true
+GRAPH-STACK	p=3	a=6	vertices(self-int)={(E1,-2), (E2,-1), (F1,-2), (F2,-3), (F3,-3), (F4,-2)}	edges={{F1, E1}, {F2, E1}, {E1, F3}, {F3, E2}, {F4, E2}}	curve at {E2}	all self-intersections integral: true	blows down to a smooth point: true
+GRAPH-CLASSICAL	p=3	a=6	blow-ups=6	multiplicities={4, 2, 2, 2, 1, 1}	vertices(self-int)={(E1,-3), (E2,-2), (E3,-2), (E4,-3), (E5,-2), (E6,-1)}	edges={{E2, E3}, {E1, E3}, {E3, E4}, {E5, E6}, {E4, E6}}	curve at {E6}	non-rational centre met: false
+COMPARE	p=3	a=6	signature(stack)={{-3, {-2}, 0}, {-3, {-2, -1}, 0}, {-2, {-3, -3, -2}, 0}, {-2, {-2}, 0}, {-2, {-1}, 0}, {-1, {-3, -2}, 1}}	signature(classical)={{-3, {-2}, 0}, {-3, {-2, -1}, 0}, {-2, {-3, -3, -2}, 0}, {-2, {-2}, 0}, {-2, {-1}, 0}, {-1, {-3, -2}, 1}}	equal: true
+DONE	p=3	a=6

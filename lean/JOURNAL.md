@@ -180,3 +180,29 @@ Macaulay2.
   over Kodaira-vanishing counterexamples were not computed (T036).
 
 Unrequested change kept: three rows added to scripts/README.md.  T028, T030, T031: see the next entry.
+
+## 2026-12-10 — T030, T028, T031 (same queue run; the subagent was interrupted by a restart and resumed)
+T030: plane curves (y²−x³)² + x^a y, a = 5 (the task) and a = 6 (companion added), p = 0, 2, 3, 5.
+Computed I(f,x), I(f,y), I(f,y²−x³) = 4, 6, 13 (resp. 4, 6, 15), δ = 8 (resp. 9) in every characteristic
+(p = 0: δ from Milnor's formula; integralClosure over QQ did not return).  In the plane: a = 5 strict
+transform smooth but tangent (length 2) to D_(2,3) — toricResolve reports allSmooth = true although this
+is not an embedded resolution (it tests smoothness only; T041); a = 6 strict transform singular.
+Coordinate changes tried (38/156/348/600 for p = 2/0/3/5, sampled for p = 3, 5): none non-degenerate.
+Re-embedding u = y²−x³ with weights (4,6,13) / (4,6,15): smooth and transverse to all boundary strata
+on two fans, 16/16; a control fan without that ray fails.  The four char-2 candidates of T021/T022:
+smooth and transverse to the exceptional divisors as given; every failing stratum involves a coordinate
+hyperplane.  After re-embedding, on the Newton-product fan: the two controls and one candidate are
+transverse to all strata; the other three candidates NOT COMPUTED (1500 s and 3600 s limits; T042).
+Fan sizes varied between runs (random state suspected, not confirmed).  One NOT-COMPUTED line in
+surf_1.log was added by hand and says so.
+T028: first centre has weights (2,3), invariant (4,6), both curves, all p.  For a = 5 the AQS
+(non-logarithmic, 2507.01232v3 Thm 1.2) sequence ends after one step; the second blow-up (weights (1,2))
+is our logarithmic choice, not AQS.  For a = 6 the second AQS centre has weights (3,2).  The stack after
+step 2 is only locally toric; destackify on the local models gives the Hirzebruch–Jung chains; the
+assembled graph equals the classical point-blow-up graph in the same characteristic, 8/8 (E₁, E₂
+self-intersections by hand formulas; comparison by a degree/neighbour signature).  Pitfall: in char 2
+the μ₂ slice x′ = 1 is not étale and gives wrong orders (same phenomenon as in T010).
+arXiv:2412.16426: abstract and introduction only.
+T031: docs/notes-ja/toric-limits-synthesis-2026-12-09.md; two rows are "conjectured".
+No Lean file touched since the previous entry; verify.sh last line unchanged
+(`DRAFT PASS: 17 targets (not yet 'verified': spec review pending)`).
