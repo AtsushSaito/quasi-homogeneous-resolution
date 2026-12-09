@@ -253,3 +253,19 @@ the review records it).  X′_rig = X′ here, so the rigidification concern is 
 verify.sh (draft), last lines: `coverage: 22 targets proved / 24 propositions stated`,
 `DRAFT PASS: 22 targets (not yet 'verified': spec review pending)`.
 Unproved stated props: StatementMScheme, StatementMSchemeIsoOffVertex.
+
+## 2026-12-10 — T044 (design: Lean route to StatementMScheme)
+lean/PLAN-scheme-M.md written by a subagent.  Route A (general stacks, >100k lines), route B (Bergh made
+equivariant on pairs (U, torus), 30–50k lines, fallback), route C (recommended, 13–20k lines; all line
+counts are guesses): ℤ^n-graded rings only, quotient taken once as Mathlib's Proj of a ray subring,
+stabilisers removed by weighted blow-ups of fixed loci of cyclic subgroups of the torus,
+A ↦ A[a·t^{ω(a)}, t^{-r}], ending with a free action.  Route C does NOT use Bergh, stacks or fans; its
+argument is new and UNREVIEWED; it yields a different X′ from docs/MATH.md.  One geometric lemma carries
+the weight (F1: weighted Rees algebra of a smooth ℤ/r-graded algebra is smooth), untried in Lean.
+Experiments with `lake env lean` (not the gate) compile: retract lemma, graded units ⇒ degree-0 part
+formally smooth, Proj smooth from smooth charts.  Findings: the root stack must be written
+A[z,h,h⁻¹]/(s − h z^r) (A[z]/(z^r − s) can be singular when p | r); the case R = k must be split off;
+Ideal.IsPrime.homogeneousCore needs a linearly ordered grading type.  T033/T045/T046 (fans) are not on
+route C; T039 is.  The human asked for "stacks and destackification from scratch"; route C replaces
+them, so its adoption is needs-human.  Meanwhile started: T047 (full paper proof), T049 (Macaulay2
+test), T050, T051 (milestone M1, needed by route B as well).
