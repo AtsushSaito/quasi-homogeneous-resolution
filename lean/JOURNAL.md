@@ -284,3 +284,20 @@ unrestricted existence is false (A = ℤ trivially graded, χ = 0); RaySubringEx
 `Function.Injective (fun j : ℕ => j • χ)`.  Not stated: finite presentation, torsion χ.
 verify.sh (draft), last lines: `coverage: 33 targets proved / 35 propositions stated`,
 `DRAFT PASS: 33 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — T052 (route C milestone M1, second half)
+Grading type decision: no order in any signature; statements needing a homogeneous prime over an ideal
+assume a ℤ-basis of the grading group and put the lexicographic order on it inside the proof
+(Ideal.IsPrime.homogeneousCore).  Gradings by Lex (Fin n → ℤ) failed twice (GradedRing instance not
+found; DecidableEq instances not rfl-equal).
+Spec/RouteCFree.lean (unreviewed): stabLattice; StabMonoidNegMem, StabMonoidIsGroup (L3),
+HomogeneousPrimeOverGradeZero, FreeLocalHomogeneousUnits, FreeQuotientSmoothAway, FreeQuotientSmooth (L4).
+Proofs: RouteC/Free.lean, RouteC/FreeSmooth.lean.  L3: the plan's ideal is the kernel of a ring map
+A → A/P, prime without any order.  L4: k any commutative ring, grading group with a finite ℤ-basis;
+(A_0)_h is a retract of A_h, no grading on the localisation needed.
+FINDING: "a proper ideal of A_0 lies in a homogeneous prime" is false with torsion
+(k[x]/(x²−1), ℤ/2-graded, has no homogeneous prime).
+Not stated: L4 for A_f at a homogeneous f (needs a GradedAlgebra structure on Localization.Away f, not in
+Mathlib; T053); torsion grading groups.
+verify.sh (draft), last lines: `coverage: 39 targets proved / 41 propositions stated`,
+`DRAFT PASS: 39 targets (not yet 'verified': spec review pending)`.

@@ -20,3 +20,6 @@ import QHKernels.RouteC.Units
 import QHKernels.RouteC.ProjSmooth
 import QHKernels.Spec.RouteCRay
 import QHKernels.RouteC.Ray
+import QHKernels.Spec.RouteCFree
+import QHKernels.RouteC.Free
+import QHKernels.RouteC.FreeSmooth

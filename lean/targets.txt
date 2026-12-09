@@ -34,3 +34,9 @@ QHKernels.RouteC.raySubringExists QHKernels.Spec.RaySubringExists
 QHKernels.RouteC.rayGradeZeroFiniteType QHKernels.Spec.RayGradeZeroFiniteType
 QHKernels.RouteC.raySubringFiniteTypeOver QHKernels.Spec.RaySubringFiniteTypeOver
 QHKernels.RouteC.raySubringFiniteType QHKernels.Spec.RaySubringFiniteType
+QHKernels.RouteC.stabMonoidNegMem QHKernels.Spec.StabMonoidNegMem
+QHKernels.RouteC.stabMonoidIsGroup QHKernels.Spec.StabMonoidIsGroup
+QHKernels.RouteC.homogeneousPrimeOverGradeZero QHKernels.Spec.HomogeneousPrimeOverGradeZero
+QHKernels.RouteC.freeLocalHomogeneousUnits QHKernels.Spec.FreeLocalHomogeneousUnits
+QHKernels.RouteC.freeQuotientSmoothAway QHKernels.Spec.FreeQuotientSmoothAway
+QHKernels.RouteC.freeQuotientSmooth QHKernels.Spec.FreeQuotientSmooth
