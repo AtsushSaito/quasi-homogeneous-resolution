@@ -13,3 +13,4 @@ import QHKernels.StackyFan.Basic
 import QHKernels.StackyFan.Step
 import QHKernels.StackyFan.Box
 import QHKernels.StackyFan.AlgB
+import QHKernels.StackyFan.AlgA

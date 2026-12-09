@@ -22,3 +22,4 @@ QHKernels.weightedReesExists QHKernels.Spec.WeightedReesExists
 QHKernels.projWeightedReesProper QHKernels.Spec.ProjWeightedReesProper
 QHKernels.stackyFan4 QHKernels.Spec.StackyFan4
 QHKernels.stackyFanAlgB QHKernels.Spec.StackyFanAlgB
+QHKernels.stackyFanAlgA QHKernels.Spec.StackyFanAlgA

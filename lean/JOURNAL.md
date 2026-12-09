@@ -235,3 +235,21 @@ An independent adversarial review is running.
 verify.sh (draft), last lines: `coverage: 21 targets proved / 24 propositions stated`,
 `DRAFT PASS: 21 targets (not yet 'verified': spec review pending)`.
 Unproved stated props: StackyFanAlgA, StatementMScheme, StatementMSchemeIsoOffVertex.
+
+## 2026-12-10 — T046, T043 review
+T046: stackyFanAlgA (QHKernels/StackyFan/AlgA.lean, 733 lines); Spec/StackyFan.lean unchanged.  Bergh's
+Algorithm A, existence only.  One round: a distinguished ray not independent in σ gives a box point x
+with non-zero coordinate there; root only the distinguished rays of its support (A3); inner loop A4–A5
+by induction on a bound of the remaining coefficients.  Measure: a ↦ Σ_{c, nd(c) ≥ a} (#c+1)^(mult c),
+lexicographic from the top index (Pi.Lex.wellFounded); no multiset order needed.  The hypothesis
+D ⊆ F.rays is not used.
+T043 review (independent subagent, sources re-downloaded): no FATAL issue.  Theorem S is CONDITIONAL on
+Bergh–Rydh Theorem B and its functoriality clause (arXiv v1 preprint; proof not checked by anyone here).
+Lemma P re-derived and hand-tested on [A²/μ_2] char 2, [A¹/μ_p], [A²/μ_p] weights (1,0).  Gaps: finite
+diagonal of Y only cited (direct computation supplied in the review); coarse space of Y relies on
+unreviewed Prop 2.1 (re-derived, no error found); classical facts used without the originals.  Minor
+error in the note's §0 example: stabilisers of x²+y³+z⁷ are μ_2, μ_3, μ_7, not μ_14 (note left unedited;
+the review records it).  X′_rig = X′ here, so the rigidification concern is vacuous.
+verify.sh (draft), last lines: `coverage: 22 targets proved / 24 propositions stated`,
+`DRAFT PASS: 22 targets (not yet 'verified': spec review pending)`.
+Unproved stated props: StatementMScheme, StatementMSchemeIsoOffVertex.
