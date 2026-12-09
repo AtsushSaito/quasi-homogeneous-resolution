@@ -1,0 +1,56 @@
+T019 summary (from results/rat/T019_ftest.log); TestIdeals 1.01
+rows: 361   failed runs: 0
+not computed (nc) per column: {'fedder': 0, 'tiFRegular': 0, 'tiFRational': 0, 'tiFPure': 0, 'tau': 0}
+Glassbrenner search ended without a certificate (not a negative answer): 217
+inconsistencies between the tests: 0
+
+rows with d < sum_w: 163 ; with d >= sum_w: 198
+d >= sum_w rows that are F-rational (expected none): 0
+d >= sum_w rows, isFPure: {'false': 192, 'true': 6}
+
+d < sum_w rows, by characteristic:  p : total, F-rational (isFRational true), not F-rational, nc
+  p=2 : 24, 12, 12, 0
+  p=3 : 47, 42, 5, 0
+  p=5 : 47, 45, 2, 0
+  p=7 : 45, 45, 0, 0
+d < sum_w rows, by characteristic and number of variables n:  (p, n) : total, F-rational, not F-rational
+   (2, 3) : 21 11 10
+   (2, 4) : 3 1 2
+   (3, 3) : 27 22 5
+   (3, 4) : 10 10 0
+   (3, 5) : 6 6 0
+   (3, 6) : 3 3 0
+   (3, 7) : 1 1 0
+   (5, 3) : 28 26 2
+   (5, 4) : 12 12 0
+   (5, 5) : 4 4 0
+   (5, 6) : 2 2 0
+   (5, 7) : 1 1 0
+   (7, 3) : 28 28 0
+   (7, 4) : 11 11 0
+   (7, 5) : 4 4 0
+   (7, 6) : 2 2 0
+
+d < sum_w and NOT F-rational (the rows where 'rational' and 'F-rational' differ):
+  DIFF	D40_p2	p=2	n=3	d=6	sum_w=7	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	D60_p2	p=2	n=3	d=10	sum_w=11	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	D80_p2	p=2	n=3	d=14	sum_w=15	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,x,y^2)
+  DIFF	D50_p2	p=2	n=3	d=8	sum_w=9	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	D70_p2	p=2	n=3	d=12	sum_w=13	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E60_p2	p=2	n=3	d=12	sum_w=13	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E7_p2	p=2	n=3	d=18	sum_w=19	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E8_p2	p=2	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,x,y^2)
+  DIFF	E6_p3	p=3	n=3	d=12	sum_w=13	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E7_p3	p=3	n=3	d=18	sum_w=19	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E8_p3	p=3	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	E8_p5	p=5	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	BP233_p2	p=2	n=3	d=6	sum_w=7	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	BP235_p2	p=2	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(y,x,z^2)
+  DIFF	BP234_p3	p=3	n=3	d=12	sum_w=13	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	BP235_p3	p=3	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	BP235_p5	p=5	n=3	d=30	sum_w=31	Artin=true	Fpure(Fedder)=false	testIdeal=ideal(z,y,x)
+  DIFF	BP2333_p2	p=2	n=4	d=6	sum_w=9	Artin=-	Fpure(Fedder)=false	testIdeal=ideal(u,z,y,x)
+  DIFF	BP3333_p2	p=2	n=4	d=3	sum_w=4	Artin=-	Fpure(Fedder)=false	testIdeal=ideal(u,z,y,x)
+of these, F-pure (Fedder true): 0
+surfaces with d < sum_w: Artin verdicts in T015: {'true': 104}
+F-rational rows with a Glassbrenner certificate: 144 of 144 ; e values: {'1': 144}

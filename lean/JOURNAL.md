@@ -79,3 +79,104 @@ p.14 states it, without proof, citing Bergh Thm 1.1 (divisorialification), not T
 (not in a source): trivial stabiliser ⇒ all of Bergh's invariants vanish ⇒ Algorithm E's centres avoid
 such points, provided the combined invariant compares the independence index first (Prop 6.11 not
 read).  T024 done; T009 blocked on that point; new task T032.  No Lean file touched.
+
+## 2026-12-09 — queue run: T004–T008, T010–T019, T023, T025–T027, T032 (autonomous; no human check)
+One coordinating run with parallel subagents on disjoint files (a deviation from "one run, one task";
+done at the human's request to work through the queue).  Everything below is unreviewed: spec drafts,
+paper arguments and computations on samples.  Details and raw logs are in the notes named per task.
+
+Lean (T004–T008, T012).
+* T004: lean/SURVEY.md, from grep on the pinned Mathlib (913696b2); headers and docstrings read, proofs
+  not.  Present: schemes, Proj, Smooth, IsProper, Scheme.BirationalOver, GrpObj/Hopf algebras,
+  Pseudofunctor.IsStack, fppf/fpqc topologies.  0 hits for the listed regexes: algebraic spaces,
+  algebraic stacks, quotient stacks, coarse spaces, blow-ups, root stacks, toric varieties, group-scheme
+  actions.  "Not found" = those regexes only.
+* T005: Spec/Rees.lean.  B = R[s] modelled as Polynomial R with explicit degree pieces (sets, not a
+  GradedRing instance).  Rees1 (eval at s = 1 is a bijection B_n → R_{≥max(n,0)}), Rees2 (the pieces
+  form a ℤ-grading), Rees3 (weights of s and of R_d).  All three compile.
+* T012: Spec/SemiQH.lean, any commutative ring K.  SemiQH1–5 (f(s^w u) = s^d F iff all monomials have
+  weight ≥ d; F(u,0) = f_d; ∂F/∂u_i at s = 0 is ∂f_d/∂x_i; s^d cancels; point form).  All five compile.
+  Finding: "f = f_d + higher terms" need not be assumed in SemiQH2–5; it follows from the existence of F.
+* T008: Spec/StackyFan.lean (fans in ℤ^n as finite sets of cones of vectors β(ρ); mult = lattice points
+  of the half-open parallelotope; star, root, Step, DistStep).  StackyFan1–3 compile.  StackyFan4,
+  StackyFanAlgA, StackyFanAlgB are stated only; no proof was attempted.  Written from
+  docs/notes-ja/bergh-algorithm.md and the M2 package, not from Bergh's PDF.  Not modelled: torsion in N,
+  the ordering of rays, functoriality.
+* T006: Spec/ProjProper.lean (MemGE, IsWeightedRees, WeightedReesExists, ProjWeightedReesProper), stated
+  only.  Mathlib already has `IsProper (Proj.toSpecZero 𝒜)` for finite type over 𝒜 0, so what remains
+  is finite generation of ⊕ R_{≥n} t^n over R.  The ring is characterised by an injective map into A[X]
+  and quantified over (Mathlib's reesAlgebra covers powers of one ideal only).
+* T007: Spec/StatementM.lean (puncturedSpec, QHSetting, StatementMScheme, StatementMSchemeIsoOffVertex).
+  Statement M itself cannot be stated (no algebraic spaces).  The scheme variant is STRONGER than M; the
+  second def also contains the iso-off-vertex clause that MATH.md does not claim.  Neither is a formal
+  version of M.  puncturedSpec contains one term-mode proof (isOpen_compl) inside a definition.
+* Proof files Rees.lean and StackyFan.lean use the `module` header: a plain file importing Mathlib
+  modules directly triggers a warning that fails --wfail.
+* Environment: lean/.lake/packages is a symlink to the Mathlib build of an earlier session (same
+  lake-manifest.json); nothing was downloaded or rebuilt.
+* verify.sh, last lines (draft mode): `coverage: 17 targets proved / 24 propositions stated`,
+  `DRAFT PASS: 17 targets (not yet 'verified': spec review pending)`.
+  verify.sh --strict: `FAIL (--strict): unreviewed spec files` (the five new Spec/*.lean), as expected.
+  Axioms of the 11 new theorems: [propext, Classical.choice, Quot.sound].
+
+Literature and paper arguments.
+* T032 (and T009): Bergh v1 Prop 6.11 (p.24) is about one invariant and fixes no ordering; E1 (p.33)
+  does not say how the invariants are compared.  Inference: at a point with trivial stabiliser every
+  index is 0 and the divisorial type is least, so the centres avoid it in any monotone order; second
+  route by functoriality of Thm 1.2 for the open immersion.  The stack of Statement M is the
+  Quek–Rydh weighted blow-up with I_n = R_{≥n}; all hypotheses of AQS v3 Thm 5.1 (p.14) hold with
+  C_0 = E.  Open: Bergh omits the final "splitting of components" step (p.36); AQS Thm 5.1 has no proof.
+  Quek–Rydh is not on arXiv (the id 2106.01376 in the coordinator's prompt was wrong); the draft of
+  2022-03-29 from the author's page was read.  Whether T009 is closed is left to the human.
+* T011: M′ is not literally a special case of Włodarczyk Thm 4.2.2 (v4 p.41).  The regularity of the
+  strict transform is, under four extra conditions (k perfect, Y integral near 0, shrink to
+  Sing(Y) = {0}, f_d singular at 0); the G_m-quotient, tameness and Bergh are not in that theorem.
+* T026: no error overturning M″ found.  Five corrections: "G_0 = k" needs F_1 = m (counterexample
+  F_n = (x^{2n})); over the local ring U is not of finite type, so spread the filtration to an affine
+  neighbourhood first; dim ≥ 1 needed; A need not be reduced, so read "birational" as "isomorphism over
+  a dense open"; flatness follows from B ⊂ A[s,s⁻¹].  Corrected statement in the note (T038).
+* T025: appended "11.2 の訂正" to proof-gaps-2026-12-06.md.  dFGPM: algebraically closed field of
+  arbitrary characteristic (p.3), complete local rings (p.4).  Teissier Thm 5.3: rational (Abhyankar)
+  valuations, regularity only at the point picked by the valuation.  Proofs of both papers not read.
+* T013: with Z = V(R_+) in place of the vertex, R a domain, R_+ ≠ 0, X∖Z smooth, the proof of M goes
+  through; no step uses R_0 = k.  E is proper over Spec R_0, not over k; the map may modify all of Z.
+  Five examples in the note; no resolution was computed for them.
+* T014: R^iπ_*O = [H^{i+1}_m(R)]_{≥0} (i ≥ 1), via Bergh–Lunts–Schnürer 1601.04465 Ex. 4.6 p.15 and
+  Lemma 4.5 p.14.  FINDING: this is only the O-only notion of rational.  With the definitions used in
+  characteristic p (Kempf/KKMS, CR 2011, BKR 2025) the criterion is "R Cohen–Macaulay and a(R) < 0".
+  For hypersurfaces all agree: d < Σ w_i.  Kovács 1703.02269 is withdrawn and was not used.
+* T016 (partial): Watanabe 1981 Thm 3.3 gives the formula in char 0 only (explicit, p.209).  No char-p
+  source found (narrow search).  Flenner 1981 and Watanabe 1983 were NOT obtained (T035).
+* T017: ω_{U/μ_r} = (π_*ω_U)^{μ_r} holds for p | r as modules (direct computation, linear diagonal
+  actions), not via pullback of forms (char 2, 1/2(1,1): the pullback is 0).  GR vanishing iff
+  [H^j_m(R)]_{<0} = 0 for 2 ≤ j ≤ D−1; automatic for Cohen–Macaulay R and for D = 2.  The Kodaira form
+  needs ω(n) = (K_R(n))~; the naive rounding gives a false counterexample (E_8, n = 1).  Duality
+  statements were used from memory.
+
+Macaulay2.
+* T010: 18 samples × 3 perturbations, p = 2, 3, 5, 3–5 variables: strict transform smooth along E in
+  54/54 (G_m-atlas V(F)).  The slices u_i = 1 named in the task are not charts when p | w_i (40 of 54
+  rows have a singular slice, always at such an index).  Negative controls: 4 of 5 singular; x²+y³ with
+  weights (1,1) is smooth along E, so the remark in proof-gaps §5 means "the hypothesis fails" only.
+* T023: 18 non-isolated non-degenerate samples.  toricResolve as is: 0/18 (not a bug: its fan is built
+  without looking at f and the map is an isomorphism off the origin).  Smooth refinement of the normal
+  fan, built in the script: compatible with the Gröbner fan and smooth in every chart, 18/18.
+  FINDING on the corpus (393 examined, 47 skipped): the toricResolve fan is compatible for all 283
+  convenient samples and for none of the 110 non-convenient ones; 107 of those are CONFIRM, so for them
+  AGMM Thm 1.3 does not apply and the evidence is the direct computation only (T037).
+* T027: gr computed in two ways, agreeing on 33 rows: 9 complete intersections (12 rows) and 4
+  non-Gorenstein families (21 rows), all with gr = the graded ideal and (A4).  3 rows not computed in
+  120 s.  Negative control (y²−x³)²+x⁵y: non-reduced for all 225 weights, p = 2, 3, 5.  Only the
+  hypothesis of M″ was tested.
+* T015: 302 surface rows recomputed; `d < Σw` and Artin (Laufer's Z, p_a(Z) = 0) agree on 302/302
+  (104 rational, 198 not).  Caveats: the central genus fed to Artin is genusPred, pinned independently
+  on 285 rows only; on 12 rows the "non-rational" verdict depends on it.  Taking the printed p_a of
+  non-central curves at face value gives 4 disagreements (E7_p2/3/5/7); Baker's bound (cited, not
+  checked) gives genus 0 and agreement.  rat_graph_all.sh was not run end to end (T040).
+* T019: 361 CONFIRM rows; Fedder, Glassbrenner (own code) and TestIdeals 1.01 agree.  Of 163 rows with
+  d < Σw, 19 are not F-rational: p = 2: 12, p = 3: 5, p = 5: 2 (E8, BP235), p = 7: 0.
+* T018: 12 hypersurfaces and 11 non-CM examples (cones over E×P¹, E×E, a section ring of C×P¹):
+  H^i(Proj R, ω(n)) = 0 for n ≥ 1 in all 23.  The failure the task expected was not observed.  Cones
+  over Kodaira-vanishing counterexamples were not computed (T036).
+
+Unrequested change kept: three rows added to scripts/README.md.  T028, T030, T031: see the next entry.

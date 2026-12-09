@@ -7,3 +7,14 @@ QHKernels.k3 QHKernels.Spec.K3
 QHKernels.k4 QHKernels.Spec.K4
 QHKernels.k5 QHKernels.Spec.K5
 QHKernels.k6 QHKernels.Spec.K6
+QHKernels.rees1 QHKernels.Spec.Rees1
+QHKernels.rees2 QHKernels.Spec.Rees2
+QHKernels.rees3 QHKernels.Spec.Rees3
+QHKernels.semiQH1 QHKernels.Spec.SemiQH1
+QHKernels.semiQH2 QHKernels.Spec.SemiQH2
+QHKernels.semiQH3 QHKernels.Spec.SemiQH3
+QHKernels.semiQH4 QHKernels.Spec.SemiQH4
+QHKernels.semiQH5 QHKernels.Spec.SemiQH5
+QHKernels.stackyFan1 QHKernels.Spec.StackyFan1
+QHKernels.stackyFan2 QHKernels.Spec.StackyFan2
+QHKernels.stackyFan3 QHKernels.Spec.StackyFan3

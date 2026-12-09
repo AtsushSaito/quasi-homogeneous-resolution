@@ -195,3 +195,53 @@ Włodarczyk の「almost homogeneous」の定理と同じ内容である可能�
 M″ の主張は既知の枠組み（Włodarczyk、Quek–Rydh、Abramovich–Quek–Schober）の中にあり、新しい定理ではないと考えられる。
 意味のある問いは「正標数・高次元で、有限回の重み付き blow-up のたびに gr が孤立型（または次の段で扱える型）になるクラスは何か」。
 曲線では Abramovich–Quek–Schober が解決済み。次元 ≥ 3 は開いている。
+
+### 11.2 の訂正（2026-12-09、T025）
+
+> 作業メモ。AI アシスタント（Claude）が arXiv 版 PDF を読んで書いた。人間のレビュー前。11.2 の本文は書き換えず、ここに訂正を足す。
+> 読んだ版：Teissier arXiv:1401.5204**v4**（2016-02-09、66 頁）、de Felipe–González Pérez–Mourtada arXiv:2110.11276**v2**（2022-10-24、40 頁）。頁は arXiv 版の頁。
+> 読んだ範囲：Teissier は 1 節、3 節の Def 3.1〜Remarks 3.9 と Prop 3.20・3.21 の文面、5 節、7 節の Remark 7.19〜Thm 7.27 の文面、11 節。
+> dFGPM は Introduction、Def 1.8、Cor 1.17・1.19、Thm 1.22・2.27・3.34・3.40 の文面。**どちらも証明の本体は未読**（Teissier の 3 節 b) の証明・4 節・6 節・7.1〜7.3 節・8〜10 節、dFGPM の 2・3 節の本体）。
+> 区別：(a) = 原典に書いてある、(b) = 私の推論、(c) = 未解決・未確認。
+
+**結論。** 11.2 の Teissier と dFGPM の 2 項目に、はっきりした誤りは見つからなかった。不正確な点が 5 つ、書き落としが 4 つある。
+いちばん効くのは次の 2 点である。(1) dFGPM の「標数の仮定は未確認」は「任意標数の代数閉体」と書いてある。(2) Teissier の結果は付値の値群（階数 r = dim R）で添字づけたフィルトレーションの話で、M″ の N-フィルトレーションと重なるのは 1 次元（曲線の枝）だけである（これは私の推論）。
+
+#### Teissier（arXiv:1401.5204v4）
+
+| # | 11.2 の記述 | 原典 | 判定 |
+|---|---|---|---|
+| T-1 | 「零次元付値について」 | 要旨（p.1）は "zero-dimensional valuations"。定理の文面は "a rational valuation"（Thm 5.3, p.27）。 | 不正確ではない。剰余体が代数閉なので零次元 ⇔ 有理（(b)、k_ν が k 上代数的なら k_ν = k）。定理を引くなら「有理付値」と書く。 |
+| T-2 | 「埋め込み局所一意化をトーリック双有理射で与える」 | Thm 5.3（p.27）："the strict transform X′ of X by the birational toric map Z(Σ) → A^N(k) is non singular and transversal to the toric boundary **at the point picked by ν**"。 | 不正確。滑らかさは付値が選ぶ 1 点でだけ言っている。さらにトーリック射は Spec gr_ν R の "embedded pseudo-resolutions"（Prop 3.3 b), p.7）で、pseudo とは "not required to induce an isomorphism outside of the singular locus"（p.7）。 |
+| T-3 | 「gr_ν R が有限生成な…付値について」 | 要旨（p.1）："These valuations are necessarily Abhyankar (for zero-dimensional valuations this means that the value group is Z^r with r = dim R)"。Cor 3.4（p.8）も同じ。 | 書き落とし。対象は Abhyankar 付値に限られる。 |
+| T-4 | 「二項式＋重みの高い項、標準基底条件つき」 | Def 3.1（p.7）：S = k[[u_1,…,u_N]]、**素な**二項式イデアル (u^{m^ℓ} − λ_ℓ u^{n^ℓ})、ベクトル m^ℓ − n^ℓ が重み γ_i = w(u_i) の間の関係の格子を生成、F_ℓ = 二項式 + Σ_{w(p) > w(m^ℓ)} c_p u^p、"they form a standard basis for the ideal which they generate: their initial forms generate the ideal of initial forms of elements of that ideal"。 | 正しい。補足：重み w は整数値ではなく、"a totally ordered group Φ of finite rational rank" の正部分に値をとる（3 節冒頭, p.7）。 |
+| T-5 | 「フィルトレーションは付値によるもので gr はトーリック（非孤立でもよい）」 | gr_ν R = ⊕_{φ∈Φ≥0} P_φ/P_φ^+ で、有理付値なら "isomorphic to the semigroup algebra over k of the value semigroup Γ"（p.3）。 | 正しい。ただし添字集合が N ではなく Γ ⊂ Φ である点を書いていない（下の「M″ との関係」）。 |
+| T-6 | 「変数を増やす再埋め込みが必要」 | Thm 5.3（p.27）の埋め込みは「初期形式が gr_ν R を生成する元 ξ_1,…,ξ_N」による k[[u_1,…,u_N]] → R。Remarks 5.2 (2)（p.27）：そのような ξ_i は "a system of generators for the maximal ideal of R"。 | 不正確。「必要」という定理はない。書いてあるのは「この特定の生成系で埋め込めば足りる」ことで、N は埋め込み次元以上になる（増えるかどうかは場合による、(b)）。"re-embedding" という語は方針の説明（p.2, p.61–62）と Remark 7.19（p.42）に出る。 |
+| T-7 | 「結論は付値ごとの局所一意化」 | 前半は上の Thm 5.3。後半：Thm 7.21（p.42）「有理付値の半群が quasi finitely generated ⇔ Abhyankar」、Cor 7.25（p.43）："Any Abhyankar valuation … of an excellent equicharacteristic local domain with an algebraically closed residue field can be uniformized by a birational ν-modification"。 | 正しいが、後半を書き落としている。後半では再埋め込みの前に**双有理な ν-modification**（blow-up の局所化、p.4 脚注 2）で環を取り替える。p.29："We know of no example where the semigroup of R itself is not finitely generated."（取り替えが本当に要るかは原典でも (c)）。 |
+| T-8 | （記述なし） | Remarks 3.9 (2)（p.9）："The notion of overweight deformation extends to any system of equations that are homogeneous with respect to the given weight. Whenever the ideal they generate is prime, the procedure above produces a valuation … This valuation is not rational in general. In this text we concentrate on the extension of a resolution of singularities and therefore make an appropriate assumption on the homogeneous ideal." | 書き落とし。M′（半擬斉次 = 擬斉次式 + 重みの高い項）は、この「一般の斉次式の overweight deformation」に当たる（(b)）。原典はこの一般形について解消・一意化の主張をしていない（(a)：上の引用の最後の文）。 |
+| T-9 | （記述なし） | 11 節（p.62）：残りの計画は、すべての付値に広げ、Zariski–Riemann 空間の準コンパクト性で有限個にし、"to glue up the corresponding re-embeddings into a single one"。 | 書き落とし。局所一意化から解消への貼り合わせは原典でも計画であり、(c)。Tevelev の定理（Thm 11.1, p.61–62）は標数 0・射影多様体・埋め込み解消を仮定した上での話。 |
+
+**M″ との関係（私の推論 (b)、未レビュー）。**
+- Teissier のフィルトレーション P_φ は値群 Φ ≅ Z^r（r = dim R、全順序つき）で添字づけられる。dim R ≥ 2 では r ≥ 2 なので、M″ の設定（N で添字づけた m-準素イデアルの列で Rees 代数が有限生成）には入らない。重なるのは dim R = 1 だけである。
+- dim R = 1（枝）では gr_ν R = k[t^Γ]（単項曲線）で、頂点の外はトーラス G_m なので滑らか。M″ の仮定「Spec G ∖ {頂点} が滑らか」は形式的には満たされる。ただし M″ は有限型スキームの点で述べてあり、Teissier は完備局所環なので、そのままは当てはまらない。Rees 代数 ⊕ P_n の有限生成性も確かめていない（(c)）。曲線の解消は正規化で済むので、この重なりから新しいことは出ない。
+- 逆に M / M′ / M″ の gr（擬斉次孤立特異点の環）は、変数が 3 つ以上なら一般に二項式イデアルで定義されない。よって Teissier の Thm 5.3 は M の場合を含まない。11.2 の「M″ との違い」の 3 点（付値によるフィルトレーション、再埋め込み、付値ごと）は方向として正しいが、「同じ枠組みの別の場合」ではなく「1 次元でしか交わらない別の枠組み」と書くのが正確である。
+- 標数：Teissier は "equicharacteristic" で標数に制限を置かない（要旨）。後半では有限射 k[[x′]] ⊂ R̂′ を "tame, in the usual sense that its index is not divisible by the characteristic of the residue field" になるよう選び直す（p.4）。M で p が重みを割る場合に相当する困難を、Teissier は座標（射影）の取り替えで避けている、と読める（(b)）。
+
+#### de Felipe–González Pérez–Mourtada（arXiv:2110.11276v2）
+
+| # | 11.2 の記述 | 原典 | 判定 |
+|---|---|---|---|
+| D-1 | 「標数の仮定は未確認」 | p.3："Along this article, we assume that we are working over an algebraically closed field k of arbitrary characteristic." | **訂正：任意標数の代数閉体。** 標数の制限はない。代数閉でない体は扱っていない。（toric-limits-2026-12-06.md (iii) には既に正しく書いてある。） |
+| D-2 | 「被約な曲線特異点について」 | p.4（Notation）："A curve C is an affine scheme Spec O, where O is a complete noetherian local ring of dimension one over k with residue field k." | 不正確。対象は完備局所環（形式的な芽）。有限型の曲線そのものではない。 |
+| D-3 | 「再埋め込みの後にトーリック変換 1 回で埋め込み解消できる」 | 意味が 2 つある。(i) 任意の埋め込み次元：Def 1.8（p.7）の "toric embedded resolution of C" は「C の強変換が滑らかで、例外集合の軌道分割に横断的」。存在は Cor 1.19（p.10）と Thm 1.22（p.12）。(ii) 平面曲線：極大接触曲線 L_0,…,L_m の定義関数 x_0,…,x_m で k^{m+1} に埋め込む（Thm 2.27, p.21）。さらに曲面 S ごと解消し "induces an embedded resolution of C ⊂ S"（Thm 3.40, p.36）、細分が最小なら最小埋め込み解消（Thm 3.42, p.37）。 | 不正確。(i) は曲線自身が滑らかになるという意味、(ii) は対 (S, C) の埋め込み解消。元の最小の外の空間ごとの解消（"triple (x, X, A^n)"、p.2）を示しているのは平面曲線の場合である。非平面曲線についてこの意味の定理は、読んだ範囲には無い（(c)）。 |
+| D-4 | 「Teissier の問いへの肯定解」 | 要旨（p.1）："an explicit positive answer, **in the case of reduced curve singularities**, to a question of B. Teissier"。問い自体（p.2）は任意次元の "reduced and equidimensional algebraic or formal space X over an algebraically closed field"。 | 不正確ではないが、問い全体は未解決のまま（(c)）。 |
+| D-5 | 「Math. Ann. 387 (2023)」 | arXiv 版に掲載情報は無い。Crossref のメタデータでは Mathematische Annalen 387, 1853–1902, DOI 10.1007/s00208-022-02504-7。 | 書誌は二次情報で確認。**雑誌版の本文は未読**で、arXiv v2 との差は確認していない。 |
+
+**補足（dFGPM と M″）。**
+- (a) 平面曲線の場合の鍵は「再埋め込みのイデアル I が Newton 非退化」（p.4："The key step is to prove that the ideal I is Newton non degenerate (see Proposition 3.39)"。Prop 3.39 自体の文面は未読）で、そこに Thm 3.34（p.34、出典表示は "[AGS13, Tev07]"）を当てる。
+- (b) したがって dFGPM は「再埋め込みで Newton 非退化にしてルート1（明示的トーリック解消）を通す」型の結果で、重み付き blow-up・スタック・Bergh は使わない。M″（1 回の重み付き blow-up + Bergh）とは手法が重ならない。
+- (c) 「孤立擬斉次特異点を、再埋め込みで Newton 非退化にできるか」（9 節の退化の問題への別の逃げ道）は、どちらの論文でも読んだ範囲には書かれていない。
+
+**11.2 の読み替え（まとめ）。**
+- Teissier：「等標数の完備ネーター局所整域（剰余体は代数閉体）と、gr_ν R が有限生成な**有理付値**（必然的に Abhyankar）について、初期形式が gr_ν R を生成する元で埋め込むと、外の空間のトーリック双有理射で、**付値が選ぶ点において**強変換が滑らかかつ境界に横断的になる（Thm 5.3）。優秀な等標数局所整域の Abhyankar 付値一般については、ν-modification の後に局所一意化できる（Cor 7.25）。解消への貼り合わせは未解決。」
+- dFGPM：「**任意標数の代数閉体**上の被約な形式的曲線特異点は、再埋め込みの後にトーリック変換 1 回で解消できる（Thm 1.22）。平面曲線では極大接触曲線による埋め込みで、曲面ごとの埋め込み解消になる（Thm 2.27, 3.40）。」

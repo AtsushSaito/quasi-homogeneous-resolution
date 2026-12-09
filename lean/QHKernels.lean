@@ -1,2 +1,10 @@
 import QHKernels.Spec
 import QHKernels.Solution
+import QHKernels.Spec.Rees
+import QHKernels.Spec.SemiQH
+import QHKernels.Spec.StackyFan
+import QHKernels.Spec.ProjProper
+import QHKernels.Spec.StatementM
+import QHKernels.Rees
+import QHKernels.SemiQH
+import QHKernels.StackyFan

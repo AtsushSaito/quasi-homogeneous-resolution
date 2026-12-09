@@ -1,0 +1,441 @@
+COMPAT	A1_p2_w1n1	p=2	n=3	w={1, 1, 1}	d=2	f=x*y + z^2	convenient=false	cones=3	compatCones=1	compatible=false
+COMPAT	A2_p2_w1n1	p=2	n=3	w={1, 2, 1}	d=3	f=x*y + z^3	convenient=false	cones=5	compatCones=2	compatible=false
+COMPAT	A3_p2_w1n1	p=2	n=3	w={1, 3, 1}	d=4	f=x*y + z^4	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	A4_p2_w1n1	p=2	n=3	w={1, 4, 1}	d=5	f=x*y + z^5	convenient=false	cones=9	compatCones=4	compatible=false
+COMPAT	A5_p2_w1n1	p=2	n=3	w={1, 5, 1}	d=6	f=x*y + z^6	convenient=false	cones=11	compatCones=5	compatible=false
+COMPAT	A6_p2_w1n1	p=2	n=3	w={1, 6, 1}	d=7	f=x*y + z^7	convenient=false	cones=13	compatCones=6	compatible=false
+COMPAT	A7_p2_w1n1	p=2	n=3	w={1, 7, 1}	d=8	f=x*y + z^8	convenient=false	cones=15	compatCones=7	compatible=false
+COMPAT	A3_p2_whh1	p=2	n=3	w={2, 2, 1}	d=4	f=x*y + z^4	convenient=false	cones=5	compatCones=1	compatible=false
+COMPAT	A5_p2_whh1	p=2	n=3	w={3, 3, 1}	d=6	f=x*y + z^6	convenient=false	cones=7	compatCones=1	compatible=false
+COMPAT	A7_p2_whh1	p=2	n=3	w={4, 4, 1}	d=8	f=x*y + z^8	convenient=false	cones=9	compatCones=1	compatible=false
+COMPAT	A9_p2_whh1	p=2	n=3	w={5, 5, 1}	d=10	f=x*y + z^10	convenient=false	cones=11	compatCones=1	compatible=false
+COMPAT	D40_p2	p=2	n=3	w={2, 2, 3}	d=6	f=z^2 + x^2*y + x*y^2	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	D60_p2	p=2	n=3	w={4, 2, 5}	d=10	f=z^2 + x^2*y + x*y^3	convenient=false	cones=13	compatCones=8	compatible=false
+COMPAT	D80_p2	p=2	n=3	w={6, 2, 7}	d=14	f=z^2 + x^2*y + x*y^4	convenient=false	cones=19	compatCones=13	compatible=false
+COMPAT	D50_p2	p=2	n=3	w={3, 2, 4}	d=8	f=z^2 + x^2*y + y^2*z	convenient=false	cones=11	compatCones=7	compatible=false
+COMPAT	D70_p2	p=2	n=3	w={5, 2, 6}	d=12	f=z^2 + x^2*y + y^3*z	convenient=false	cones=19	compatCones=15	compatible=false
+COMPAT	E60_p2	p=2	n=3	w={4, 3, 6}	d=12	f=z^2 + x^3 + y^2*z	convenient=false	cones=13	compatCones=10	compatible=false
+COMPAT	E7_p2	p=2	n=3	w={6, 4, 9}	d=18	f=z^2 + x^3 + x*y^3	convenient=false	cones=21	compatCones=18	compatible=false
+COMPAT	E8_p2	p=2	n=3	w={10, 6, 15}	d=30	f=z^2 + x^3 + y^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	A1_p3_w1n1	p=3	n=3	w={1, 1, 1}	d=2	f=x*y + z^2	convenient=false	cones=3	compatCones=1	compatible=false
+COMPAT	A2_p3_w1n1	p=3	n=3	w={1, 2, 1}	d=3	f=x*y + z^3	convenient=false	cones=5	compatCones=2	compatible=false
+COMPAT	A3_p3_w1n1	p=3	n=3	w={1, 3, 1}	d=4	f=x*y + z^4	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	A4_p3_w1n1	p=3	n=3	w={1, 4, 1}	d=5	f=x*y + z^5	convenient=false	cones=9	compatCones=4	compatible=false
+COMPAT	A5_p3_w1n1	p=3	n=3	w={1, 5, 1}	d=6	f=x*y + z^6	convenient=false	cones=11	compatCones=5	compatible=false
+COMPAT	A6_p3_w1n1	p=3	n=3	w={1, 6, 1}	d=7	f=x*y + z^7	convenient=false	cones=13	compatCones=6	compatible=false
+COMPAT	A7_p3_w1n1	p=3	n=3	w={1, 7, 1}	d=8	f=x*y + z^8	convenient=false	cones=15	compatCones=7	compatible=false
+COMPAT	A3_p3_whh1	p=3	n=3	w={2, 2, 1}	d=4	f=x*y + z^4	convenient=false	cones=5	compatCones=1	compatible=false
+COMPAT	A5_p3_whh1	p=3	n=3	w={3, 3, 1}	d=6	f=x*y + z^6	convenient=false	cones=7	compatCones=1	compatible=false
+COMPAT	A7_p3_whh1	p=3	n=3	w={4, 4, 1}	d=8	f=x*y + z^8	convenient=false	cones=9	compatCones=1	compatible=false
+COMPAT	A9_p3_whh1	p=3	n=3	w={5, 5, 1}	d=10	f=x*y + z^10	convenient=false	cones=11	compatCones=1	compatible=false
+COMPAT	D4_p3	p=3	n=3	w={2, 2, 3}	d=6	f=z^2 + x^2*y + y^3	convenient=false	cones=7	compatCones=5	compatible=false
+COMPAT	D5_p3	p=3	n=3	w={3, 2, 4}	d=8	f=z^2 + x^2*y + y^4	convenient=false	cones=11	compatCones=9	compatible=false
+COMPAT	D6_p3	p=3	n=3	w={4, 2, 5}	d=10	f=z^2 + x^2*y + y^5	convenient=false	cones=13	compatCones=10	compatible=false
+COMPAT	D7_p3	p=3	n=3	w={5, 2, 6}	d=12	f=z^2 + x^2*y + y^6	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	D8_p3	p=3	n=3	w={6, 2, 7}	d=14	f=z^2 + x^2*y + y^7	convenient=false	cones=19	compatCones=15	compatible=false
+COMPAT	E6_p3	p=3	n=3	w={4, 3, 6}	d=12	f=z^2 + x^3 + y^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	E7_p3	p=3	n=3	w={6, 4, 9}	d=18	f=z^2 + x^3 + x*y^3	convenient=false	cones=21	compatCones=18	compatible=false
+COMPAT	E8_p3	p=3	n=3	w={10, 6, 15}	d=30	f=z^2 + x^3 + y^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	A1_p5_w1n1	p=5	n=3	w={1, 1, 1}	d=2	f=x*y + z^2	convenient=false	cones=3	compatCones=1	compatible=false
+COMPAT	A2_p5_w1n1	p=5	n=3	w={1, 2, 1}	d=3	f=x*y + z^3	convenient=false	cones=5	compatCones=2	compatible=false
+COMPAT	A3_p5_w1n1	p=5	n=3	w={1, 3, 1}	d=4	f=x*y + z^4	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	A4_p5_w1n1	p=5	n=3	w={1, 4, 1}	d=5	f=x*y + z^5	convenient=false	cones=9	compatCones=4	compatible=false
+COMPAT	A5_p5_w1n1	p=5	n=3	w={1, 5, 1}	d=6	f=x*y + z^6	convenient=false	cones=11	compatCones=5	compatible=false
+COMPAT	A6_p5_w1n1	p=5	n=3	w={1, 6, 1}	d=7	f=x*y + z^7	convenient=false	cones=13	compatCones=6	compatible=false
+COMPAT	A7_p5_w1n1	p=5	n=3	w={1, 7, 1}	d=8	f=x*y + z^8	convenient=false	cones=15	compatCones=7	compatible=false
+COMPAT	A3_p5_whh1	p=5	n=3	w={2, 2, 1}	d=4	f=x*y + z^4	convenient=false	cones=5	compatCones=1	compatible=false
+COMPAT	A5_p5_whh1	p=5	n=3	w={3, 3, 1}	d=6	f=x*y + z^6	convenient=false	cones=7	compatCones=1	compatible=false
+COMPAT	A7_p5_whh1	p=5	n=3	w={4, 4, 1}	d=8	f=x*y + z^8	convenient=false	cones=9	compatCones=1	compatible=false
+COMPAT	A9_p5_whh1	p=5	n=3	w={5, 5, 1}	d=10	f=x*y + z^10	convenient=false	cones=11	compatCones=1	compatible=false
+COMPAT	D4_p5	p=5	n=3	w={2, 2, 3}	d=6	f=z^2 + x^2*y + y^3	convenient=false	cones=7	compatCones=5	compatible=false
+COMPAT	D5_p5	p=5	n=3	w={3, 2, 4}	d=8	f=z^2 + x^2*y + y^4	convenient=false	cones=11	compatCones=9	compatible=false
+COMPAT	D6_p5	p=5	n=3	w={4, 2, 5}	d=10	f=z^2 + x^2*y + y^5	convenient=false	cones=13	compatCones=10	compatible=false
+COMPAT	D7_p5	p=5	n=3	w={5, 2, 6}	d=12	f=z^2 + x^2*y + y^6	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	D8_p5	p=5	n=3	w={6, 2, 7}	d=14	f=z^2 + x^2*y + y^7	convenient=false	cones=19	compatCones=15	compatible=false
+COMPAT	E6_p5	p=5	n=3	w={4, 3, 6}	d=12	f=z^2 + x^3 + y^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	E7_p5	p=5	n=3	w={6, 4, 9}	d=18	f=z^2 + x^3 + x*y^3	convenient=false	cones=21	compatCones=18	compatible=false
+COMPAT	E8_p5	p=5	n=3	w={10, 6, 15}	d=30	f=z^2 + x^3 + y^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	A1_p7_w1n1	p=7	n=3	w={1, 1, 1}	d=2	f=x*y + z^2	convenient=false	cones=3	compatCones=1	compatible=false
+COMPAT	A2_p7_w1n1	p=7	n=3	w={1, 2, 1}	d=3	f=x*y + z^3	convenient=false	cones=5	compatCones=2	compatible=false
+COMPAT	A3_p7_w1n1	p=7	n=3	w={1, 3, 1}	d=4	f=x*y + z^4	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	A4_p7_w1n1	p=7	n=3	w={1, 4, 1}	d=5	f=x*y + z^5	convenient=false	cones=9	compatCones=4	compatible=false
+COMPAT	A5_p7_w1n1	p=7	n=3	w={1, 5, 1}	d=6	f=x*y + z^6	convenient=false	cones=11	compatCones=5	compatible=false
+COMPAT	A6_p7_w1n1	p=7	n=3	w={1, 6, 1}	d=7	f=x*y + z^7	convenient=false	cones=13	compatCones=6	compatible=false
+COMPAT	A7_p7_w1n1	p=7	n=3	w={1, 7, 1}	d=8	f=x*y + z^8	convenient=false	cones=15	compatCones=7	compatible=false
+COMPAT	A3_p7_whh1	p=7	n=3	w={2, 2, 1}	d=4	f=x*y + z^4	convenient=false	cones=5	compatCones=1	compatible=false
+COMPAT	A5_p7_whh1	p=7	n=3	w={3, 3, 1}	d=6	f=x*y + z^6	convenient=false	cones=7	compatCones=1	compatible=false
+COMPAT	A7_p7_whh1	p=7	n=3	w={4, 4, 1}	d=8	f=x*y + z^8	convenient=false	cones=9	compatCones=1	compatible=false
+COMPAT	A9_p7_whh1	p=7	n=3	w={5, 5, 1}	d=10	f=x*y + z^10	convenient=false	cones=11	compatCones=1	compatible=false
+COMPAT	D4_p7	p=7	n=3	w={2, 2, 3}	d=6	f=z^2 + x^2*y + y^3	convenient=false	cones=7	compatCones=5	compatible=false
+COMPAT	D5_p7	p=7	n=3	w={3, 2, 4}	d=8	f=z^2 + x^2*y + y^4	convenient=false	cones=11	compatCones=9	compatible=false
+COMPAT	D6_p7	p=7	n=3	w={4, 2, 5}	d=10	f=z^2 + x^2*y + y^5	convenient=false	cones=13	compatCones=10	compatible=false
+COMPAT	D7_p7	p=7	n=3	w={5, 2, 6}	d=12	f=z^2 + x^2*y + y^6	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	D8_p7	p=7	n=3	w={6, 2, 7}	d=14	f=z^2 + x^2*y + y^7	convenient=false	cones=19	compatCones=15	compatible=false
+COMPAT	E6_p7	p=7	n=3	w={4, 3, 6}	d=12	f=z^2 + x^3 + y^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	E7_p7	p=7	n=3	w={6, 4, 9}	d=18	f=z^2 + x^3 + x*y^3	convenient=false	cones=21	compatCones=18	compatible=false
+COMPAT	E8_p7	p=7	n=3	w={10, 6, 15}	d=30	f=z^2 + x^3 + y^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP222_p2	p=2	n=3	w={1, 1, 1}	d=2	f=x^2 + y^2 + z^2	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP223_p2	p=2	n=3	w={3, 3, 2}	d=6	f=x^2 + y^2 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP224_p2	p=2	n=3	w={2, 2, 1}	d=4	f=x^2 + y^2 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP225_p2	p=2	n=3	w={5, 5, 2}	d=10	f=x^2 + y^2 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP226_p2	p=2	n=3	w={3, 3, 1}	d=6	f=x^2 + y^2 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP227_p2	p=2	n=3	w={7, 7, 2}	d=14	f=x^2 + y^2 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP233_p2	p=2	n=3	w={3, 2, 2}	d=6	f=x^2 + y^3 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP234_p2	p=2	n=3	w={6, 4, 3}	d=12	f=x^2 + y^3 + z^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP235_p2	p=2	n=3	w={15, 10, 6}	d=30	f=x^2 + y^3 + z^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP236_p2	p=2	n=3	w={3, 2, 1}	d=6	f=x^2 + y^3 + z^6	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP237_p2	p=2	n=3	w={21, 14, 6}	d=42	f=x^2 + y^3 + z^7	convenient=true	cones=37	compatCones=37	compatible=true
+COMPAT	BP244_p2	p=2	n=3	w={2, 1, 1}	d=4	f=x^2 + y^4 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP245_p2	p=2	n=3	w={10, 5, 4}	d=20	f=x^2 + y^4 + z^5	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	BP246_p2	p=2	n=3	w={6, 3, 2}	d=12	f=x^2 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP247_p2	p=2	n=3	w={14, 7, 4}	d=28	f=x^2 + y^4 + z^7	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP255_p2	p=2	n=3	w={5, 2, 2}	d=10	f=x^2 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP256_p2	p=2	n=3	w={15, 6, 5}	d=30	f=x^2 + y^5 + z^6	convenient=true	cones=21	compatCones=21	compatible=true
+SKIPPED	BP257_p2	n=3	d=70
+COMPAT	BP266_p2	p=2	n=3	w={3, 1, 1}	d=6	f=x^2 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP267_p2	p=2	n=3	w={21, 7, 6}	d=42	f=x^2 + y^6 + z^7	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP277_p2	p=2	n=3	w={7, 2, 2}	d=14	f=x^2 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP333_p2	p=2	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP334_p2	p=2	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP335_p2	p=2	n=3	w={5, 5, 3}	d=15	f=x^3 + y^3 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP336_p2	p=2	n=3	w={2, 2, 1}	d=6	f=x^3 + y^3 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP337_p2	p=2	n=3	w={7, 7, 3}	d=21	f=x^3 + y^3 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP344_p2	p=2	n=3	w={4, 3, 3}	d=12	f=x^3 + y^4 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP345_p2	p=2	n=3	w={20, 15, 12}	d=60	f=x^3 + y^4 + z^5	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	BP346_p2	p=2	n=3	w={4, 3, 2}	d=12	f=x^3 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+SKIPPED	BP347_p2	n=3	d=84
+COMPAT	BP355_p2	p=2	n=3	w={5, 3, 3}	d=15	f=x^3 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP356_p2	p=2	n=3	w={10, 6, 5}	d=30	f=x^3 + y^5 + z^6	convenient=true	cones=19	compatCones=19	compatible=true
+SKIPPED	BP357_p2	n=3	d=105
+COMPAT	BP366_p2	p=2	n=3	w={2, 1, 1}	d=6	f=x^3 + y^6 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP367_p2	p=2	n=3	w={14, 7, 6}	d=42	f=x^3 + y^6 + z^7	convenient=true	cones=27	compatCones=27	compatible=true
+COMPAT	BP377_p2	p=2	n=3	w={7, 3, 3}	d=21	f=x^3 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP444_p2	p=2	n=3	w={1, 1, 1}	d=4	f=x^4 + y^4 + z^4	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP445_p2	p=2	n=3	w={5, 5, 4}	d=20	f=x^4 + y^4 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP446_p2	p=2	n=3	w={3, 3, 2}	d=12	f=x^4 + y^4 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP447_p2	p=2	n=3	w={7, 7, 4}	d=28	f=x^4 + y^4 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP455_p2	p=2	n=3	w={5, 4, 4}	d=20	f=x^4 + y^5 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP456_p2	p=2	n=3	w={15, 12, 10}	d=60	f=x^4 + y^5 + z^6	convenient=true	cones=31	compatCones=31	compatible=true
+SKIPPED	BP457_p2	n=3	d=140
+COMPAT	BP466_p2	p=2	n=3	w={3, 2, 2}	d=12	f=x^4 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+SKIPPED	BP467_p2	n=3	d=84
+COMPAT	BP477_p2	p=2	n=3	w={7, 4, 4}	d=28	f=x^4 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP555_p2	p=2	n=3	w={1, 1, 1}	d=5	f=x^5 + y^5 + z^5	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP556_p2	p=2	n=3	w={6, 6, 5}	d=30	f=x^5 + y^5 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP557_p2	p=2	n=3	w={7, 7, 5}	d=35	f=x^5 + y^5 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP566_p2	p=2	n=3	w={6, 5, 5}	d=30	f=x^5 + y^6 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+SKIPPED	BP567_p2	n=3	d=210
+COMPAT	BP577_p2	p=2	n=3	w={7, 5, 5}	d=35	f=x^5 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP666_p2	p=2	n=3	w={1, 1, 1}	d=6	f=x^6 + y^6 + z^6	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP667_p2	p=2	n=3	w={7, 7, 6}	d=42	f=x^6 + y^6 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP677_p2	p=2	n=3	w={7, 6, 6}	d=42	f=x^6 + y^7 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP777_p2	p=2	n=3	w={1, 1, 1}	d=7	f=x^7 + y^7 + z^7	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP222_p3	p=3	n=3	w={1, 1, 1}	d=2	f=x^2 + y^2 + z^2	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP223_p3	p=3	n=3	w={3, 3, 2}	d=6	f=x^2 + y^2 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP224_p3	p=3	n=3	w={2, 2, 1}	d=4	f=x^2 + y^2 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP225_p3	p=3	n=3	w={5, 5, 2}	d=10	f=x^2 + y^2 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP226_p3	p=3	n=3	w={3, 3, 1}	d=6	f=x^2 + y^2 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP227_p3	p=3	n=3	w={7, 7, 2}	d=14	f=x^2 + y^2 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP233_p3	p=3	n=3	w={3, 2, 2}	d=6	f=x^2 + y^3 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP234_p3	p=3	n=3	w={6, 4, 3}	d=12	f=x^2 + y^3 + z^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP235_p3	p=3	n=3	w={15, 10, 6}	d=30	f=x^2 + y^3 + z^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP236_p3	p=3	n=3	w={3, 2, 1}	d=6	f=x^2 + y^3 + z^6	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP237_p3	p=3	n=3	w={21, 14, 6}	d=42	f=x^2 + y^3 + z^7	convenient=true	cones=37	compatCones=37	compatible=true
+COMPAT	BP244_p3	p=3	n=3	w={2, 1, 1}	d=4	f=x^2 + y^4 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP245_p3	p=3	n=3	w={10, 5, 4}	d=20	f=x^2 + y^4 + z^5	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	BP246_p3	p=3	n=3	w={6, 3, 2}	d=12	f=x^2 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP247_p3	p=3	n=3	w={14, 7, 4}	d=28	f=x^2 + y^4 + z^7	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP255_p3	p=3	n=3	w={5, 2, 2}	d=10	f=x^2 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP256_p3	p=3	n=3	w={15, 6, 5}	d=30	f=x^2 + y^5 + z^6	convenient=true	cones=21	compatCones=21	compatible=true
+SKIPPED	BP257_p3	n=3	d=70
+COMPAT	BP266_p3	p=3	n=3	w={3, 1, 1}	d=6	f=x^2 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP267_p3	p=3	n=3	w={21, 7, 6}	d=42	f=x^2 + y^6 + z^7	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP277_p3	p=3	n=3	w={7, 2, 2}	d=14	f=x^2 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP333_p3	p=3	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP334_p3	p=3	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP335_p3	p=3	n=3	w={5, 5, 3}	d=15	f=x^3 + y^3 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP336_p3	p=3	n=3	w={2, 2, 1}	d=6	f=x^3 + y^3 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP337_p3	p=3	n=3	w={7, 7, 3}	d=21	f=x^3 + y^3 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP344_p3	p=3	n=3	w={4, 3, 3}	d=12	f=x^3 + y^4 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP345_p3	p=3	n=3	w={20, 15, 12}	d=60	f=x^3 + y^4 + z^5	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	BP346_p3	p=3	n=3	w={4, 3, 2}	d=12	f=x^3 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+SKIPPED	BP347_p3	n=3	d=84
+COMPAT	BP355_p3	p=3	n=3	w={5, 3, 3}	d=15	f=x^3 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP356_p3	p=3	n=3	w={10, 6, 5}	d=30	f=x^3 + y^5 + z^6	convenient=true	cones=19	compatCones=19	compatible=true
+SKIPPED	BP357_p3	n=3	d=105
+COMPAT	BP366_p3	p=3	n=3	w={2, 1, 1}	d=6	f=x^3 + y^6 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP367_p3	p=3	n=3	w={14, 7, 6}	d=42	f=x^3 + y^6 + z^7	convenient=true	cones=27	compatCones=27	compatible=true
+COMPAT	BP377_p3	p=3	n=3	w={7, 3, 3}	d=21	f=x^3 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP444_p3	p=3	n=3	w={1, 1, 1}	d=4	f=x^4 + y^4 + z^4	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP445_p3	p=3	n=3	w={5, 5, 4}	d=20	f=x^4 + y^4 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP446_p3	p=3	n=3	w={3, 3, 2}	d=12	f=x^4 + y^4 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP447_p3	p=3	n=3	w={7, 7, 4}	d=28	f=x^4 + y^4 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP455_p3	p=3	n=3	w={5, 4, 4}	d=20	f=x^4 + y^5 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP456_p3	p=3	n=3	w={15, 12, 10}	d=60	f=x^4 + y^5 + z^6	convenient=true	cones=31	compatCones=31	compatible=true
+SKIPPED	BP457_p3	n=3	d=140
+COMPAT	BP466_p3	p=3	n=3	w={3, 2, 2}	d=12	f=x^4 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+SKIPPED	BP467_p3	n=3	d=84
+COMPAT	BP477_p3	p=3	n=3	w={7, 4, 4}	d=28	f=x^4 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP555_p3	p=3	n=3	w={1, 1, 1}	d=5	f=x^5 + y^5 + z^5	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP556_p3	p=3	n=3	w={6, 6, 5}	d=30	f=x^5 + y^5 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP557_p3	p=3	n=3	w={7, 7, 5}	d=35	f=x^5 + y^5 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP566_p3	p=3	n=3	w={6, 5, 5}	d=30	f=x^5 + y^6 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+SKIPPED	BP567_p3	n=3	d=210
+COMPAT	BP577_p3	p=3	n=3	w={7, 5, 5}	d=35	f=x^5 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP666_p3	p=3	n=3	w={1, 1, 1}	d=6	f=x^6 + y^6 + z^6	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP667_p3	p=3	n=3	w={7, 7, 6}	d=42	f=x^6 + y^6 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP677_p3	p=3	n=3	w={7, 6, 6}	d=42	f=x^6 + y^7 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP777_p3	p=3	n=3	w={1, 1, 1}	d=7	f=x^7 + y^7 + z^7	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP222_p5	p=5	n=3	w={1, 1, 1}	d=2	f=x^2 + y^2 + z^2	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP223_p5	p=5	n=3	w={3, 3, 2}	d=6	f=x^2 + y^2 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP224_p5	p=5	n=3	w={2, 2, 1}	d=4	f=x^2 + y^2 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP225_p5	p=5	n=3	w={5, 5, 2}	d=10	f=x^2 + y^2 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP226_p5	p=5	n=3	w={3, 3, 1}	d=6	f=x^2 + y^2 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP227_p5	p=5	n=3	w={7, 7, 2}	d=14	f=x^2 + y^2 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP233_p5	p=5	n=3	w={3, 2, 2}	d=6	f=x^2 + y^3 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP234_p5	p=5	n=3	w={6, 4, 3}	d=12	f=x^2 + y^3 + z^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP235_p5	p=5	n=3	w={15, 10, 6}	d=30	f=x^2 + y^3 + z^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP236_p5	p=5	n=3	w={3, 2, 1}	d=6	f=x^2 + y^3 + z^6	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP237_p5	p=5	n=3	w={21, 14, 6}	d=42	f=x^2 + y^3 + z^7	convenient=true	cones=37	compatCones=37	compatible=true
+COMPAT	BP244_p5	p=5	n=3	w={2, 1, 1}	d=4	f=x^2 + y^4 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP245_p5	p=5	n=3	w={10, 5, 4}	d=20	f=x^2 + y^4 + z^5	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	BP246_p5	p=5	n=3	w={6, 3, 2}	d=12	f=x^2 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP247_p5	p=5	n=3	w={14, 7, 4}	d=28	f=x^2 + y^4 + z^7	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP255_p5	p=5	n=3	w={5, 2, 2}	d=10	f=x^2 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP256_p5	p=5	n=3	w={15, 6, 5}	d=30	f=x^2 + y^5 + z^6	convenient=true	cones=21	compatCones=21	compatible=true
+SKIPPED	BP257_p5	n=3	d=70
+COMPAT	BP266_p5	p=5	n=3	w={3, 1, 1}	d=6	f=x^2 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP267_p5	p=5	n=3	w={21, 7, 6}	d=42	f=x^2 + y^6 + z^7	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP277_p5	p=5	n=3	w={7, 2, 2}	d=14	f=x^2 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP333_p5	p=5	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP334_p5	p=5	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP335_p5	p=5	n=3	w={5, 5, 3}	d=15	f=x^3 + y^3 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP336_p5	p=5	n=3	w={2, 2, 1}	d=6	f=x^3 + y^3 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP337_p5	p=5	n=3	w={7, 7, 3}	d=21	f=x^3 + y^3 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP344_p5	p=5	n=3	w={4, 3, 3}	d=12	f=x^3 + y^4 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP345_p5	p=5	n=3	w={20, 15, 12}	d=60	f=x^3 + y^4 + z^5	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	BP346_p5	p=5	n=3	w={4, 3, 2}	d=12	f=x^3 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+SKIPPED	BP347_p5	n=3	d=84
+COMPAT	BP355_p5	p=5	n=3	w={5, 3, 3}	d=15	f=x^3 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP356_p5	p=5	n=3	w={10, 6, 5}	d=30	f=x^3 + y^5 + z^6	convenient=true	cones=19	compatCones=19	compatible=true
+SKIPPED	BP357_p5	n=3	d=105
+COMPAT	BP366_p5	p=5	n=3	w={2, 1, 1}	d=6	f=x^3 + y^6 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP367_p5	p=5	n=3	w={14, 7, 6}	d=42	f=x^3 + y^6 + z^7	convenient=true	cones=27	compatCones=27	compatible=true
+COMPAT	BP377_p5	p=5	n=3	w={7, 3, 3}	d=21	f=x^3 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP444_p5	p=5	n=3	w={1, 1, 1}	d=4	f=x^4 + y^4 + z^4	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP445_p5	p=5	n=3	w={5, 5, 4}	d=20	f=x^4 + y^4 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP446_p5	p=5	n=3	w={3, 3, 2}	d=12	f=x^4 + y^4 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP447_p5	p=5	n=3	w={7, 7, 4}	d=28	f=x^4 + y^4 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP455_p5	p=5	n=3	w={5, 4, 4}	d=20	f=x^4 + y^5 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP456_p5	p=5	n=3	w={15, 12, 10}	d=60	f=x^4 + y^5 + z^6	convenient=true	cones=31	compatCones=31	compatible=true
+SKIPPED	BP457_p5	n=3	d=140
+COMPAT	BP466_p5	p=5	n=3	w={3, 2, 2}	d=12	f=x^4 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+SKIPPED	BP467_p5	n=3	d=84
+COMPAT	BP477_p5	p=5	n=3	w={7, 4, 4}	d=28	f=x^4 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP555_p5	p=5	n=3	w={1, 1, 1}	d=5	f=x^5 + y^5 + z^5	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP556_p5	p=5	n=3	w={6, 6, 5}	d=30	f=x^5 + y^5 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP557_p5	p=5	n=3	w={7, 7, 5}	d=35	f=x^5 + y^5 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP566_p5	p=5	n=3	w={6, 5, 5}	d=30	f=x^5 + y^6 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+SKIPPED	BP567_p5	n=3	d=210
+COMPAT	BP577_p5	p=5	n=3	w={7, 5, 5}	d=35	f=x^5 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP666_p5	p=5	n=3	w={1, 1, 1}	d=6	f=x^6 + y^6 + z^6	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP667_p5	p=5	n=3	w={7, 7, 6}	d=42	f=x^6 + y^6 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP677_p5	p=5	n=3	w={7, 6, 6}	d=42	f=x^6 + y^7 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP777_p5	p=5	n=3	w={1, 1, 1}	d=7	f=x^7 + y^7 + z^7	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP222_p7	p=7	n=3	w={1, 1, 1}	d=2	f=x^2 + y^2 + z^2	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP223_p7	p=7	n=3	w={3, 3, 2}	d=6	f=x^2 + y^2 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP224_p7	p=7	n=3	w={2, 2, 1}	d=4	f=x^2 + y^2 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP225_p7	p=7	n=3	w={5, 5, 2}	d=10	f=x^2 + y^2 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP226_p7	p=7	n=3	w={3, 3, 1}	d=6	f=x^2 + y^2 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP227_p7	p=7	n=3	w={7, 7, 2}	d=14	f=x^2 + y^2 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP233_p7	p=7	n=3	w={3, 2, 2}	d=6	f=x^2 + y^3 + z^3	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP234_p7	p=7	n=3	w={6, 4, 3}	d=12	f=x^2 + y^3 + z^4	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP235_p7	p=7	n=3	w={15, 10, 6}	d=30	f=x^2 + y^3 + z^5	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP236_p7	p=7	n=3	w={3, 2, 1}	d=6	f=x^2 + y^3 + z^6	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP237_p7	p=7	n=3	w={21, 14, 6}	d=42	f=x^2 + y^3 + z^7	convenient=true	cones=37	compatCones=37	compatible=true
+COMPAT	BP244_p7	p=7	n=3	w={2, 1, 1}	d=4	f=x^2 + y^4 + z^4	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP245_p7	p=7	n=3	w={10, 5, 4}	d=20	f=x^2 + y^4 + z^5	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	BP246_p7	p=7	n=3	w={6, 3, 2}	d=12	f=x^2 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP247_p7	p=7	n=3	w={14, 7, 4}	d=28	f=x^2 + y^4 + z^7	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP255_p7	p=7	n=3	w={5, 2, 2}	d=10	f=x^2 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP256_p7	p=7	n=3	w={15, 6, 5}	d=30	f=x^2 + y^5 + z^6	convenient=true	cones=21	compatCones=21	compatible=true
+SKIPPED	BP257_p7	n=3	d=70
+COMPAT	BP266_p7	p=7	n=3	w={3, 1, 1}	d=6	f=x^2 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP267_p7	p=7	n=3	w={21, 7, 6}	d=42	f=x^2 + y^6 + z^7	convenient=true	cones=31	compatCones=31	compatible=true
+COMPAT	BP277_p7	p=7	n=3	w={7, 2, 2}	d=14	f=x^2 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP333_p7	p=7	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP334_p7	p=7	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP335_p7	p=7	n=3	w={5, 5, 3}	d=15	f=x^3 + y^3 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP336_p7	p=7	n=3	w={2, 2, 1}	d=6	f=x^3 + y^3 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP337_p7	p=7	n=3	w={7, 7, 3}	d=21	f=x^3 + y^3 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP344_p7	p=7	n=3	w={4, 3, 3}	d=12	f=x^3 + y^4 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP345_p7	p=7	n=3	w={20, 15, 12}	d=60	f=x^3 + y^4 + z^5	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	BP346_p7	p=7	n=3	w={4, 3, 2}	d=12	f=x^3 + y^4 + z^6	convenient=true	cones=11	compatCones=11	compatible=true
+SKIPPED	BP347_p7	n=3	d=84
+COMPAT	BP355_p7	p=7	n=3	w={5, 3, 3}	d=15	f=x^3 + y^5 + z^5	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP356_p7	p=7	n=3	w={10, 6, 5}	d=30	f=x^3 + y^5 + z^6	convenient=true	cones=19	compatCones=19	compatible=true
+SKIPPED	BP357_p7	n=3	d=105
+COMPAT	BP366_p7	p=7	n=3	w={2, 1, 1}	d=6	f=x^3 + y^6 + z^6	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	BP367_p7	p=7	n=3	w={14, 7, 6}	d=42	f=x^3 + y^6 + z^7	convenient=true	cones=27	compatCones=27	compatible=true
+COMPAT	BP377_p7	p=7	n=3	w={7, 3, 3}	d=21	f=x^3 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP444_p7	p=7	n=3	w={1, 1, 1}	d=4	f=x^4 + y^4 + z^4	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP445_p7	p=7	n=3	w={5, 5, 4}	d=20	f=x^4 + y^4 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP446_p7	p=7	n=3	w={3, 3, 2}	d=12	f=x^4 + y^4 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP447_p7	p=7	n=3	w={7, 7, 4}	d=28	f=x^4 + y^4 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP455_p7	p=7	n=3	w={5, 4, 4}	d=20	f=x^4 + y^5 + z^5	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP456_p7	p=7	n=3	w={15, 12, 10}	d=60	f=x^4 + y^5 + z^6	convenient=true	cones=31	compatCones=31	compatible=true
+SKIPPED	BP457_p7	n=3	d=140
+COMPAT	BP466_p7	p=7	n=3	w={3, 2, 2}	d=12	f=x^4 + y^6 + z^6	convenient=true	cones=7	compatCones=7	compatible=true
+SKIPPED	BP467_p7	n=3	d=84
+COMPAT	BP477_p7	p=7	n=3	w={7, 4, 4}	d=28	f=x^4 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP555_p7	p=7	n=3	w={1, 1, 1}	d=5	f=x^5 + y^5 + z^5	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP556_p7	p=7	n=3	w={6, 6, 5}	d=30	f=x^5 + y^5 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP557_p7	p=7	n=3	w={7, 7, 5}	d=35	f=x^5 + y^5 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP566_p7	p=7	n=3	w={6, 5, 5}	d=30	f=x^5 + y^6 + z^6	convenient=true	cones=13	compatCones=13	compatible=true
+SKIPPED	BP567_p7	n=3	d=210
+COMPAT	BP577_p7	p=7	n=3	w={7, 5, 5}	d=35	f=x^5 + y^7 + z^7	convenient=true	cones=11	compatCones=11	compatible=true
+COMPAT	BP666_p7	p=7	n=3	w={1, 1, 1}	d=6	f=x^6 + y^6 + z^6	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	BP667_p7	p=7	n=3	w={7, 7, 6}	d=42	f=x^6 + y^6 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP677_p7	p=7	n=3	w={7, 6, 6}	d=42	f=x^6 + y^7 + z^7	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	BP777_p7	p=7	n=3	w={1, 1, 1}	d=7	f=x^7 + y^7 + z^7	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	E12_p2	p=2	n=3	w={14, 6, 21}	d=42	f=x^3 + y^7 + z^2	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	E13_p2	p=2	n=3	w={10, 4, 15}	d=30	f=x^3 + x*y^5 + z^2	convenient=false	cones=19	compatCones=18	compatible=false
+COMPAT	E14_p2	p=2	n=3	w={8, 3, 12}	d=24	f=x^3 + y^8 + z^2	convenient=true	cones=17	compatCones=17	compatible=true
+COMPAT	Z11_p2	p=2	n=3	w={8, 6, 15}	d=30	f=x^3*y + y^5 + z^2	convenient=false	cones=27	compatCones=26	compatible=false
+COMPAT	Z12_p2	p=2	n=3	w={6, 4, 11}	d=22	f=x^3*y + x*y^4 + z^2	convenient=false	cones=29	compatCones=27	compatible=false
+COMPAT	Z13_p2	p=2	n=3	w={5, 3, 9}	d=18	f=x^3*y + y^6 + z^2	convenient=false	cones=17	compatCones=16	compatible=false
+COMPAT	W12_p2	p=2	n=3	w={5, 4, 10}	d=20	f=x^4 + y^5 + z^2	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	W13_p2	p=2	n=3	w={4, 3, 8}	d=16	f=x^4 + x*y^4 + z^2	convenient=false	cones=13	compatCones=12	compatible=false
+COMPAT	Q10_p2	p=2	n=3	w={8, 6, 9}	d=24	f=x^3 + y^4 + y*z^2	convenient=false	cones=23	compatCones=22	compatible=false
+COMPAT	Q11_p2	p=2	n=3	w={6, 7, 4}	d=18	f=x^3 + y^2*z + x*z^3	convenient=false	cones=21	compatCones=19	compatible=false
+COMPAT	Q12_p2	p=2	n=3	w={5, 3, 6}	d=15	f=x^3 + y^5 + y*z^2	convenient=false	cones=15	compatCones=14	compatible=false
+COMPAT	S11_p2	p=2	n=3	w={4, 5, 6}	d=16	f=x^4 + y^2*z + x*z^2	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	S12_p2	p=2	n=3	w={4, 5, 3}	d=13	f=x^2*y + y^2*z + x*z^3	convenient=false	cones=17	compatCones=14	compatible=false
+COMPAT	U12_p2	p=2	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	E12_p3	p=3	n=3	w={14, 6, 21}	d=42	f=x^3 + y^7 + z^2	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	E13_p3	p=3	n=3	w={10, 4, 15}	d=30	f=x^3 + x*y^5 + z^2	convenient=false	cones=19	compatCones=18	compatible=false
+COMPAT	E14_p3	p=3	n=3	w={8, 3, 12}	d=24	f=x^3 + y^8 + z^2	convenient=true	cones=17	compatCones=17	compatible=true
+COMPAT	Z11_p3	p=3	n=3	w={8, 6, 15}	d=30	f=x^3*y + y^5 + z^2	convenient=false	cones=27	compatCones=26	compatible=false
+COMPAT	Z12_p3	p=3	n=3	w={6, 4, 11}	d=22	f=x^3*y + x*y^4 + z^2	convenient=false	cones=29	compatCones=27	compatible=false
+COMPAT	Z13_p3	p=3	n=3	w={5, 3, 9}	d=18	f=x^3*y + y^6 + z^2	convenient=false	cones=17	compatCones=16	compatible=false
+COMPAT	W12_p3	p=3	n=3	w={5, 4, 10}	d=20	f=x^4 + y^5 + z^2	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	W13_p3	p=3	n=3	w={4, 3, 8}	d=16	f=x^4 + x*y^4 + z^2	convenient=false	cones=13	compatCones=12	compatible=false
+COMPAT	Q10_p3	p=3	n=3	w={8, 6, 9}	d=24	f=x^3 + y^4 + y*z^2	convenient=false	cones=23	compatCones=22	compatible=false
+COMPAT	Q11_p3	p=3	n=3	w={6, 7, 4}	d=18	f=x^3 + y^2*z + x*z^3	convenient=false	cones=21	compatCones=19	compatible=false
+COMPAT	Q12_p3	p=3	n=3	w={5, 3, 6}	d=15	f=x^3 + y^5 + y*z^2	convenient=false	cones=15	compatCones=14	compatible=false
+COMPAT	S11_p3	p=3	n=3	w={4, 5, 6}	d=16	f=x^4 + y^2*z + x*z^2	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	S12_p3	p=3	n=3	w={4, 5, 3}	d=13	f=x^2*y + y^2*z + x*z^3	convenient=false	cones=17	compatCones=14	compatible=false
+COMPAT	U12_p3	p=3	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	E12_p5	p=5	n=3	w={14, 6, 21}	d=42	f=x^3 + y^7 + z^2	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	E13_p5	p=5	n=3	w={10, 4, 15}	d=30	f=x^3 + x*y^5 + z^2	convenient=false	cones=19	compatCones=18	compatible=false
+COMPAT	E14_p5	p=5	n=3	w={8, 3, 12}	d=24	f=x^3 + y^8 + z^2	convenient=true	cones=17	compatCones=17	compatible=true
+COMPAT	Z11_p5	p=5	n=3	w={8, 6, 15}	d=30	f=x^3*y + y^5 + z^2	convenient=false	cones=27	compatCones=26	compatible=false
+COMPAT	Z12_p5	p=5	n=3	w={6, 4, 11}	d=22	f=x^3*y + x*y^4 + z^2	convenient=false	cones=29	compatCones=27	compatible=false
+COMPAT	Z13_p5	p=5	n=3	w={5, 3, 9}	d=18	f=x^3*y + y^6 + z^2	convenient=false	cones=17	compatCones=16	compatible=false
+COMPAT	W12_p5	p=5	n=3	w={5, 4, 10}	d=20	f=x^4 + y^5 + z^2	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	W13_p5	p=5	n=3	w={4, 3, 8}	d=16	f=x^4 + x*y^4 + z^2	convenient=false	cones=13	compatCones=12	compatible=false
+COMPAT	Q10_p5	p=5	n=3	w={8, 6, 9}	d=24	f=x^3 + y^4 + y*z^2	convenient=false	cones=23	compatCones=22	compatible=false
+COMPAT	Q11_p5	p=5	n=3	w={6, 7, 4}	d=18	f=x^3 + y^2*z + x*z^3	convenient=false	cones=21	compatCones=19	compatible=false
+COMPAT	Q12_p5	p=5	n=3	w={5, 3, 6}	d=15	f=x^3 + y^5 + y*z^2	convenient=false	cones=15	compatCones=14	compatible=false
+COMPAT	S11_p5	p=5	n=3	w={4, 5, 6}	d=16	f=x^4 + y^2*z + x*z^2	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	S12_p5	p=5	n=3	w={4, 5, 3}	d=13	f=x^2*y + y^2*z + x*z^3	convenient=false	cones=17	compatCones=14	compatible=false
+COMPAT	U12_p5	p=5	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	E12_p7	p=7	n=3	w={14, 6, 21}	d=42	f=x^3 + y^7 + z^2	convenient=true	cones=25	compatCones=25	compatible=true
+COMPAT	E13_p7	p=7	n=3	w={10, 4, 15}	d=30	f=x^3 + x*y^5 + z^2	convenient=false	cones=19	compatCones=18	compatible=false
+COMPAT	E14_p7	p=7	n=3	w={8, 3, 12}	d=24	f=x^3 + y^8 + z^2	convenient=true	cones=17	compatCones=17	compatible=true
+COMPAT	Z11_p7	p=7	n=3	w={8, 6, 15}	d=30	f=x^3*y + y^5 + z^2	convenient=false	cones=27	compatCones=26	compatible=false
+COMPAT	Z12_p7	p=7	n=3	w={6, 4, 11}	d=22	f=x^3*y + x*y^4 + z^2	convenient=false	cones=29	compatCones=27	compatible=false
+COMPAT	Z13_p7	p=7	n=3	w={5, 3, 9}	d=18	f=x^3*y + y^6 + z^2	convenient=false	cones=17	compatCones=16	compatible=false
+COMPAT	W12_p7	p=7	n=3	w={5, 4, 10}	d=20	f=x^4 + y^5 + z^2	convenient=true	cones=19	compatCones=19	compatible=true
+COMPAT	W13_p7	p=7	n=3	w={4, 3, 8}	d=16	f=x^4 + x*y^4 + z^2	convenient=false	cones=13	compatCones=12	compatible=false
+COMPAT	Q10_p7	p=7	n=3	w={8, 6, 9}	d=24	f=x^3 + y^4 + y*z^2	convenient=false	cones=23	compatCones=22	compatible=false
+COMPAT	Q11_p7	p=7	n=3	w={6, 7, 4}	d=18	f=x^3 + y^2*z + x*z^3	convenient=false	cones=21	compatCones=19	compatible=false
+COMPAT	Q12_p7	p=7	n=3	w={5, 3, 6}	d=15	f=x^3 + y^5 + y*z^2	convenient=false	cones=15	compatCones=14	compatible=false
+COMPAT	S11_p7	p=7	n=3	w={4, 5, 6}	d=16	f=x^4 + y^2*z + x*z^2	convenient=false	cones=19	compatCones=17	compatible=false
+COMPAT	S12_p7	p=7	n=3	w={4, 5, 3}	d=13	f=x^2*y + y^2*z + x*z^3	convenient=false	cones=17	compatCones=14	compatible=false
+COMPAT	U12_p7	p=7	n=3	w={4, 4, 3}	d=12	f=x^3 + y^3 + z^4	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	Et6_p2	p=2	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	Et7_p2	p=2	n=3	w={1, 1, 2}	d=4	f=x^4 + y^4 + z^2	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	Et8_p2	p=2	n=3	w={1, 2, 3}	d=6	f=x^6 + y^3 + z^2	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	Et6_p3	p=3	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	Et7_p3	p=3	n=3	w={1, 1, 2}	d=4	f=x^4 + y^4 + z^2	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	Et8_p3	p=3	n=3	w={1, 2, 3}	d=6	f=x^6 + y^3 + z^2	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	Et6_p5	p=5	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	Et7_p5	p=5	n=3	w={1, 1, 2}	d=4	f=x^4 + y^4 + z^2	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	Et8_p5	p=5	n=3	w={1, 2, 3}	d=6	f=x^6 + y^3 + z^2	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	Et6_p7	p=7	n=3	w={1, 1, 1}	d=3	f=x^3 + y^3 + z^3	convenient=true	cones=3	compatCones=3	compatible=true
+COMPAT	Et7_p7	p=7	n=3	w={1, 1, 2}	d=4	f=x^4 + y^4 + z^2	convenient=true	cones=5	compatCones=5	compatible=true
+COMPAT	Et8_p7	p=7	n=3	w={1, 2, 3}	d=6	f=x^6 + y^3 + z^2	convenient=true	cones=9	compatCones=9	compatible=true
+COMPAT	BP2222_p2	p=2	n=4	w={1, 1, 1, 1}	d=2	f=x^2 + y^2 + z^2 + u^2	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2223_p2	p=2	n=4	w={3, 3, 3, 2}	d=6	f=x^2 + y^2 + z^2 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2224_p2	p=2	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP2225_p2	p=2	n=4	w={5, 5, 5, 2}	d=10	f=x^2 + y^2 + z^2 + u^5	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP2226_p2	p=2	n=4	w={3, 3, 3, 1}	d=6	f=x^2 + y^2 + z^2 + u^6	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2233_p2	p=2	n=4	w={3, 3, 2, 2}	d=6	f=x^2 + y^2 + z^3 + u^3	convenient=true	cones=12	compatCones=12	compatible=true
+COMPAT	BP2234_p2	p=2	n=4	w={6, 6, 4, 3}	d=12	f=x^2 + y^2 + z^3 + u^4	convenient=true	cones=21	compatCones=21	compatible=true
+COMPAT	BP2235_p2	p=2	n=4	w={15, 15, 10, 6}	d=30	f=x^2 + y^2 + z^3 + u^5	convenient=true	cones=57	compatCones=57	compatible=true
+COMPAT	BP2333_p2	p=2	n=4	w={3, 2, 2, 2}	d=6	f=x^2 + y^3 + z^3 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2334_p2	p=2	n=4	w={6, 4, 4, 3}	d=12	f=x^2 + y^3 + z^3 + u^4	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP3333_p2	p=2	n=4	w={1, 1, 1, 1}	d=3	f=x^3 + y^3 + z^3 + u^3	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2222_p3	p=3	n=4	w={1, 1, 1, 1}	d=2	f=x^2 + y^2 + z^2 + u^2	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2223_p3	p=3	n=4	w={3, 3, 3, 2}	d=6	f=x^2 + y^2 + z^2 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2224_p3	p=3	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP2225_p3	p=3	n=4	w={5, 5, 5, 2}	d=10	f=x^2 + y^2 + z^2 + u^5	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP2226_p3	p=3	n=4	w={3, 3, 3, 1}	d=6	f=x^2 + y^2 + z^2 + u^6	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2233_p3	p=3	n=4	w={3, 3, 2, 2}	d=6	f=x^2 + y^2 + z^3 + u^3	convenient=true	cones=12	compatCones=12	compatible=true
+COMPAT	BP2234_p3	p=3	n=4	w={6, 6, 4, 3}	d=12	f=x^2 + y^2 + z^3 + u^4	convenient=true	cones=21	compatCones=21	compatible=true
+COMPAT	BP2235_p3	p=3	n=4	w={15, 15, 10, 6}	d=30	f=x^2 + y^2 + z^3 + u^5	convenient=true	cones=57	compatCones=57	compatible=true
+COMPAT	BP2333_p3	p=3	n=4	w={3, 2, 2, 2}	d=6	f=x^2 + y^3 + z^3 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2334_p3	p=3	n=4	w={6, 4, 4, 3}	d=12	f=x^2 + y^3 + z^3 + u^4	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP3333_p3	p=3	n=4	w={1, 1, 1, 1}	d=3	f=x^3 + y^3 + z^3 + u^3	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2222_p5	p=5	n=4	w={1, 1, 1, 1}	d=2	f=x^2 + y^2 + z^2 + u^2	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2223_p5	p=5	n=4	w={3, 3, 3, 2}	d=6	f=x^2 + y^2 + z^2 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2224_p5	p=5	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP2225_p5	p=5	n=4	w={5, 5, 5, 2}	d=10	f=x^2 + y^2 + z^2 + u^5	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP2226_p5	p=5	n=4	w={3, 3, 3, 1}	d=6	f=x^2 + y^2 + z^2 + u^6	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2233_p5	p=5	n=4	w={3, 3, 2, 2}	d=6	f=x^2 + y^2 + z^3 + u^3	convenient=true	cones=12	compatCones=12	compatible=true
+COMPAT	BP2234_p5	p=5	n=4	w={6, 6, 4, 3}	d=12	f=x^2 + y^2 + z^3 + u^4	convenient=true	cones=21	compatCones=21	compatible=true
+COMPAT	BP2235_p5	p=5	n=4	w={15, 15, 10, 6}	d=30	f=x^2 + y^2 + z^3 + u^5	convenient=true	cones=57	compatCones=57	compatible=true
+COMPAT	BP2333_p5	p=5	n=4	w={3, 2, 2, 2}	d=6	f=x^2 + y^3 + z^3 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2334_p5	p=5	n=4	w={6, 4, 4, 3}	d=12	f=x^2 + y^3 + z^3 + u^4	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP3333_p5	p=5	n=4	w={1, 1, 1, 1}	d=3	f=x^3 + y^3 + z^3 + u^3	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2222_p7	p=7	n=4	w={1, 1, 1, 1}	d=2	f=x^2 + y^2 + z^2 + u^2	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	BP2223_p7	p=7	n=4	w={3, 3, 3, 2}	d=6	f=x^2 + y^2 + z^2 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2224_p7	p=7	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	BP2225_p7	p=7	n=4	w={5, 5, 5, 2}	d=10	f=x^2 + y^2 + z^2 + u^5	convenient=true	cones=13	compatCones=13	compatible=true
+COMPAT	BP2226_p7	p=7	n=4	w={3, 3, 3, 1}	d=6	f=x^2 + y^2 + z^2 + u^6	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2233_p7	p=7	n=4	w={3, 3, 2, 2}	d=6	f=x^2 + y^2 + z^3 + u^3	convenient=true	cones=12	compatCones=12	compatible=true
+COMPAT	BP2234_p7	p=7	n=4	w={6, 6, 4, 3}	d=12	f=x^2 + y^2 + z^3 + u^4	convenient=true	cones=21	compatCones=21	compatible=true
+COMPAT	BP2235_p7	p=7	n=4	w={15, 15, 10, 6}	d=30	f=x^2 + y^2 + z^3 + u^5	convenient=true	cones=57	compatCones=57	compatible=true
+COMPAT	BP2333_p7	p=7	n=4	w={3, 2, 2, 2}	d=6	f=x^2 + y^3 + z^3 + u^3	convenient=true	cones=10	compatCones=10	compatible=true
+COMPAT	BP2334_p7	p=7	n=4	w={6, 4, 4, 3}	d=12	f=x^2 + y^3 + z^3 + u^4	convenient=true	cones=23	compatCones=23	compatible=true
+COMPAT	BP3333_p7	p=7	n=4	w={1, 1, 1, 1}	d=3	f=x^3 + y^3 + z^3 + u^3	convenient=true	cones=4	compatCones=4	compatible=true
+COMPAT	dim3mixed_p3	p=3	n=4	w={3, 3, 2, 1}	d=6	f=x^2 + y^2 + z^3 + z*u^4 + u^6	convenient=true	cones=15	compatCones=15	compatible=true
+COMPAT	nwf2221_p2	p=2	n=4	w={2, 2, 2, 1}	d=4	f=x*y + z^2 + z*u^2 + u^4	convenient=false	cones=7	compatCones=3	compatible=false
+COMPAT	nwf2221_p3	p=3	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	nwf2221_p5	p=5	n=4	w={2, 2, 2, 1}	d=4	f=x^2 + y^2 + z^2 + u^4	convenient=true	cones=7	compatCones=7	compatible=true
+COMPAT	curvemu3_p3	p=3	n=4	w={3, 3, 3, 1}	d=6	f=x^2 + y^2 + z^2 + u^6	convenient=true	cones=10	compatCones=10	compatible=true
+SKIPPED	dim4mixed_p3	n=5	d=6
+SKIPPED	BP22223_p3	n=5	d=6
+SKIPPED	BP22224_p3	n=5	d=4
+SKIPPED	BP22225_p3	n=5	d=10
+SKIPPED	BP22226_p3	n=5	d=6
+SKIPPED	BP22223_p5	n=5	d=6
+SKIPPED	BP22224_p5	n=5	d=4
+SKIPPED	BP22225_p5	n=5	d=10
+SKIPPED	BP22226_p5	n=5	d=6
+SKIPPED	BP22223_p7	n=5	d=6
+SKIPPED	BP22224_p7	n=5	d=4
+SKIPPED	BP22225_p7	n=5	d=10
+SKIPPED	BP22226_p7	n=5	d=6
+SKIPPED	surfmu3_p3	n=5	d=6
+SKIPPED	BP222223_p3	n=6	d=6
+SKIPPED	BP222224_p3	n=6	d=4
+SKIPPED	BP222223_p5	n=6	d=6
+SKIPPED	BP222224_p5	n=6	d=4
+SKIPPED	BP222223_p7	n=6	d=6
+SKIPPED	BP222224_p7	n=6	d=4
+SKIPPED	dim5mu3_p3	n=6	d=6
+SKIPPED	dim6_p5	n=7	d=6
+SKIPPED	dim6mu2_p3	n=7	d=4
+SUMMARY	samples examined=393	skipped (maxd/maxn)=47	fan compatible with the Newton fan=283	convenient=283	convenient and compatible=283	not convenient=110	not convenient and compatible=0

@@ -1,0 +1,224 @@
+GRHEAD	E8_p2	hypersurface	char 2	N=3	w={10, 6, 15}	dim R=2	gens of I: {30}	d=30 sum w=31 a=-1
+GR	E8_p2	omega	j=0	zero
+GR	E8_p2	omega	j=1	zero
+GR	E8_p2	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	E8_p2	R	j=0	zero
+GR	E8_p2	R	j=1	zero
+GR	E8_p2	R	j=2	nmax=-1	dim Ext=2	length=infinite	n=-6..6: {0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	E8_p2	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.034042 s
+GRHEAD	D40_p2	hypersurface	char 2	N=3	w={2, 2, 3}	dim R=2	gens of I: {6}	d=6 sum w=7 a=-1
+GR	D40_p2	omega	j=0	zero
+GR	D40_p2	omega	j=1	zero
+GR	D40_p2	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {4, 2, 3, 1, 2, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	D40_p2	R	j=0	zero
+GR	D40_p2	R	j=1	zero
+GR	D40_p2	R	j=2	nmax=-1	dim Ext=2	length=infinite	n=-6..6: {2, 3, 1, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	D40_p2	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.075219 s
+GRHEAD	U12_p2	hypersurface	char 2	N=3	w={4, 4, 3}	dim R=2	gens of I: {12}	d=12 sum w=11 a=1
+GR	U12_p2	omega	j=0	zero
+GR	U12_p2	omega	j=1	zero
+GR	U12_p2	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {1, 0, 2, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	U12_p2	R	j=0	zero
+GR	U12_p2	R	j=1	zero
+GR	U12_p2	R	j=2	nmax=1	dim Ext=2	length=infinite	n=-6..6: {2, 1, 0, 2, 1, 0, 0, 1, 0, 0, 0, 0, 0}
+GRSUM	U12_p2	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.028534 s
+GRHEAD	Q10_p3	hypersurface	char 3	N=3	w={8, 6, 9}	dim R=2	gens of I: {24}	d=24 sum w=23 a=1
+GR	Q10_p3	omega	j=0	zero
+GR	Q10_p3	omega	j=1	zero
+GR	Q10_p3	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	Q10_p3	R	j=0	zero
+GR	Q10_p3	R	j=1	zero
+GR	Q10_p3	R	j=2	nmax=1	dim Ext=2	length=infinite	n=-6..6: {0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0}
+GRSUM	Q10_p3	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.023621 s
+GRHEAD	BP237_p7	hypersurface	char 7	N=3	w={21, 14, 6}	dim R=2	gens of I: {42}	d=42 sum w=41 a=1
+GR	BP237_p7	omega	j=0	zero
+GR	BP237_p7	omega	j=1	zero
+GR	BP237_p7	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	BP237_p7	R	j=0	zero
+GR	BP237_p7	R	j=1	zero
+GR	BP237_p7	R	j=2	nmax=1	dim Ext=2	length=infinite	n=-6..6: {0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0}
+GRSUM	BP237_p7	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.063491 s
+GRHEAD	BP577_p5	hypersurface	char 5	N=3	w={7, 5, 5}	dim R=2	gens of I: {35}	d=35 sum w=17 a=18
+GR	BP577_p5	omega	j=0	zero
+GR	BP577_p5	omega	j=1	zero
+GR	BP577_p5	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {0, 2, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	BP577_p5	R	j=0	zero
+GR	BP577_p5	R	j=1	zero
+GR	BP577_p5	R	j=2	nmax=18	dim Ext=2	length=infinite	n=-6..6: {3, 0, 4, 1, 5, 2, 0, 3, 0, 4, 1, 0, 2}
+GRSUM	BP577_p5	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.023144 s
+GRHEAD	BP666_p5	hypersurface	char 5	N=3	w={1, 1, 1}	dim R=2	gens of I: {6}	d=6 sum w=3 a=3
+GR	BP666_p5	omega	j=0	zero
+GR	BP666_p5	omega	j=1	zero
+GR	BP666_p5	omega	j=2	nmax=0	dim Ext=2	length=infinite	n=-6..6: {27, 21, 15, 10, 6, 3, 1, 0, 0, 0, 0, 0, 0}
+GR	BP666_p5	R	j=0	zero
+GR	BP666_p5	R	j=1	zero
+GR	BP666_p5	R	j=2	nmax=3	dim Ext=2	length=infinite	n=-6..6: {45, 39, 33, 27, 21, 15, 10, 6, 3, 1, 0, 0, 0}
+GRSUM	BP666_p5	hypersurface	depth R=2	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.077329 s
+GRHEAD	BP2234_p5	hypersurface	char 5	N=4	w={6, 6, 4, 3}	dim R=3	gens of I: {12}	d=12 sum w=19 a=-7
+GR	BP2234_p5	omega	j=0	zero
+GR	BP2234_p5	omega	j=1	zero
+GR	BP2234_p5	omega	j=2	zero
+GR	BP2234_p5	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {3, 0, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	BP2234_p5	R	j=0	zero
+GR	BP2234_p5	R	j=1	zero
+GR	BP2234_p5	R	j=2	zero
+GR	BP2234_p5	R	j=3	nmax=-7	dim Ext=3	length=infinite	n=-6..6: {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	BP2234_p5	hypersurface	depth R=3	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.040264 s
+GRHEAD	dim3mixed_p3	hypersurface	char 3	N=4	w={3, 3, 2, 1}	dim R=3	gens of I: {6}	d=6 sum w=9 a=-3
+GR	dim3mixed_p3	omega	j=0	zero
+GR	dim3mixed_p3	omega	j=1	zero
+GR	dim3mixed_p3	omega	j=2	zero
+GR	dim3mixed_p3	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {10, 7, 5, 4, 2, 1, 1, 0, 0, 0, 0, 0, 0}
+GR	dim3mixed_p3	R	j=0	zero
+GR	dim3mixed_p3	R	j=1	zero
+GR	dim3mixed_p3	R	j=2	zero
+GR	dim3mixed_p3	R	j=3	nmax=-3	dim Ext=3	length=infinite	n=-6..6: {4, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	dim3mixed_p3	hypersurface	depth R=3	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.062671 s
+GRHEAD	dim4mixed_p3	hypersurface	char 3	N=5	w={3, 3, 3, 2, 1}	dim R=4	gens of I: {6}	d=6 sum w=12 a=-6
+GR	dim4mixed_p3	omega	j=0	zero
+GR	dim4mixed_p3	omega	j=1	zero
+GR	dim4mixed_p3	omega	j=2	zero
+GR	dim4mixed_p3	omega	j=3	zero
+GR	dim4mixed_p3	omega	j=4	nmax=0	dim Ext=4	length=infinite	n=-6..6: {15, 9, 6, 5, 2, 1, 1, 0, 0, 0, 0, 0, 0}
+GR	dim4mixed_p3	R	j=0	zero
+GR	dim4mixed_p3	R	j=1	zero
+GR	dim4mixed_p3	R	j=2	zero
+GR	dim4mixed_p3	R	j=3	zero
+GR	dim4mixed_p3	R	j=4	nmax=-6	dim Ext=4	length=infinite	n=-6..6: {1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	dim4mixed_p3	hypersurface	depth R=4	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.027133 s
+GRHEAD	BP22223_p3	hypersurface	char 3	N=5	w={3, 3, 3, 3, 2}	dim R=4	gens of I: {6}	d=6 sum w=14 a=-8
+GR	BP22223_p3	omega	j=0	zero
+GR	BP22223_p3	omega	j=1	zero
+GR	BP22223_p3	omega	j=2	zero
+GR	BP22223_p3	omega	j=3	zero
+GR	BP22223_p3	omega	j=4	nmax=0	dim Ext=4	length=infinite	n=-6..6: {10, 4, 1, 4, 1, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	BP22223_p3	R	j=0	zero
+GR	BP22223_p3	R	j=1	zero
+GR	BP22223_p3	R	j=2	zero
+GR	BP22223_p3	R	j=3	zero
+GR	BP22223_p3	R	j=4	nmax=-8	dim Ext=4	length=infinite	n=-6..6: {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	BP22223_p3	hypersurface	depth R=4	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.06458 s
+GRHEAD	BP222223_p3	hypersurface	char 3	N=6	w={3, 3, 3, 3, 3, 2}	dim R=5	gens of I: {6}	d=6 sum w=17 a=-11
+GR	BP222223_p3	omega	j=0	zero
+GR	BP222223_p3	omega	j=1	zero
+GR	BP222223_p3	omega	j=2	zero
+GR	BP222223_p3	omega	j=3	zero
+GR	BP222223_p3	omega	j=4	zero
+GR	BP222223_p3	omega	j=5	nmax=0	dim Ext=5	length=infinite	n=-6..6: {15, 5, 1, 5, 1, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	BP222223_p3	R	j=0	zero
+GR	BP222223_p3	R	j=1	zero
+GR	BP222223_p3	R	j=2	zero
+GR	BP222223_p3	R	j=3	zero
+GR	BP222223_p3	R	j=4	zero
+GR	BP222223_p3	R	j=5	nmax=-11	dim Ext=5	length=infinite	n=-6..6: {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	BP222223_p3	hypersurface	depth R=5	CM=true	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: -infinity	vanishing for all n>=1, i>=1: true	.077143 s
+GRHEAD	ExP1_p2_supersingular	cone over E x P^1, O(3)xO(1), E: y^2*z + y*z^2 + x^3	char 2	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p2_supersingular	omega	j=0	zero
+GR	ExP1_p2_supersingular	omega	j=1	zero
+GR	ExP1_p2_supersingular	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_supersingular	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_supersingular	R	j=0	zero
+GR	ExP1_p2_supersingular	R	j=1	zero
+GR	ExP1_p2_supersingular	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_supersingular	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p2_supersingular	cone over E x P^1, O(3)xO(1), E: y^2*z + y*z^2 + x^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.091128 s
+GRHEAD	ExP1_p2_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z + x*y*z + x^3 + z^3	char 2	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p2_ordinary	omega	j=0	zero
+GR	ExP1_p2_ordinary	omega	j=1	zero
+GR	ExP1_p2_ordinary	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_ordinary	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_ordinary	R	j=0	zero
+GR	ExP1_p2_ordinary	R	j=1	zero
+GR	ExP1_p2_ordinary	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p2_ordinary	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p2_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z + x*y*z + x^3 + z^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.102564 s
+GRHEAD	ExP1_p3_supersingular	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 + x*z^2	char 3	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p3_supersingular	omega	j=0	zero
+GR	ExP1_p3_supersingular	omega	j=1	zero
+GR	ExP1_p3_supersingular	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_supersingular	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_supersingular	R	j=0	zero
+GR	ExP1_p3_supersingular	R	j=1	zero
+GR	ExP1_p3_supersingular	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_supersingular	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p3_supersingular	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 + x*z^2	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.138657 s
+GRHEAD	ExP1_p3_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 - x^2*z - z^3	char 3	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p3_ordinary	omega	j=0	zero
+GR	ExP1_p3_ordinary	omega	j=1	zero
+GR	ExP1_p3_ordinary	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_ordinary	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_ordinary	R	j=0	zero
+GR	ExP1_p3_ordinary	R	j=1	zero
+GR	ExP1_p3_ordinary	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p3_ordinary	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p3_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 - x^2*z - z^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.120161 s
+GRHEAD	ExP1_p5_supersingular	cone over E x P^1, O(3)xO(1), E: x^3 + y^3 + z^3	char 5	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p5_supersingular	omega	j=0	zero
+GR	ExP1_p5_supersingular	omega	j=1	zero
+GR	ExP1_p5_supersingular	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_supersingular	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_supersingular	R	j=0	zero
+GR	ExP1_p5_supersingular	R	j=1	zero
+GR	ExP1_p5_supersingular	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_supersingular	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p5_supersingular	cone over E x P^1, O(3)xO(1), E: x^3 + y^3 + z^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.139933 s
+GRHEAD	ExP1_p5_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 - x*z^2	char 5	N=6	w={1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 3, 3, 3, 3}	cubic smooth: true; (A4) by Jacobian minors: true
+GR	ExP1_p5_ordinary	omega	j=0	zero
+GR	ExP1_p5_ordinary	omega	j=1	zero
+GR	ExP1_p5_ordinary	omega	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_ordinary	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {126, 90, 60, 36, 18, 6, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_ordinary	R	j=0	zero
+GR	ExP1_p5_ordinary	R	j=1	zero
+GR	ExP1_p5_ordinary	R	j=2	nmax=0	dim Ext=0	length=1 (in window: 1)	n=-6..6: {0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0}
+GR	ExP1_p5_ordinary	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {90, 60, 36, 18, 6, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	ExP1_p5_ordinary	cone over E x P^1, O(3)xO(1), E: y^2*z - x^3 - x*z^2	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.118333 s
+GRHEAD	ExE_p2	cone over the abelian surface E x E, O(3)xO(3), E: y^2*z + y*z^2 + x^3	char 2	N=9	w={1, 1, 1, 1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3}	cubic smooth: true; (A4) not computed by Jacobian (cone over a product of smooth curves)
+GR	ExE_p2	omega	j=0	zero
+GR	ExE_p2	omega	j=1	zero
+GR	ExE_p2	omega	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p2	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GR	ExE_p2	R	j=0	zero
+GR	ExE_p2	R	j=1	zero
+GR	ExE_p2	R	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p2	R	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GRSUM	ExE_p2	cone over the abelian surface E x E, O(3)xO(3), E: y^2*z + y*z^2 + x^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.369739 s
+GRHEAD	ExE_p3	cone over the abelian surface E x E, O(3)xO(3), E: y^2*z - x^3 + x*z^2	char 3	N=9	w={1, 1, 1, 1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3}	cubic smooth: true; (A4) not computed by Jacobian (cone over a product of smooth curves)
+GR	ExE_p3	omega	j=0	zero
+GR	ExE_p3	omega	j=1	zero
+GR	ExE_p3	omega	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p3	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GR	ExE_p3	R	j=0	zero
+GR	ExE_p3	R	j=1	zero
+GR	ExE_p3	R	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p3	R	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GRSUM	ExE_p3	cone over the abelian surface E x E, O(3)xO(3), E: y^2*z - x^3 + x*z^2	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.279058 s
+GRHEAD	ExE_p5	cone over the abelian surface E x E, O(3)xO(3), E: x^3 + y^3 + z^3	char 5	N=9	w={1, 1, 1, 1, 1, 1, 1, 1, 1}	dim R=3	gens of I: {2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3}	cubic smooth: true; (A4) not computed by Jacobian (cone over a product of smooth curves)
+GR	ExE_p5	omega	j=0	zero
+GR	ExE_p5	omega	j=1	zero
+GR	ExE_p5	omega	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p5	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GR	ExE_p5	R	j=0	zero
+GR	ExE_p5	R	j=1	zero
+GR	ExE_p5	R	j=2	nmax=0	dim Ext=0	length=2 (in window: 2)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0}
+GR	ExE_p5	R	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {324, 225, 144, 81, 36, 9, 1, 0, 0, 0, 0, 0, 0}
+GRSUM	ExE_p5	cone over the abelian surface E x E, O(3)xO(3), E: x^3 + y^3 + z^3	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.268927 s
+GRHEAD	C2xP1_p5	section ring of C x P^1 (C: z^2 = x^6 + y^6 in P(1,1,3), genus 2), sum of O(n)xO(n)	char 5	N=8	w={1, 1, 1, 1, 3, 3, 3, 3}	dim R=3	gens of I: {2, 4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6}	curve smooth: true; (A4) not computed by Jacobian (G_m acts freely on the product of punctured cones; argument in the note)
+GR	C2xP1_p5	omega	j=0	zero
+GR	C2xP1_p5	omega	j=1	zero
+GR	C2xP1_p5	omega	j=2	nmax=0	dim Ext=0	length=4 (in window: 4)	n=-6..6: {0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0}
+GR	C2xP1_p5	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {77, 54, 35, 20, 9, 4, 1, 0, 0, 0, 0, 0, 0}
+GR	C2xP1_p5	R	j=0	zero
+GR	C2xP1_p5	R	j=1	zero
+GR	C2xP1_p5	R	j=2	nmax=1	dim Ext=0	length=4 (in window: 4)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0}
+GR	C2xP1_p5	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {65, 44, 27, 14, 5, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	C2xP1_p5	section ring of C x P^1 (C: z^2 = x^6 + y^6 in P(1,1,3), genus 2), sum of O(n)xO(n)	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.174873 s
+GRHEAD	C2xP1_p7	section ring of C x P^1 (C: z^2 = x^6 + y^6 in P(1,1,3), genus 2), sum of O(n)xO(n)	char 7	N=8	w={1, 1, 1, 1, 3, 3, 3, 3}	dim R=3	gens of I: {2, 4, 4, 4, 4, 4, 4, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6}	curve smooth: true; (A4) not computed by Jacobian (G_m acts freely on the product of punctured cones; argument in the note)
+GR	C2xP1_p7	omega	j=0	zero
+GR	C2xP1_p7	omega	j=1	zero
+GR	C2xP1_p7	omega	j=2	nmax=0	dim Ext=0	length=4 (in window: 4)	n=-6..6: {0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0}
+GR	C2xP1_p7	omega	j=3	nmax=0	dim Ext=3	length=infinite	n=-6..6: {77, 54, 35, 20, 9, 4, 1, 0, 0, 0, 0, 0, 0}
+GR	C2xP1_p7	R	j=0	zero
+GR	C2xP1_p7	R	j=1	zero
+GR	C2xP1_p7	R	j=2	nmax=1	dim Ext=0	length=4 (in window: 4)	n=-6..6: {0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 0}
+GR	C2xP1_p7	R	j=3	nmax=-2	dim Ext=3	length=infinite	n=-6..6: {65, 44, 27, 14, 5, 0, 0, 0, 0, 0, 0, 0, 0}
+GRSUM	C2xP1_p7	section ring of C x P^1 (C: z^2 = x^6 + y^6 in P(1,1,3), genus 2), sum of O(n)xO(n)	depth R=2	CM=false	largest n with H^i(Proj R, omega(n)) != 0 for some i>=1: 0	same for 1<=i<dim Proj R: 0	vanishing for all n>=1, i>=1: true	.149961 s
