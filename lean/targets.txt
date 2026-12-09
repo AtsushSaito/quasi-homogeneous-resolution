@@ -18,3 +18,7 @@ QHKernels.semiQH5 QHKernels.Spec.SemiQH5
 QHKernels.stackyFan1 QHKernels.Spec.StackyFan1
 QHKernels.stackyFan2 QHKernels.Spec.StackyFan2
 QHKernels.stackyFan3 QHKernels.Spec.StackyFan3
+QHKernels.weightedReesExists QHKernels.Spec.WeightedReesExists
+QHKernels.projWeightedReesProper QHKernels.Spec.ProjWeightedReesProper
+QHKernels.stackyFan4 QHKernels.Spec.StackyFan4
+QHKernels.stackyFanAlgB QHKernels.Spec.StackyFanAlgB

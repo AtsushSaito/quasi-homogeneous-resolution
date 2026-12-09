@@ -8,10 +8,14 @@ Section 3.5, Algorithms A and B) and package/ToricDestackification.m2.
 
 STATUS 2026-12-09: drafted by an AI assistant; compiles; NOT reviewed by a human; not in spec.lock.
 The definitions were written from the Japanese working note, not from Bergh's PDF.
+2026-12-10 (task T034): compared by an AI assistant with arXiv:1409.5713v1, Def 2.6, 3.2, 3.5,
+3.6, 3.8, Section 3.5, Algorithms A and B (pp. 8-16).  No definition or statement was changed;
+two comments were corrected (the lattice, and the reading of "independent" in StackyFanAlgA).
+Still NOT reviewed by a human.
 
 Choice of formulation.
-* The lattice is `N = ℤ^n` (`Lat n = Fin n → ℤ`), as in the Macaulay2 package.  Bergh allows any
-  finitely generated abelian group; torsion in `N` is NOT modelled.
+* The lattice is `N = ℤ^n` (`Lat n = Fin n → ℤ`), as in the Macaulay2 package.  This agrees with
+  Bergh, Def 3.2 (v1), where `N` is a finitely generated free abelian group.
 * A ray `ρ` with its stacky structure is recorded by the single non-zero vector `β(ρ) ∈ ℤ^n`.
   The primitive generator is `primPart (β ρ)`, the label (`ℓ_ρ` in the package) is
   `content (β ρ)`, and `β ρ = ℓ_ρ · u_ρ`.
@@ -164,8 +168,11 @@ stacky fan with a set `D` of distinguished rays, finitely many modifications tou
 distinguished part lead to a fan in which every distinguished ray is independent in every cone
 containing it.
 NOT stated: the choice of the formal sum `ψ` in step A2, the invariant `β(ψ)`, functoriality.
-Unreviewed point: "independent" is read here as "independent in every cone of the fan that
-contains the ray". -/
+Reading of "all distinguished rays are independent": independent at every cone of the fan (every
+face of a generating cone) that contains the ray.  This is the reading used in Bergh's proof of
+correctness of Algorithm A (v1, p. 15: "If σ is a cone containing a distinguished,
+non-independent ray δ, then there is a face σ′ of σ containing δ with P_σ′ containing a lattice
+point in its relative interior") and in the stopping test of Algorithm B. -/
 def StackyFanAlgA : Prop :=
   ∀ (n : ℕ) (F : StackyFan n) (D : Finset (Lat n)), F.IsStackyFan → D ⊆ F.rays →
     ∃ P' : StackyFan n × Finset (Lat n),

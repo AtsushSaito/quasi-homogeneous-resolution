@@ -8,3 +8,8 @@ import QHKernels.Spec.StatementM
 import QHKernels.Rees
 import QHKernels.SemiQH
 import QHKernels.StackyFan
+import QHKernels.ProjProper
+import QHKernels.StackyFan.Basic
+import QHKernels.StackyFan.Step
+import QHKernels.StackyFan.Box
+import QHKernels.StackyFan.AlgB

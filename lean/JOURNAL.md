@@ -206,3 +206,32 @@ arXiv:2412.16426: abstract and introduction only.
 T031: docs/notes-ja/toric-limits-synthesis-2026-12-09.md; two rows are "conjectured".
 No Lean file touched since the previous entry; verify.sh last line unchanged
 (`DRAFT PASS: 17 targets (not yet 'verified': spec review pending)`).
+
+## 2026-12-10 — T039, T033, T034, T045, T043 (autonomous; human instruction: target the scheme version, build what Mathlib lacks from scratch)
+T039: QHKernels/ProjProper.lean.  weightedReesExists (concrete model: subring of A[X] with coeff n in
+A_{≥n}, GradedRing instance by hand) and projWeightedReesProper (finite type of S over S_0 for any
+(S, ℬ, φ) with IsWeightedRees — generators x_d X^n, x in a finite generating set, x_d a homogeneous
+component, n ≤ d — then Mathlib's IsProper (Proj.toSpecZero ℬ)).  Spec unchanged.  Also
+memGE_iff_mem_truncGE.  Not done: a statement linking IsWeightedRees to reesPiece / Rees1.
+T034: Spec/StackyFan.lean compared with Bergh 1409.5713v1 pp.8–16 (PDF).  No mismatch in mult,
+Independent, Smooth, star, root, Step, DistStep, IsStackyFan.  Comments only were changed: Bergh's N is
+free (Def 3.2), so ℤ^n is his setting (docs/notes-ja/bergh-algorithm.md has the same error, unedited);
+the reading of "independent" in StackyFanAlgA is the one used on p.15.
+T033: stackyFan4 (QHKernels/StackyFan/Basic.lean, Step.lean).
+T045: stackyFanAlgB (Box.lean, AlgB.lean).  NOT Bergh's functorial Algorithm B: the naive procedure of
+the start of his §4, enough for existence — root the rays of the face carrying a non-zero box point x
+until their sum is N·x, star-subdivide; multiplicities of new cones drop (injection of box points, no
+determinants); measure Σ (#c+1)^(mult c).  StackyFanAlgA not done (T046): needs the inner loop A4–A5 and
+a multiset order.
+T043 (paper, unreviewed): docs/notes-ja/scheme-version-2026-12-10.md.  Claim: any field k, R f.g.
+N-graded domain, R_0 = k, dim ≥ 1, X∖{v} smooth: a smooth quasi-projective k-scheme X~ with a projective
+birational X~ → X, isomorphism over X∖{v}.  (Y,{E}) is a standard pair (Bergh–Rydh 1905.00872v1
+Def 3.5); Theorem B gives Y_cs smooth.  Remark 1.3 (projectivity) has no proof and its reference could
+not be obtained, so it is NOT used; replaced by an own Lemma P (coarse space of a blow-up of a tame
+stack = blow-up of the coarse space) — the weakest point.  Iso over X∖{v} from the functoriality clause
+of Theorem B (avoids the invariant-ordering question of T032).  The proof of Theorem B was not checked.
+Correction: rationality-2026-12-09.md §2 (a′) should say "stated without proof in the source".
+An independent adversarial review is running.
+verify.sh (draft), last lines: `coverage: 21 targets proved / 24 propositions stated`,
+`DRAFT PASS: 21 targets (not yet 'verified': spec review pending)`.
+Unproved stated props: StackyFanAlgA, StatementMScheme, StatementMSchemeIsoOffVertex.
