@@ -23,3 +23,8 @@ import QHKernels.RouteC.Ray
 import QHKernels.Spec.RouteCFree
 import QHKernels.RouteC.Free
 import QHKernels.RouteC.FreeSmooth
+import QHKernels.Spec.RouteCM2
+import QHKernels.RouteC.M2Graded
+import QHKernels.RouteC.M2Rees
+import QHKernels.RouteC.M2Proj
+import QHKernels.RouteC.M2Main
