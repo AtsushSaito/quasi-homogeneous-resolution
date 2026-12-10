@@ -352,5 +352,7 @@ note's inequality.  No statement of the note's §4–§5 was found false.  Not n
 Not stated (left for M5/M3): finitely many subgroups of given index in ℤ^n (a hypothesis here);
 stepLattice has a ℤ-basis; S1(5), S1(7); smoothness; the iteration.
 Proof files use `set_option linter.unusedSectionVars false`.
-verify.sh (draft), last lines: `coverage: 66 targets proved / 68 propositions stated`,
+verify.sh (draft), last lines: `coverage: 66 targets proved / 84 propositions stated` (the count 84
+includes the Props of Spec/RouteCRees.lean, which the M3 subagent is still writing; an earlier version of
+this line said 68, written before the output was read — corrected),
 `DRAFT PASS: 66 targets (not yet 'verified': spec review pending)`.
