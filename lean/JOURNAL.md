@@ -476,3 +476,15 @@ violation and lists the 7 newly added human-only files; `sh lean/ci/verify.sh` (
 modules`, `DRAFT PASS: 101 targets (not yet 'verified': spec review pending)`; more than 10 minutes.
 Not tested: the workflow on GitHub (it cannot run before a human installs it); REPLAY_FRESH=1 on the
 whole library (earlier only on RouteC.M5Main, 8.5 min); runner time and memory.
+
+## 2026-12-10 — T063 (plan for rationality / cohomology vanishing in Lean; no proofs)
+lean/PLAN-rationality.md.  Survey of the pinned Mathlib: definitions exist (Sheaf.H, Sheaf.H′,
+Mayer–Vietoris, cechComplexFunctor, Scheme.Modules with pushforward and tilde, localCohomology, Ideal.depth,
+Proj as a scheme), the needed theorems do not (affine vanishing, Čech comparison, higher direct images,
+graded local cohomology, Cohen–Macaulay, Koszul, canonical modules, duality, O(n) on Proj, ω on schemes).
+Human instruction of the same day: build all of it.  Work packages: A (Čech/Leray/affine vanishing),
+G (graded Čech local cohomology, polynomial ring, hypersurface, depth comparison), P (Proj), D (R^iπ_* vs
+H^i), S (invariance along the route C loop; depends on the paper proof T062, not yet available), W (ω and
+duality).  Estimate 33,000–54,000 lines.  Largest risk named by the plan: RouteCLoop is an existence
+statement that does not name the final ring, so the loop must be re-done with a named conclusion.
+All proposed statements compile as `def … : Prop` in a scratch file; none is in the repo yet.
