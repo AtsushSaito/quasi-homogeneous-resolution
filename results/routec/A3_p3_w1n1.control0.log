@@ -1,0 +1,18 @@
+START	A3_p3_w1n1	p=3	w={1, 3, 1}	gens={x*y + z^4}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	A3_p3_w1n1	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	A3_p3_w1n1	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=6	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.174811
+GOOD	A3_p3_w1n1	step=0	vars=x,y,z,s	degs={{1}, {3}, {1}, {-1}}	G=x y z
+IDEAL	A3_p3_w1n1	step=0	ideal(z^4+x*y)
+STOPAT	A3_p3_w1n1	stopped by stopat with rmax=3
+FINAL	A3_p3_w1n1	steps=0	free=false	measureAlwaysDropped=true	nCharts=3	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.270638
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	A3_p3_w1n1	{x}	slice at {x}	dim=2	smooth=true	ideal=ideal(z^4+y)	sec=.00748
+CHART	A3_p3_w1n1	{y}	index=3	no slice; Hilbert basis: hilbertBasis=7	generatorsKept=7	units=0	dim=2	numgensKernel=15	embDimAfterPruning=3	smooth=false	sec=.076814
+CHART	A3_p3_w1n1	{z}	slice at {z}	dim=2	smooth=true	ideal=ideal(x*y+1)	sec=.006123
+RESULT	A3_p3_w1n1	steps=0	free=false	charts=3	empty=0	sliceSmooth=2	sliceSingular=0	hbSmooth=0	hbSingular=1	allChartsSmooth=false	fail=	sec=.375763
+CHARTHB	A3_p3_w1n1	{x}	hilbertBasis=7	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=2	smooth=true	sec=.013743
+CHARTHB	A3_p3_w1n1	{y}	hilbertBasis=7	generatorsKept=7	units=0	dim=2	numgensKernel=15	embDimAfterPruning=3	smooth=false	sec=.030804
+CHARTHB	A3_p3_w1n1	{z}	hilbertBasis=7	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.061506
+RESULTHB	A3_p3_w1n1	charts=3	smooth=2	singular=1
+END	A3_p3_w1n1	phase=charts	sec=.482549

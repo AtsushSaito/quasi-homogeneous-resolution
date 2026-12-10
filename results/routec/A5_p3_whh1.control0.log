@@ -1,0 +1,18 @@
+START	A5_p3_whh1	p=3	w={3, 3, 1}	gens={x*y + z^6}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	A5_p3_whh1	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	A5_p3_whh1	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=6	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.175713
+GOOD	A5_p3_whh1	step=0	vars=x,y,z,s	degs={{3}, {3}, {1}, {-1}}	G=x y z
+IDEAL	A5_p3_whh1	step=0	ideal(z^6+x*y)
+STOPAT	A5_p3_whh1	stopped by stopat with rmax=3
+FINAL	A5_p3_whh1	steps=0	free=false	measureAlwaysDropped=true	nCharts=3	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.249111
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	A5_p3_whh1	{x}	index=3	no slice; Hilbert basis: hilbertBasis=5	generatorsKept=4	units=0	dim=2	numgensKernel=2	embDimAfterPruning=3	smooth=false	sec=.030759
+CHART	A5_p3_whh1	{y}	index=3	no slice; Hilbert basis: hilbertBasis=5	generatorsKept=4	units=0	dim=2	numgensKernel=2	embDimAfterPruning=3	smooth=false	sec=.06956
+CHART	A5_p3_whh1	{z}	slice at {z}	dim=2	smooth=true	ideal=ideal(x*y+1)	sec=.009236
+RESULT	A5_p3_whh1	steps=0	free=false	charts=3	empty=0	sliceSmooth=1	sliceSingular=0	hbSmooth=0	hbSingular=2	allChartsSmooth=false	fail=	sec=.369193
+CHARTHB	A5_p3_whh1	{x}	hilbertBasis=5	generatorsKept=4	units=0	dim=2	numgensKernel=2	embDimAfterPruning=3	smooth=false	sec=.01522
+CHARTHB	A5_p3_whh1	{y}	hilbertBasis=5	generatorsKept=4	units=0	dim=2	numgensKernel=2	embDimAfterPruning=3	smooth=false	sec=.014491
+CHARTHB	A5_p3_whh1	{z}	hilbertBasis=9	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.058997
+RESULTHB	A5_p3_whh1	charts=3	smooth=1	singular=2
+END	A5_p3_whh1	phase=charts	sec=.458687

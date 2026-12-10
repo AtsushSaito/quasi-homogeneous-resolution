@@ -1,0 +1,12 @@
+START	dim3mixed_p3	p=3	w={3, 3, 2, 1}	gens={x^2 + y^2 + z^3 + z*u^4 + u^6}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	dim3mixed_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	dim3mixed_p3	step=0	N=5	rank=1	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=22	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.531715
+GOOD	dim3mixed_p3	step=0	vars=x,y,z,u,s	degs={{3}, {3}, {2}, {1}, {-1}}	G=x y z u
+IDEAL	dim3mixed_p3	step=0	ideal(u^6+z*u^4+z^3+x^2+y^2)
+STOPAT	dim3mixed_p3	stopped by stopat with rmax=3
+FINAL	dim3mixed_p3	steps=0	free=false	measureAlwaysDropped=true	nCharts=4	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.629106
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	dim3mixed_p3	{x}	index=3	no slice; Hilbert basis: hilbertBasis=9	generatorsKept=8	units=0	dim=3	numgensKernel=11	embDimAfterPruning=7	smooth=false	sec=.415177
+CHART	dim3mixed_p3	{y}	index=3	no slice; Hilbert basis: hilbertBasis=9	generatorsKept=8	units=0	dim=3	numgensKernel=11	embDimAfterPruning=7	smooth=false	sec=.327316
+NOTCOMPUTED	dim3mixed_p3	time limit 120 s

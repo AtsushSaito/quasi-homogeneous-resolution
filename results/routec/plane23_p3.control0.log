@@ -1,0 +1,16 @@
+START	plane23_p3	p=3	w={2, 3}	gens={}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	plane23_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	plane23_p3	step=0	N=3	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=6	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.14508
+GOOD	plane23_p3	step=0	vars=x,y,s	degs={{2}, {3}, {-1}}	G=x y
+IDEAL	plane23_p3	step=0	ideal 0
+STOPAT	plane23_p3	stopped by stopat with rmax=3
+FINAL	plane23_p3	steps=0	free=false	measureAlwaysDropped=true	nCharts=2	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.175519
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	plane23_p3	{x}	index=2	no slice; Hilbert basis: hilbertBasis=4	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=false	sec=.080178
+CHART	plane23_p3	{y}	index=3	no slice; Hilbert basis: hilbertBasis=4	generatorsKept=4	units=0	dim=2	numgensKernel=3	embDimAfterPruning=4	smooth=false	sec=.03126
+RESULT	plane23_p3	steps=0	free=false	charts=2	empty=0	sliceSmooth=0	sliceSingular=0	hbSmooth=0	hbSingular=2	allChartsSmooth=false	fail=	sec=.300162
+CHARTHB	plane23_p3	{x}	hilbertBasis=4	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=false	sec=.014701
+CHARTHB	plane23_p3	{y}	hilbertBasis=4	generatorsKept=4	units=0	dim=2	numgensKernel=3	embDimAfterPruning=4	smooth=false	sec=.071318
+RESULTHB	plane23_p3	charts=2	smooth=0	singular=2
+END	plane23_p3	phase=charts	sec=.387149

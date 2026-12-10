@@ -1,0 +1,18 @@
+START	E8_p3	p=3	w={10, 6, 15}	gens={z^2 + x^3 + y^5}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	E8_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	E8_p3	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=5	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.209749
+GOOD	E8_p3	step=0	vars=x,y,z,s	degs={{10}, {6}, {15}, {-1}}	G=x y z
+IDEAL	E8_p3	step=0	ideal(y^5+x^3+z^2)
+STOPAT	E8_p3	stopped by stopat with rmax=5
+FINAL	E8_p3	steps=0	free=false	measureAlwaysDropped=true	nCharts=3	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.266173
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	E8_p3	{x}	index=10	no slice; Hilbert basis: hilbertBasis=8	generatorsKept=7	units=0	dim=2	numgensKernel=14	embDimAfterPruning=4	smooth=false	sec=.09834
+CHART	E8_p3	{y}	index=6	no slice; Hilbert basis: hilbertBasis=10	generatorsKept=7	units=0	dim=2	numgensKernel=10	embDimAfterPruning=4	smooth=false	sec=.10079
+CHART	E8_p3	{z}	index=15	no slice; Hilbert basis: hilbertBasis=8	generatorsKept=8	units=0	dim=2	numgensKernel=15	embDimAfterPruning=4	smooth=false	sec=.047532
+RESULT	E8_p3	steps=0	free=false	charts=3	empty=0	sliceSmooth=0	sliceSingular=0	hbSmooth=0	hbSingular=3	allChartsSmooth=false	fail=	sec=.525666
+CHARTHB	E8_p3	{x}	hilbertBasis=8	generatorsKept=7	units=0	dim=2	numgensKernel=14	embDimAfterPruning=4	smooth=false	sec=.069866
+CHARTHB	E8_p3	{y}	hilbertBasis=10	generatorsKept=7	units=0	dim=2	numgensKernel=10	embDimAfterPruning=4	smooth=false	sec=.026459
+CHARTHB	E8_p3	{z}	hilbertBasis=8	generatorsKept=8	units=0	dim=2	numgensKernel=15	embDimAfterPruning=4	smooth=false	sec=.067497
+RESULTHB	E8_p3	charts=3	smooth=0	singular=3
+END	E8_p3	phase=charts	sec=.690151

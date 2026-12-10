@@ -1,0 +1,47 @@
+START	D6_p5	p=5	w={4, 2, 5}	gens={z^2 + x^2*y + y^5}	phase=charts	rchoice=max	umult=1	pick=first	stopat=-1	prunecert=0
+A4	D6_p5	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	D6_p5	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=4	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.29334
+GOOD	D6_p5	step=0	vars=x,y,z,s	degs={{4}, {2}, {5}, {-1}}	G=x y z
+IDEAL	D6_p5	step=0	ideal(y^5+x^2*y+z^2)
+STEP	D6_p5	step=1	P0={x}	indexP0=4	r=4	omega={0, 2, 1, 3}	p|r=false
+STAGE	D6_p5	step=1	N=5	rank=2	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=10	rmax=3	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={24, 4}	nLambda=3	sec=.377293
+GOOD	D6_p5	step=1	vars=x,y,z,s,t1	degs={{4, 0}, {2, 2}, {5, 1}, {-1, 3}, {0, -4}}	G=x*y x*z x*s y*t1 z*t1
+IDEAL	D6_p5	step=1	ideal(y^5*t1^2+x^2*y+z^2)
+STEP	D6_p5	step=2	P0={x,s}	indexP0=3	r=3	omega={0, 1, 2, 0, 1}	p|r=false
+STAGE	D6_p5	step=2	N=6	rank=3	dim=5	dimPredicted=5	numgensI=1	goodStrataNonempty=12	rmax=2	nTopLattices=2	measureDropped=true	singOnGood=none	I3maximalNonGood=6	I3withoutCertificate=0	chi={432, 72, 3}	nLambda=7	sec=.601366
+GOOD	D6_p5	step=2	vars=x,y,z,s,t1,t2	degs={{4, 0, 0}, {2, 2, 1}, {5, 1, 2}, {-1, 3, 0}, {0, -4, 1}, {0, 0, -3}}	G=x*y*t2 x*z*t2 x*y*s x*z*s x*s*t1 y*t1*t2 z*t1*t2
+IDEAL	D6_p5	step=2	ideal(y^5*t1^2*t2^2+x^2*y+z^2*t2)
+STEP	D6_p5	step=3	P0={x,y,t1,t2}	indexP0=2	r=2	omega={0, 0, 1, 1, 0, 0}	p|r=false
+STAGE	D6_p5	step=3	N=7	rank=4	dim=6	dimPredicted=6	numgensI=1	goodStrataNonempty=14	rmax=2	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=8	I3withoutCertificate=0	chi={5184, 864, 36, 2}	nLambda=15	sec=.803696
+GOOD	D6_p5	step=3	vars=x,y,z,s,t1,t2,t3	degs={{4, 0, 0, 0}, {2, 2, 1, 0}, {5, 1, 2, 1}, {-1, 3, 0, 1}, {0, -4, 1, 0}, {0, 0, -3, 0}, {0, 0, 0, -2}}	G=x*y*z*t2 x*y*s*t2 x*z*t2*t3 x*y*s*t3 x*z*s*t3 x*s*t1*t3 y*z*t1*t2 y*s*t1*t2 z*t1*t2*t3
+IDEAL	D6_p5	step=3	ideal(y^5*t1^2*t2^2+z^2*t2*t3+x^2*y)
+STEP	D6_p5	step=4	P0={x,z,s,t3}	indexP0=2	r=2	omega={0, 1, 0, 0, 1, 1, 0}	p|r=false
+STAGE	D6_p5	step=4	N=8	rank=5	dim=7	dimPredicted=7	numgensI=1	goodStrataNonempty=16	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=13	I3withoutCertificate=0	chi={62208, 10368, 432, 24, 2}	nLambda=31	sec=.899918
+GOOD	D6_p5	step=4	vars=x,y,z,s,t1,t2,t3,t4	degs={{4, 0, 0, 0, 0}, {2, 2, 1, 0, 1}, {5, 1, 2, 1, 0}, {-1, 3, 0, 1, 0}, {0, -4, 1, 0, 1}, {0, 0, -3, 0, 1}, {0, 0, 0, -2, 0}, {0, 0, 0, 0, -2}}	G=x*y*z*t2*t4 x*y*s*t2*t4 x*z*t2*t3*t4 x*y*s*t3*t4 x*y*z*s*t3 x*z*s*t1*t3 x*z*s*t2*t3 x*s*t1*t3*t4 y*z*t1*t2*t4 y*s*t1*t2*t4 z*t1*t2*t3*t4
+IDEAL	D6_p5	step=4	ideal(y^5*t1^2*t2^2*t4^4+z^2*t2*t3+x^2*y)
+FINAL	D6_p5	steps=4	free=true	measureAlwaysDropped=true	nCharts=11	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={62208, 10368, 432, 24, 2}	rList={4, 3, 2, 2}	anyP|r=false	sec=3.36736
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	D6_p5	{x,y,z,t2,t4}	slice at {x,y,z,t2,t4}	dim=2	smooth=true	ideal=ideal(t1^2+t3+1)	sec=.01597
+CHART	D6_p5	{x,y,s,t2,t4}	slice at {x,y,s,t2,t4}	dim=2	smooth=true	ideal=ideal(z^2*t3+t1^2+1)	sec=.010829
+CHART	D6_p5	{x,z,t2,t3,t4}	slice at {x,z,t2,t3,t4}	dim=2	smooth=true	ideal=ideal(y^5*t1^2+y+1)	sec=.008552
+CHART	D6_p5	{x,y,s,t3,t4}	slice at {x,y,s,t3,t4}	dim=2	smooth=true	ideal=ideal(t1^2*t2^2+z^2*t2+1)	sec=.053256
+CHART	D6_p5	{x,y,z,s,t3}	slice at {x,y,z,s,t3}	dim=2	smooth=true	ideal=ideal(t1^2*t2^2*t4^4+t2+1)	sec=.012347
+CHART	D6_p5	{x,z,s,t1,t3}	slice at {x,z,s,t1,t3}	dim=2	smooth=true	ideal=ideal(y^5*t2^2*t4^4+y+t2)	sec=.008005
+CHART	D6_p5	{x,z,s,t2,t3}	slice at {x,z,s,t2,t3}	dim=2	smooth=true	ideal=ideal(y^5*t1^2*t4^4+y+1)	sec=.011957
+CHART	D6_p5	{x,s,t1,t3,t4}	slice at {x,s,t1,t3,t4}	dim=2	smooth=true	ideal=ideal(y^5*t2^2+z^2*t2+y)	sec=.007857
+CHART	D6_p5	{y,z,t1,t2,t4}	slice at {y,z,t1,t2,t4}	dim=2	smooth=true	ideal=ideal(x^2+t3+1)	sec=.007332
+CHART	D6_p5	{y,s,t1,t2,t4}	slice at {y,s,t1,t2,t4}	dim=2	smooth=true	ideal=ideal(z^2*t3+x^2+1)	sec=.055381
+CHART	D6_p5	{z,t1,t2,t3,t4}	index=5	covered by 1 strata charts, slices at {y,z,t1,t2,t4}	smooth=true	sec=.026541
+RESULT	D6_p5	steps=4	free=true	charts=11	empty=0	sliceSmooth=11	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=3.59658
+CHARTHB	D6_p5	{x,y,z,t2,t4}	hilbertBasis=19	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=2	smooth=true	sec=.08912
+CHARTHB	D6_p5	{x,y,s,t2,t4}	hilbertBasis=16	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.107436
+CHARTHB	D6_p5	{x,z,t2,t3,t4}	hilbertBasis=15	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.707296
+CHARTHB	D6_p5	{x,y,s,t3,t4}	hilbertBasis=16	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.190806
+CHARTHB	D6_p5	{x,y,z,s,t3}	hilbertBasis=21	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.104601
+CHARTHB	D6_p5	{x,z,s,t1,t3}	hilbertBasis=18	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.09037
+CHARTHB	D6_p5	{x,z,s,t2,t3}	hilbertBasis=18	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.082511
+CHARTHB	D6_p5	{x,s,t1,t3,t4}	hilbertBasis=13	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.664868
+CHARTHB	D6_p5	{y,z,t1,t2,t4}	hilbertBasis=15	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=2	smooth=true	sec=.25128
+CHARTHB	D6_p5	{y,s,t1,t2,t4}	hilbertBasis=11	generatorsKept=3	units=0	dim=2	numgensKernel=1	embDimAfterPruning=3	smooth=true	sec=.262611
+NOTCOMPUTED	D6_p5	time limit 120 s

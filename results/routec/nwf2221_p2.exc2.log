@@ -1,0 +1,26 @@
+START	nwf2221_p2	p=2	w={2, 2, 2, 1}	gens={x*y + z^2 + z*u^2 + u^4}	phase=exc	rchoice=max	umult=1	pick=first	stopat=-1	prunecert=0
+A4	nwf2221_p2	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	nwf2221_p2	step=0	N=5	rank=1	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=16	rmax=2	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.509926
+GOOD	nwf2221_p2	step=0	vars=x,y,z,u,s	degs={{2}, {2}, {2}, {1}, {-1}}	G=x y z u
+IDEAL	nwf2221_p2	step=0	ideal(u^4+z*u^2+x*y+z^2)
+STEP	nwf2221_p2	step=1	P0={x,y,z}	indexP0=2	r=2	omega={0, 0, 0, 1, 1}	p|r=true
+STAGE	nwf2221_p2	step=1	N=6	rank=2	dim=5	dimPredicted=5	numgensI=1	goodStrataNonempty=22	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={6, 2}	nLambda=3	sec=.833259
+GOOD	nwf2221_p2	step=1	vars=x,y,z,u,s,t1	degs={{2, 0}, {2, 0}, {2, 0}, {1, 1}, {-1, 1}, {0, -2}}	G=x*u x*s y*u y*s z*u z*s u*t1
+IDEAL	nwf2221_p2	step=1	ideal(u^4*t1^2+z*u^2*t1+x*y+z^2)
+FINAL	nwf2221_p2	steps=1	free=true	measureAlwaysDropped=true	nCharts=7	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={6, 2}	rList={2}	anyP|r=true	sec=1.46807
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	nwf2221_p2	{x,u}	slice at {x,u}	dim=3	smooth=true	ideal=ideal(z^2+z*t1+t1^2+y)	sec=.007179
+CHART	nwf2221_p2	{x,s}	slice at {x,s}	dim=3	smooth=true	ideal=ideal(u^4*t1^2+z*u^2*t1+z^2+y)	sec=.015526
+CHART	nwf2221_p2	{y,u}	slice at {y,u}	dim=3	smooth=true	ideal=ideal(z^2+z*t1+t1^2+x)	sec=.062452
+CHART	nwf2221_p2	{y,s}	slice at {y,s}	dim=3	smooth=true	ideal=ideal(u^4*t1^2+z*u^2*t1+z^2+x)	sec=.006566
+CHART	nwf2221_p2	{z,u}	slice at {z,u}	dim=3	smooth=true	ideal=ideal(x*y+t1^2+t1+1)	sec=.014443
+CHART	nwf2221_p2	{z,s}	slice at {z,s}	dim=3	smooth=true	ideal=ideal(u^4*t1^2+u^2*t1+x*y+1)	sec=.008867
+CHART	nwf2221_p2	{u,t1}	slice at {u,t1}	dim=3	smooth=true	ideal=ideal(x*y+z^2+z+1)	sec=.00655
+RESULT	nwf2221_p2	steps=1	free=true	charts=7	empty=0	sliceSmooth=7	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=1.60491
+EXC	nwf2221_p2	field=GF(2^2)	components=2	dims(after quotient)={2, 2}	sec=.101021
+EXCCOMP	nwf2221_p2	0	ideal(t1,x*y+z^2)
+EXCCOMP	nwf2221_p2	1	ideal(s,u^4*t1^2+z*u^2*t1+x*y+z^2)
+EXCEDGE	nwf2221_p2	0	1	orbits(over this field)=1	dims={1}
+EXCGRAPH	nwf2221_p2	field=GF(2^2)	curves=2	edges=1	valencies={1, 1}	triplePoints=0	sec=.204941
+END	nwf2221_p2	phase=exc	sec=1.81027

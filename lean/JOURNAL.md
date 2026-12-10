@@ -372,3 +372,19 @@ Not stated: the M″-grading of A″; the link with IsStep of M4 (needed for M5)
 verify.sh (draft), last lines: `coverage: 82 targets proved / 84 propositions stated`,
 `DRAFT PASS: 82 targets (not yet 'verified': spec review pending)`.
 Unproved stated props: StatementMScheme, StatementMSchemeIsoOffVertex.
+
+## 2026-12-10 — T049 (Macaulay2 test of route C; experiment only)
+scripts/routec_*.m2, results/routec/ (386 logs, 33 of them NOTCOMPUTED by time limit), note
+docs/notes-ja/route-c-experiments-2026-12-10.md.  33 samples over F_2, F_3, F_5, F_7 (plane weights
+(1,2), (2,3); 17 ADE incl. char-2 forms; x²+y³+z⁷; five 3-folds; twisted cubic cone; k[a,b]^{μ_5} with 3
+equations; weighted complete intersections).  No counterexample.  32 terminate with the default choices
+(0–11 steps); all 357 final charts pass the Jacobian criterion; 44 of 111 steps have p | r.  At all 143
+stages the invariants checked hold; at the end U_χ = G and A_0 = R.  Independent Hilbert-basis check:
+158/158 charts computed are smooth (none finished for E8, cyc5, BP2235).  Control without any step: 40 of
+66 charts singular; two non-isolated inputs flagged.  ADE: number of exceptional curves and valencies
+equal those of the minimal resolution; 1/5(1,2) gives 7 curves, so not minimal in general.
+BP2235_p5 (x²+y²+z³+u⁵): NOT COMPUTED with the literal certificate family (2^(k+1)−1 elements after k
+steps; 300 s at step 13); terminates with a pruned family (23 steps), rchoice=prime (11), umult=−1 (12).
+Findings about the plan: (P_0, g) is not determined — stratum, cyclic quotient and generator of μ_r are
+choices, "choice-free" is not literally true; step counts differ between choices.  No step found wrong.
+Not established: anything in general, characteristic 0, dimension ≥ 4, the isomorphism off the vertex.

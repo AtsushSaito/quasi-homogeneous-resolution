@@ -1,0 +1,387 @@
+sample	log	steps	free	charts	allChartsSmooth	measureAlwaysDropped	Lemma1	GinUchi	I4	singOnGoodAnyStage	I3failAnyStage	rList	anyP|r	curves	valencies	sec	note
+A2_p2_w1n1	charts	1	true	5	true	true	true	true	true	no	no	{2}	true			.801261	 HB: smooth 5/5
+A2_p2_w1n1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.517784	 stopped by stopat with rmax=2 HB: smooth 2/3
+A2_p2_w1n1	deg0	1	true	5	true	true	true	true	true	no	no	{2}	true			.669282	 deg0 HilbertBasis==tracked:true
+A2_p2_w1n1	elim	1	true	5	true	true	true	true	true	no	no	{2}	true			.645056	 elim==sat 1/1
+A2_p2_w1n1	exc1	1	true	5	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	.766611	
+A2_p2_w1n1	exc2	1	true	5	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	.789139	
+A2_p2_w1n1	iter	1	true	5	true	true	true	true	true	no	no	{2}	true			.71549	
+A2_p2_w1n1	prunecert	1	true	5	true	true	true	true	true	no	no	{2}	true			.644497	
+A2_p2_w1n1	var_last	1	true	5	true	true	true	true	true	no	no	{2}	true			.658926	
+A2_p2_w1n1	var_prime	1	true	5	true	true	true	true	true	no	no	{2}	true			.651744	
+A2_p2_w1n1	var_u2	1	true	5	true	true	true	true	true	no	no	{2}	true			.806466	
+A3_p2_whh1	charts	1	true	5	true	true	true	true	true	no	no	{2}	true			.858215	 HB: smooth 5/5
+A3_p2_whh1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.464806	 stopped by stopat with rmax=2 HB: smooth 1/3
+A3_p2_whh1	deg0	1	true	5	true	true	true	true	true	no	no	{2}	true			.666696	 deg0 HilbertBasis==tracked:true
+A3_p2_whh1	elim	1	true	5	true	true	true	true	true	no	no	{2}	true			.743581	 elim==sat 1/1
+A3_p2_whh1	exc1	1	true	5	true	true	true	true	true	no	no	{2}	true	3	{1, 1, 2}	.863859	
+A3_p2_whh1	exc2	1	true	5	true	true	true	true	true	no	no	{2}	true	3	{1, 1, 2}	.820707	
+A3_p2_whh1	iter	1	true	5	true	true	true	true	true	no	no	{2}	true			.710064	
+A3_p2_whh1	prunecert	1	true	5	true	true	true	true	true	no	no	{2}	true			.775785	
+A3_p2_whh1	var_last	1	true	5	true	true	true	true	true	no	no	{2}	true			.694771	
+A3_p2_whh1	var_prime	1	true	5	true	true	true	true	true	no	no	{2}	true			.709669	
+A3_p2_whh1	var_u2	1	true	5	true	true	true	true	true	no	no	{2}	true			.694979	
+A3_p3_w1n1	charts	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.60721	 HB: smooth 7/7
+A3_p3_w1n1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.482549	 stopped by stopat with rmax=3 HB: smooth 2/3
+A3_p3_w1n1	deg0	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.30147	 deg0 HilbertBasis==tracked:true
+A3_p3_w1n1	elim	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.35948	 elim==sat 2/2
+A3_p3_w1n1	exc1	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	3	{1, 1, 2}	1.54998	
+A3_p3_w1n1	exc2	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	3	{1, 1, 2}	1.63095	
+A3_p3_w1n1	iter	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.27806	
+A3_p3_w1n1	prunecert	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.27595	
+A3_p3_w1n1	var_last	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.31691	
+A3_p3_w1n1	var_prime	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.34712	
+A3_p3_w1n1	var_u2	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.34825	
+A4_p2_w1n1	charts	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			3.02125	 HB: smooth 9/9
+A4_p2_w1n1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.481639	 stopped by stopat with rmax=4 HB: smooth 2/3
+A4_p2_w1n1	deg0	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.23012	 deg0 HilbertBasis==tracked:true
+A4_p2_w1n1	elim	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.26927	 elim==sat 3/3
+A4_p2_w1n1	exc1	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true	4	{1, 1, 2, 2}	2.65088	
+A4_p2_w1n1	exc2	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true	4	{1, 1, 2, 2}	2.94645	
+A4_p2_w1n1	iter	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.53057	
+A4_p2_w1n1	prunecert	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.38827	
+A4_p2_w1n1	var_last	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.30501	
+A4_p2_w1n1	var_prime	3	true	9	true	true	true	true	true	no	no	{2, 2, 2}	true			2.16087	
+A4_p2_w1n1	var_u2	3	true	9	true	true	true	true	true	no	no	{4, 3, 2}	true			2.1361	
+A5_p3_whh1	charts	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.58618	 HB: smooth 7/7
+A5_p3_whh1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.458687	 stopped by stopat with rmax=3 HB: smooth 1/3
+A5_p3_whh1	deg0	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.292	 deg0 HilbertBasis==tracked:true
+A5_p3_whh1	elim	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.3754	 elim==sat 2/2
+A5_p3_whh1	exc1	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	5	{1, 1, 2, 2, 2}	1.89034	
+A5_p3_whh1	exc2	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	5	{1, 1, 2, 2, 2}	1.89502	
+A5_p3_whh1	iter	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.37006	
+A5_p3_whh1	prunecert	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.36536	
+A5_p3_whh1	var_last	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.41099	
+A5_p3_whh1	var_prime	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.37306	
+A5_p3_whh1	var_u2	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			1.41809	
+A5_p5_w1n1	charts	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			9.78295	 HB: smooth 11/11
+A5_p5_w1n1	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.494713	 stopped by stopat with rmax=5 HB: smooth 2/3
+A5_p5_w1n1	deg0	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			3.33272	 deg0 HilbertBasis==tracked:true
+A5_p5_w1n1	elim	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			4.08397	 elim==sat 4/4
+A5_p5_w1n1	exc1	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true	5	{1, 1, 2, 2, 2}	4.2911	
+A5_p5_w1n1	exc2	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true	5	{1, 1, 2, 2, 2}	4.3191	
+A5_p5_w1n1	iter	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			3.41998	
+A5_p5_w1n1	prunecert	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			3.69291	
+A5_p5_w1n1	var_last	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			3.53595	
+A5_p5_w1n1	var_prime	4	true	11	true	true	true	true	true	no	no	{5, 2, 2, 2}	true			3.42177	
+A5_p5_w1n1	var_u2	4	true	11	true	true	true	true	true	no	no	{5, 4, 3, 2}	true			3.49164	
+BP2223_p3	charts	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			3.03642	 NOTCOMPUTED:time limit 120 s
+BP2223_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=3 NOTCOMPUTED:time limit 120 s
+BP2223_p3	deg0	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.91767	 deg0 HilbertBasis==tracked:true
+BP2223_p3	elim	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.76574	 elim==sat 2/2
+BP2223_p3	exc1	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	2	{1, 1}	3.26756	
+BP2223_p3	exc2	2	true	7	true	true	true	true	true	no	no	{3, 2}	true	2	{1, 1}	2.65527	
+BP2223_p3	iter	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.86255	
+BP2223_p3	prunecert	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.61159	
+BP2223_p3	var_last	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.58472	
+BP2223_p3	var_prime	2	true	7	true	true	true	true	true	no	no	{3, 2}	true			2.87163	
+BP2223_p3	var_u2	1	true	7	true	true	true	true	true	no	no	{3}	true			1.7957	
+BP2235_p5	charts									no	no						 NOTCOMPUTED:time limit 120 s
+BP2235_p5	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=15 NOTCOMPUTED:time limit 120 s
+BP2235_p5	deg0	23	true	82	true	true	true	true	true	no	no	{15, 14, 10, 8, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2}	true			396.22	 deg0 HilbertBasis==tracked:true
+BP2235_p5	elim									no	no						 NOTCOMPUTED:time limit 300 s elim==sat 15/15
+BP2235_p5	exc1									no	no						 NOTCOMPUTED:time limit 300 s
+BP2235_p5	exc2									no	no						 NOTCOMPUTED:time limit 300 s
+BP2235_p5	iter									no	no						 NOTCOMPUTED:time limit 300 s
+BP2235_p5	prunecert_long	23	true	82	true	true	true	true	true	no	no	{15, 14, 10, 8, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2}	true			386.891	
+BP2235_p5	prunecert	23	true	82	true	true	true	true	true	no	no	{15, 14, 10, 8, 6, 6, 5, 5, 4, 4, 4, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 2}	true			375.651	
+BP2235_p5	var_last									no	no						 NOTCOMPUTED:time limit 300 s
+BP2235_p5	var_prime	11	true	42	true	true	true	true	true	no	no	{3, 2, 5, 5, 5, 2, 3, 2, 2, 2, 2}	true			64.8134	
+BP2235_p5	var_u2	12	true	42	true	true	true	true	true	no	no	{15, 9, 5, 5, 4, 4, 3, 3, 2, 2, 2, 2}	true			79.7546	
+BP237_p7	charts	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			3.22203	 NOTCOMPUTED:time limit 120 s
+BP237_p7	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=7 NOTCOMPUTED:time limit 120 s
+BP237_p7	deg0	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			3.34594	 deg0 HilbertBasis==tracked:true
+BP237_p7	elim	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			3.32586	 elim==sat 4/4
+BP237_p7	exc1	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true	4	{1, 1, 1, 3}	3.7833	
+BP237_p7	exc2	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true	4	{1, 1, 1, 3}	4.28566	
+BP237_p7	iter	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			3.08469	
+BP237_p7	prunecert	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			3.34617	
+BP237_p7	var_last	4	true	9	true	true	true	true	true	no	no	{7, 6, 3, 2}	true			2.96349	
+BP237_p7	var_prime	7	true	9	true	true	true	true	true	no	no	{7, 2, 3, 3, 2, 2, 2}	true			7.52976	
+BP237_p7	var_u2	4	true	9	true	true	true	true	true	no	no	{7, 3, 2, 2}	true			3.007	
+ctrl_Et8_p2	charts	0	true	3	false	true	true	true	true	yes	no	{}	false			.641789	 A4 FAILS (not an isolated singularity) HB: smooth 1/3
+ctrl_Et8_p2	control0	0	true	3	false	true	true	true	true	yes	no	{}	false			.626864	 A4 FAILS (not an isolated singularity) HB: smooth 1/3
+ctrl_Et8_p2	deg0	0	true	3	false	true	true	true	true	yes	no	{}	false			.520136	 A4 FAILS (not an isolated singularity) deg0 HilbertBasis==tracked:true
+ctrl_Et8_p2	elim	0	true	3	false	true	true	true	true	yes	no	{}	false			.506208	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	exc1	0	true	3	false	true	true	true	true	yes	no	{}	false	1	{0}	.578323	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	exc2	0	true	3	false	true	true	true	true	yes	no	{}	false	1	{0}	.495919	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	iter	0	true	3	false	true	true	true	true	yes	no	{}	false			.511273	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	prunecert	0	true	3	false	true	true	true	true	yes	no	{}	false			.570933	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	var_last	0	true	3	false	true	true	true	true	yes	no	{}	false			.555312	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	var_prime	0	true	3	false	true	true	true	true	yes	no	{}	false			.588722	 A4 FAILS (not an isolated singularity)
+ctrl_Et8_p2	var_u2	0	true	3	false	true	true	true	true	yes	no	{}	false			.518713	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	charts	0	true	3	false	true	true	true	true	yes	no	{}	false			.464263	 A4 FAILS (not an isolated singularity) HB: smooth 2/3
+ctrl_nonisolated_p5	control0	0	true	3	false	true	true	true	true	yes	no	{}	false			.494093	 A4 FAILS (not an isolated singularity) HB: smooth 2/3
+ctrl_nonisolated_p5	deg0	0	true	3	false	true	true	true	true	yes	no	{}	false			.364216	 A4 FAILS (not an isolated singularity) deg0 HilbertBasis==tracked:true
+ctrl_nonisolated_p5	elim	0	true	3	false	true	true	true	true	yes	no	{}	false			.400624	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	exc1	0	true	3	false	true	true	true	true	yes	no	{}	false	1	{0}	.420214	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	exc2	0	true	3	false	true	true	true	true	yes	no	{}	false	1	{0}	.526541	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	iter	0	true	3	false	true	true	true	true	yes	no	{}	false			.449618	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	prunecert	0	true	3	false	true	true	true	true	yes	no	{}	false			.502022	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	var_last	0	true	3	false	true	true	true	true	yes	no	{}	false			.40466	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	var_prime	0	true	3	false	true	true	true	true	yes	no	{}	false			.38694	 A4 FAILS (not an isolated singularity)
+ctrl_nonisolated_p5	var_u2	0	true	3	false	true	true	true	true	yes	no	{}	false			.365906	 A4 FAILS (not an isolated singularity)
+curvemu3_p3	charts	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.4067	 HB: smooth 10/10
+curvemu3_p3	control0	0	false	4	false	true	true	true	true	no	no	{}	false			1.09417	 stopped by stopat with rmax=3 HB: smooth 1/4
+curvemu3_p3	deg0	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.08684	 deg0 HilbertBasis==tracked:true
+curvemu3_p3	elim	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.11848	 elim==sat 2/2
+curvemu3_p3	exc1	2	true	10	true	true	true	true	true	no	no	{3, 2}	true	3	{1, 1, 2}	3.45122	
+curvemu3_p3	exc2	2	true	10	true	true	true	true	true	no	no	{3, 2}	true	3	{1, 1, 2}	3.49207	
+curvemu3_p3	iter	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.17103	
+curvemu3_p3	prunecert	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.01245	
+curvemu3_p3	var_last	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.05825	
+curvemu3_p3	var_prime	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			2.97394	
+curvemu3_p3	var_u2	2	true	10	true	true	true	true	true	no	no	{3, 2}	true			3.46042	
+cyc5_12_p3	charts	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			55.5019	 NOTCOMPUTED:time limit 120 s
+cyc5_12_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=15 NOTCOMPUTED:time limit 120 s
+cyc5_12_p3	deg0	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			44.6765	 deg0 HilbertBasis==tracked:true
+cyc5_12_p3	elim	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			53.7544	 elim==sat 11/11
+cyc5_12_p3	exc1	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true	7	{1, 1, 2, 2, 2, 2, 2}	71.6071	
+cyc5_12_p3	exc2	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true	7	{1, 1, 2, 2, 2, 2, 2}	68.0479	
+cyc5_12_p3	iter	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			56.2523	
+cyc5_12_p3	prunecert	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			45.0556	
+cyc5_12_p3	var_last	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			52.2384	
+cyc5_12_p3	var_prime	12	true	38	true	true	true	true	true	no	no	{3, 2, 5, 5, 5, 2, 2, 3, 2, 2, 2, 2}	true			91.9564	
+cyc5_12_p3	var_u2	6	true	26	true	true	true	true	true	no	no	{15, 8, 5, 3, 2, 2}	true			14.3727	
+cyc5_12_p5	charts	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			56.3448	 NOTCOMPUTED:time limit 120 s
+cyc5_12_p5	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=15 NOTCOMPUTED:time limit 120 s
+cyc5_12_p5	deg0	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			45.1005	 deg0 HilbertBasis==tracked:true
+cyc5_12_p5	elim	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			53.9726	 elim==sat 11/11
+cyc5_12_p5	exc1	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true	7	{1, 1, 2, 2, 2, 2, 2}	72.9123	
+cyc5_12_p5	exc2	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true	7	{1, 1, 2, 2, 2, 2, 2}	67.1057	
+cyc5_12_p5	iter	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			57.0457	
+cyc5_12_p5	prunecert	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			46.257	
+cyc5_12_p5	var_last	11	true	34	true	true	true	true	true	no	no	{15, 14, 7, 6, 5, 5, 4, 4, 3, 3, 2}	true			52.6732	
+cyc5_12_p5	var_prime	12	true	38	true	true	true	true	true	no	no	{3, 2, 5, 5, 5, 2, 2, 3, 2, 2, 2, 2}	true			91.4954	
+cyc5_12_p5	var_u2	6	true	26	true	true	true	true	true	no	no	{15, 8, 5, 3, 2, 2}	true			14.7481	
+D4_p3	charts	1	true	5	true	true	true	true	true	no	no	{2}	false			2.46259	 HB: smooth 5/5
+D4_p3	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.730092	 stopped by stopat with rmax=2 HB: smooth 1/3
+D4_p3	deg0	1	true	5	true	true	true	true	true	no	no	{2}	false			.721764	 deg0 HilbertBasis==tracked:true
+D4_p3	elim	1	true	5	true	true	true	true	true	no	no	{2}	false			.793056	 elim==sat 1/1
+D4_p3	exc1	1	true	5	true	true	true	true	true	no	no	{2}	false	3	{1, 1, 2}	1.09906	
+D4_p3	exc2	1	true	5	true	true	true	true	true	no	no	{2}	false	4	{1, 1, 1, 3}	1.36163	
+D4_p3	iter	1	true	5	true	true	true	true	true	no	no	{2}	false			.772818	
+D4_p3	prunecert	1	true	5	true	true	true	true	true	no	no	{2}	false			.787945	
+D4_p3	var_last	1	true	5	true	true	true	true	true	no	no	{2}	false			.827195	
+D4_p3	var_prime	1	true	5	true	true	true	true	true	no	no	{2}	false			.772549	
+D4_p3	var_u2	1	true	5	true	true	true	true	true	no	no	{2}	false			.746012	
+D40_p2	charts	1	true	5	true	true	true	true	true	no	no	{2}	true			17.7113	 HB: smooth 5/5
+D40_p2	control0	0	false	3	false	true	true	true	true	no	no	{}	false			1.69164	 stopped by stopat with rmax=2 HB: smooth 1/3
+D40_p2	deg0	1	true	5	true	true	true	true	true	no	no	{2}	true			.743454	 deg0 HilbertBasis==tracked:true
+D40_p2	elim	1	true	5	true	true	true	true	true	no	no	{2}	true			.788942	 elim==sat 1/1
+D40_p2	exc1	1	true	5	true	true	true	true	true	no	no	{2}	true	4	{1, 1, 1, 3}	1.32221	
+D40_p2	exc2	1	true	5	true	true	true	true	true	no	no	{2}	true	4	{1, 1, 1, 3}	1.19626	
+D40_p2	iter	1	true	5	true	true	true	true	true	no	no	{2}	true			.741837	
+D40_p2	prunecert	1	true	5	true	true	true	true	true	no	no	{2}	true			.792405	
+D40_p2	var_last	1	true	5	true	true	true	true	true	no	no	{2}	true			.745825	
+D40_p2	var_prime	1	true	5	true	true	true	true	true	no	no	{2}	true			.759224	
+D40_p2	var_u2	1	true	5	true	true	true	true	true	no	no	{2}	true			.736594	
+D50_p2	charts	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.59433	 HB: smooth 9/9
+D50_p2	control0	0	false	3	false	true	true	true	true	no	no	{}	false			1.29718	 stopped by stopat with rmax=3 HB: smooth 0/3
+D50_p2	deg0	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.01278	 deg0 HilbertBasis==tracked:true
+D50_p2	elim	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.14854	 elim==sat 3/3
+D50_p2	exc1	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	5	{1, 1, 1, 2, 3}	3.70832	
+D50_p2	exc2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	5	{1, 1, 1, 2, 3}	3.14916	
+D50_p2	iter	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.15455	
+D50_p2	prunecert	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.08966	
+D50_p2	var_last	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.00865	
+D50_p2	var_prime	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.0807	
+D50_p2	var_u2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.2489	
+D6_p5	charts	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.59658	 NOTCOMPUTED:time limit 120 s
+D6_p5	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=4 NOTCOMPUTED:time limit 120 s
+D6_p5	deg0	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.25922	 deg0 HilbertBasis==tracked:true
+D6_p5	elim	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.78696	 elim==sat 4/4
+D6_p5	exc1	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false	6	{1, 1, 1, 2, 2, 3}	6.20366	
+D6_p5	exc2	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false	6	{1, 1, 1, 2, 2, 3}	5.97929	
+D6_p5	iter	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.27027	
+D6_p5	prunecert	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.54044	
+D6_p5	var_last	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.33837	
+D6_p5	var_prime	3	true	9	true	true	true	true	true	no	no	{2, 2, 2}	false			2.30351	
+D6_p5	var_u2	4	true	11	true	true	true	true	true	no	no	{4, 3, 2, 2}	false			3.37139	
+dim3mixed_p3	charts	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			3.26695	 NOTCOMPUTED:time limit 120 s
+dim3mixed_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=3 NOTCOMPUTED:time limit 120 s
+dim3mixed_p3	deg0	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			3.19507	 deg0 HilbertBasis==tracked:true
+dim3mixed_p3	elim	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			3.12033	 elim==sat 2/2
+dim3mixed_p3	exc1	2	true	12	true	true	true	true	true	no	no	{3, 2}	true	3	{2, 2, 2}	3.59361	
+dim3mixed_p3	exc2	2	true	12	true	true	true	true	true	no	no	{3, 2}	true	5	{2, 2, 2, 2, 4}	5.40227	
+dim3mixed_p3	iter	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			3.29399	
+dim3mixed_p3	prunecert	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			3.08219	
+dim3mixed_p3	var_last	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			2.93851	
+dim3mixed_p3	var_prime	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			2.8827	
+dim3mixed_p3	var_u2	2	true	12	true	true	true	true	true	no	no	{3, 2}	true			2.88282	
+E6_p3	charts	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			3.09169	 HB: smooth 9/9
+E6_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=3 NOTCOMPUTED:time limit 120 s
+E6_p3	deg0	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.43222	 deg0 HilbertBasis==tracked:true
+E6_p3	elim	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.47059	 elim==sat 3/3
+E6_p3	exc1	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	4	{1, 1, 2, 2}	3.53145	
+E6_p3	exc2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	6	{1, 1, 1, 2, 2, 3}	4.8371	
+E6_p3	iter	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.32883	
+E6_p3	prunecert	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.47748	
+E6_p3	var_last	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.46207	
+E6_p3	var_prime	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.39842	
+E6_p3	var_u2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.57544	
+E60_p2	charts	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.98502	 HB: smooth 9/9
+E60_p2	control0	0	false	3	false	true	true	true	true	no	no	{}	false			78.3968	 stopped by stopat with rmax=3 HB: smooth 0/3
+E60_p2	deg0	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.31036	 deg0 HilbertBasis==tracked:true
+E60_p2	elim	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.3526	 elim==sat 3/3
+E60_p2	exc1	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	6	{1, 1, 1, 2, 2, 3}	4.53783	
+E60_p2	exc2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true	6	{1, 1, 1, 2, 2, 3}	4.62637	
+E60_p2	iter	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.25958	
+E60_p2	prunecert	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.36223	
+E60_p2	var_last	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.32213	
+E60_p2	var_prime	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.38085	
+E60_p2	var_u2	3	true	9	true	true	true	true	true	no	no	{3, 2, 2}	true			2.47908	
+E7_p2	charts	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.55052	 NOTCOMPUTED:time limit 120 s
+E7_p2	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=4 NOTCOMPUTED:time limit 120 s
+E7_p2	deg0	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.95934	 deg0 HilbertBasis==tracked:true
+E7_p2	elim	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.06276	 elim==sat 6/6
+E7_p2	exc1	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true	7	{1, 1, 1, 2, 2, 2, 3}	12.7032	
+E7_p2	exc2	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true	7	{1, 1, 1, 2, 2, 2, 3}	12.4769	
+E7_p2	iter	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.63001	
+E7_p2	prunecert	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			8.13888	
+E7_p2	var_last	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.49971	
+E7_p2	var_prime	5	true	13	true	true	true	true	true	no	no	{2, 3, 2, 2, 2}	true			4.79061	
+E7_p2	var_u2	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.50953	
+E7_p3	charts	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.6406	 NOTCOMPUTED:time limit 120 s
+E7_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=4 NOTCOMPUTED:time limit 120 s
+E7_p3	deg0	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.99841	 deg0 HilbertBasis==tracked:true
+E7_p3	elim	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.0851	 elim==sat 6/6
+E7_p3	exc1	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true	7	{1, 1, 1, 2, 2, 2, 3}	12.5348	
+E7_p3	exc2	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true	7	{1, 1, 1, 2, 2, 2, 3}	12.2898	
+E7_p3	iter	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			6.48322	
+E7_p3	prunecert	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			8.19296	
+E7_p3	var_last	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.47301	
+E7_p3	var_prime	5	true	13	true	true	true	true	true	no	no	{2, 3, 2, 2, 2}	true			4.85585	
+E7_p3	var_u2	6	true	15	true	true	true	true	true	no	no	{4, 3, 3, 2, 2, 2}	true			7.38628	
+E8_p2	charts	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.7394	 NOTCOMPUTED:time limit 120 s
+E8_p2	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.721696	 stopped by stopat with rmax=5 HB: smooth 0/3
+E8_p2	deg0	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.5432	 deg0 HilbertBasis==tracked:true
+E8_p2	elim	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.1808	 elim==sat 7/7
+E8_p2	exc1	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	20.6219	
+E8_p2	exc2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	20.3408	
+E8_p2	iter	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.186	
+E8_p2	prunecert	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			15.1291	
+E8_p2	var_last	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			13.149	
+E8_p2	var_prime	7	true	17	true	true	true	true	true	no	no	{5, 2, 3, 2, 2, 2, 2}	true			12.5937	
+E8_p2	var_u2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.2907	
+E8_p3	charts	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.0739	 NOTCOMPUTED:time limit 120 s
+E8_p3	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.690151	 stopped by stopat with rmax=5 HB: smooth 0/3
+E8_p3	deg0	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.9549	 deg0 HilbertBasis==tracked:true
+E8_p3	elim	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.2453	 elim==sat 7/7
+E8_p3	exc1	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	22.0382	
+E8_p3	exc2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	21.0693	
+E8_p3	iter	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.8003	
+E8_p3	prunecert	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			14.0487	
+E8_p3	var_last	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.4388	
+E8_p3	var_prime	7	true	17	true	true	true	true	true	no	no	{5, 2, 3, 2, 2, 2, 2}	true			13.2926	
+E8_p3	var_u2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.9801	
+E8_p5	charts	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.3286	 NOTCOMPUTED:time limit 120 s
+E8_p5	control0	0	false	3	false	true	true	true	true	no	no	{}	false			.727917	 stopped by stopat with rmax=5 HB: smooth 0/3
+E8_p5	deg0	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.1043	 deg0 HilbertBasis==tracked:true
+E8_p5	elim	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.8544	 elim==sat 7/7
+E8_p5	exc1	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	22.274	
+E8_p5	exc2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true	8	{1, 1, 1, 2, 2, 2, 2, 3}	21.863	
+E8_p5	iter	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			11.596	
+E8_p5	prunecert	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			15.1874	
+E8_p5	var_last	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.4708	
+E8_p5	var_prime	7	true	17	true	true	true	true	true	no	no	{5, 2, 3, 2, 2, 2, 2}	true			11.9517	
+E8_p5	var_u2	7	true	17	true	true	true	true	true	no	no	{5, 4, 3, 3, 2, 2, 2}	true			12.2166	
+Et8_p5	charts	0	true	3	true	true	true	true	true	no	no	{}	false			.681063	 HB: smooth 3/3
+Et8_p5	control0	0	true	3	true	true	true	true	true	no	no	{}	false			.788822	 HB: smooth 3/3
+Et8_p5	deg0	0	true	3	true	true	true	true	true	no	no	{}	false			.539589	 deg0 HilbertBasis==tracked:true
+Et8_p5	elim	0	true	3	true	true	true	true	true	no	no	{}	false			.53791	
+Et8_p5	exc1	0	true	3	true	true	true	true	true	no	no	{}	false	1	{0}	.625532	
+Et8_p5	exc2	0	true	3	true	true	true	true	true	no	no	{}	false	1	{0}	.589699	
+Et8_p5	iter	0	true	3	true	true	true	true	true	no	no	{}	false			.529036	
+Et8_p5	prunecert	0	true	3	true	true	true	true	true	no	no	{}	false			.55991	
+Et8_p5	var_last	0	true	3	true	true	true	true	true	no	no	{}	false			.588753	
+Et8_p5	var_prime	0	true	3	true	true	true	true	true	no	no	{}	false			.579821	
+Et8_p5	var_u2	0	true	3	true	true	true	true	true	no	no	{}	false			.538754	
+nwf2221_p2	charts	1	true	7	true	true	true	true	true	no	no	{2}	true			1.70782	 HB: smooth 7/7
+nwf2221_p2	control0	0	false	4	false	true	true	true	true	no	no	{}	false			.797235	 stopped by stopat with rmax=2 HB: smooth 1/4
+nwf2221_p2	deg0	1	true	7	true	true	true	true	true	no	no	{2}	true			1.45223	 deg0 HilbertBasis==tracked:true
+nwf2221_p2	elim	1	true	7	true	true	true	true	true	no	no	{2}	true			1.34791	 elim==sat 1/1
+nwf2221_p2	exc1	1	true	7	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	1.84551	
+nwf2221_p2	exc2	1	true	7	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	1.81027	
+nwf2221_p2	iter	1	true	7	true	true	true	true	true	no	no	{2}	true			1.51046	
+nwf2221_p2	prunecert	1	true	7	true	true	true	true	true	no	no	{2}	true			1.38466	
+nwf2221_p2	var_last	1	true	7	true	true	true	true	true	no	no	{2}	true			1.37414	
+nwf2221_p2	var_prime	1	true	7	true	true	true	true	true	no	no	{2}	true			1.36716	
+nwf2221_p2	var_u2	1	true	7	true	true	true	true	true	no	no	{2}	true			1.36314	
+plane12_p2	charts	1	true	3	true	true	true	true	true	no	no	{2}	true			.527442	 HB: smooth 3/3
+plane12_p2	control0	0	false	2	false	true	true	true	true	no	no	{}	false			.288306	 stopped by stopat with rmax=2 HB: smooth 1/2
+plane12_p2	deg0	1	true	3	true	true	true	true	true	no	no	{2}	true			.38921	 deg0 HilbertBasis==tracked:true
+plane12_p2	elim	1	true	3	true	true	true	true	true	no	no	{2}	true			.474147	 elim==sat 1/1
+plane12_p2	exc1	1	true	3	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	.489541	
+plane12_p2	exc2	1	true	3	true	true	true	true	true	no	no	{2}	true	2	{1, 1}	.491001	
+plane12_p2	iter	1	true	3	true	true	true	true	true	no	no	{2}	true			.424352	
+plane12_p2	prunecert	1	true	3	true	true	true	true	true	no	no	{2}	true			.497925	
+plane12_p2	var_last	1	true	3	true	true	true	true	true	no	no	{2}	true			.439273	
+plane12_p2	var_prime	1	true	3	true	true	true	true	true	no	no	{2}	true			.445053	
+plane12_p2	var_u2	1	true	3	true	true	true	true	true	no	no	{2}	true			.392594	
+plane12_p3	charts	1	true	3	true	true	true	true	true	no	no	{2}	false			.49513	 HB: smooth 3/3
+plane12_p3	control0	0	false	2	false	true	true	true	true	no	no	{}	false			.281438	 stopped by stopat with rmax=2 HB: smooth 1/2
+plane12_p3	deg0	1	true	3	true	true	true	true	true	no	no	{2}	false			.361768	 deg0 HilbertBasis==tracked:true
+plane12_p3	elim	1	true	3	true	true	true	true	true	no	no	{2}	false			.452168	 elim==sat 1/1
+plane12_p3	exc1	1	true	3	true	true	true	true	true	no	no	{2}	false	2	{1, 1}	.478147	
+plane12_p3	exc2	1	true	3	true	true	true	true	true	no	no	{2}	false	2	{1, 1}	.456904	
+plane12_p3	iter	1	true	3	true	true	true	true	true	no	no	{2}	false			.466469	
+plane12_p3	prunecert	1	true	3	true	true	true	true	true	no	no	{2}	false			.489291	
+plane12_p3	var_last	1	true	3	true	true	true	true	true	no	no	{2}	false			.40771	
+plane12_p3	var_prime	1	true	3	true	true	true	true	true	no	no	{2}	false			.394148	
+plane12_p3	var_u2	1	true	3	true	true	true	true	true	no	no	{2}	false			.446223	
+plane23_p3	charts	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			1.12735	 HB: smooth 4/4
+plane23_p3	control0	0	false	2	false	true	true	true	true	no	no	{}	false			.387149	 stopped by stopat with rmax=3 HB: smooth 0/2
+plane23_p3	deg0	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			.906421	 deg0 HilbertBasis==tracked:true
+plane23_p3	elim	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			.998792	 elim==sat 3/3
+plane23_p3	exc1	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true	3	{1, 1, 2}	1.10354	
+plane23_p3	exc2	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true	3	{1, 1, 2}	1.10785	
+plane23_p3	iter	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			1.16194	
+plane23_p3	prunecert	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			1.08148	
+plane23_p3	var_last	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			1.05698	
+plane23_p3	var_prime	3	true	4	true	true	true	true	true	no	no	{3, 2, 2}	true			1.06674	
+plane23_p3	var_u2	2	true	4	true	true	true	true	true	no	no	{3, 2}	true			.763721	
+twcubic_p2	charts	0	true	4	true	true	true	true	true	no	no	{}	false			.584475	 HB: smooth 4/4
+twcubic_p2	control0	0	true	4	true	true	true	true	true	no	no	{}	false			.585341	 HB: smooth 4/4
+twcubic_p2	deg0	0	true	4	true	true	true	true	true	no	no	{}	false			.417928	 deg0 HilbertBasis==tracked:true
+twcubic_p2	elim	0	true	4	true	true	true	true	true	no	no	{}	false			.539417	
+twcubic_p2	exc1	0	true	4	true	true	true	true	true	no	no	{}	false	1	{0}	.619077	
+twcubic_p2	exc2	0	true	4	true	true	true	true	true	no	no	{}	false	1	{0}	.710186	
+twcubic_p2	iter	0	true	4	true	true	true	true	true	no	no	{}	false			.451329	
+twcubic_p2	prunecert	0	true	4	true	true	true	true	true	no	no	{}	false			.491431	
+twcubic_p2	var_last	0	true	4	true	true	true	true	true	no	no	{}	false			.432906	
+twcubic_p2	var_prime	0	true	4	true	true	true	true	true	no	no	{}	false			.423542	
+twcubic_p2	var_u2	0	true	4	true	true	true	true	true	no	no	{}	false			.45786	
+wci2345a_p3	charts	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			8.3843	 NOTCOMPUTED:time limit 120 s
+wci2345a_p3	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=5 NOTCOMPUTED:time limit 120 s
+wci2345a_p3	deg0	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			8.12686	 deg0 HilbertBasis==tracked:true
+wci2345a_p3	elim	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			8.82548	 elim==sat 4/4
+wci2345a_p3	exc1	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false	4	{1, 1, 2, 2}	10.2828	
+wci2345a_p3	exc2	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false	5	{1, 1, 1, 2, 3}	11.6404	
+wci2345a_p3	iter	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			7.93708	
+wci2345a_p3	prunecert	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			7.61623	
+wci2345a_p3	var_last	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	false			8.30786	
+wci2345a_p3	var_prime	4	true	18	true	true	true	true	true	no	no	{5, 2, 2, 2}	false			6.0251	
+wci2345a_p3	var_u2	3	true	14	true	true	true	true	true	no	no	{5, 3, 2}	true			4.60754	
+wci2345a_p5	charts	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.58653	 NOTCOMPUTED:time limit 120 s
+wci2345a_p5	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=5 NOTCOMPUTED:time limit 120 s
+wci2345a_p5	deg0	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.552	 deg0 HilbertBasis==tracked:true
+wci2345a_p5	elim	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			9.1096	 elim==sat 4/4
+wci2345a_p5	exc1	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true	5	{1, 1, 1, 2, 3}	12.2888	
+wci2345a_p5	exc2	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true	5	{1, 1, 1, 2, 3}	11.4428	
+wci2345a_p5	iter	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.59816	
+wci2345a_p5	prunecert	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.75014	
+wci2345a_p5	var_last	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.70143	
+wci2345a_p5	var_prime	4	true	18	true	true	true	true	true	no	no	{5, 2, 2, 2}	true			7.58723	
+wci2345a_p5	var_u2	3	true	14	true	true	true	true	true	no	no	{5, 3, 2}	true			5.32454	
+wci2345b_p2	charts	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.40882	 NOTCOMPUTED:time limit 120 s
+wci2345b_p2	control0	0	false			true	true	true	true	no	no	{}	false				 stopped by stopat with rmax=5 NOTCOMPUTED:time limit 120 s
+wci2345b_p2	deg0	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			7.95287	 deg0 HilbertBasis==tracked:true
+wci2345b_p2	elim	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.22314	 elim==sat 4/4
+wci2345b_p2	exc1	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true	4	{1, 1, 2, 2}	10.8275	
+wci2345b_p2	exc2	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true	5	{1, 1, 1, 2, 3}	10.9032	
+wci2345b_p2	iter	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.35603	
+wci2345b_p2	prunecert	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.87482	
+wci2345b_p2	var_last	4	true	18	true	true	true	true	true	no	no	{5, 4, 2, 2}	true			8.45083	
+wci2345b_p2	var_prime	4	true	18	true	true	true	true	true	no	no	{5, 2, 2, 2}	true			6.73578	
+wci2345b_p2	var_u2	3	true	14	true	true	true	true	true	no	no	{5, 3, 2}	true			4.84666	

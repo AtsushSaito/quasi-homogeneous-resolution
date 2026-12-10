@@ -1,0 +1,26 @@
+START	plane23_p3	p=3	w={2, 3}	gens={}	phase=iter	rchoice=max	umult=1	pick=first	stopat=-1	prunecert=1
+A4	plane23_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	plane23_p3	step=0	N=3	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=6	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.1263
+GOOD	plane23_p3	step=0	vars=x,y,s	degs={{2}, {3}, {-1}}	G=x y
+IDEAL	plane23_p3	step=0	ideal 0
+STEP	plane23_p3	step=1	P0={y}	indexP0=3	r=3	omega={2, 0, 2}	p|r=true
+STAGE	plane23_p3	step=1	N=4	rank=2	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=8	rmax=2	nTopLattices=2	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={12, 3}	nLambda=3	sec=.19102
+GOOD	plane23_p3	step=1	vars=x,y,s,t1	degs={{2, 2}, {3, 0}, {-1, 2}, {0, -3}}	G=x*t1 x*y y*s
+IDEAL	plane23_p3	step=1	ideal 0
+STEP	plane23_p3	step=2	P0={x,y,s}	indexP0=2	r=2	omega={0, 0, 0, 1}	p|r=false
+STAGE	plane23_p3	step=2	N=5	rank=3	dim=5	dimPredicted=5	numgensI=1	goodStrataNonempty=8	rmax=2	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=4	I3withoutCertificate=0	chi={96, 24, 2}	nLambda=4	sec=.223476
+GOOD	plane23_p3	step=2	vars=x,y,s,t1,t2	degs={{2, 2, 0}, {3, 0, 0}, {-1, 2, 0}, {0, -3, 1}, {0, 0, -2}}	G=x*t1*t2 x*y*t1 y*s*t1
+IDEAL	plane23_p3	step=2	ideal 0
+STEP	plane23_p3	step=3	P0={x,t1,t2}	indexP0=2	r=2	omega={0, 1, 1, 0, 0}	p|r=false
+STAGE	plane23_p3	step=3	N=6	rank=4	dim=6	dimPredicted=6	numgensI=1	goodStrataNonempty=10	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=7	I3withoutCertificate=0	chi={768, 192, 16, 2}	nLambda=7	sec=.30208
+GOOD	plane23_p3	step=3	vars=x,y,s,t1,t2,t3	degs={{2, 2, 0, 0}, {3, 0, 0, 1}, {-1, 2, 0, 1}, {0, -3, 1, 0}, {0, 0, -2, 0}, {0, 0, 0, -2}}	G=x*y*t1*t2 x*s*t1*t2 x*y*t1*t3 y*s*t1*t3
+IDEAL	plane23_p3	step=3	ideal 0
+FINAL	plane23_p3	steps=3	free=true	measureAlwaysDropped=true	nCharts=4	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={768, 192, 16, 2}	rList={3, 2, 2}	anyP|r=true	sec=.988348
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	plane23_p3	{x,y,t1,t2}	slice at {x,y,t1,t2}	dim=2	smooth=true	ideal=ideal()	sec=.011328
+CHART	plane23_p3	{x,s,t1,t2}	slice at {x,s,t1,t2}	dim=2	smooth=true	ideal=ideal()	sec=.011584
+CHART	plane23_p3	{x,y,t1,t3}	slice at {x,y,t1,t3}	dim=2	smooth=true	ideal=ideal()	sec=.043812
+CHART	plane23_p3	{y,s,t1,t3}	slice at {y,s,t1,t3}	dim=2	smooth=true	ideal=ideal()	sec=.00949
+RESULT	plane23_p3	steps=3	free=true	charts=4	empty=0	sliceSmooth=4	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=1.08114
+END	plane23_p3	phase=iter	sec=1.08148
