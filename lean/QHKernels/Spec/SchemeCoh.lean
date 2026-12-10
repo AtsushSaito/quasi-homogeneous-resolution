@@ -28,7 +28,7 @@ universe u v w x
 by `(p + 1)`-tuples (unordered cochains: all tuples, no alternation condition), for given face
 maps `r j t : N (t ∘ j.succAbove) → N' t`:
 `(d c) t = ∑ j, (-1) ^ j • r j t (c (t ∘ j.succAbove))`. -/
-def locCechD {R : Type u} [CommRing R] {ι : Type w} {p : ℕ} {N : (Fin p → ι) → Type x}
+def locTupleCechD {R : Type u} [CommRing R] {ι : Type w} {p : ℕ} {N : (Fin p → ι) → Type x}
     {N' : (Fin (p + 1) → ι) → Type x} [∀ s, AddCommGroup (N s)] [∀ s, Module R (N s)]
     [∀ t, AddCommGroup (N' t)] [∀ t, Module R (N' t)]
     (r : ∀ (j : Fin (p + 1)) (t : Fin (p + 1) → ι), N (t ∘ j.succAbove) →ₗ[R] N' t)
@@ -57,9 +57,9 @@ def LocalizationCechExact : Prop :=
       ∀ (r : ∀ (p : ℕ) (j : Fin (p + 1)) (t : Fin (p + 1) → ι),
           N p (t ∘ j.succAbove) →ₗ[R] N (p + 1) t),
         (∀ p j t, r p j t ∘ₗ ℓ p (t ∘ j.succAbove) = ℓ (p + 1) t) →
-        (∀ c : ∀ s : Fin 0 → ι, N 0 s, locCechD (r 0) c = 0 → c = 0) ∧
-        ∀ (p : ℕ) (c : ∀ t : Fin (p + 1) → ι, N (p + 1) t), locCechD (r (p + 1)) c = 0 →
-          ∃ b : ∀ s : Fin p → ι, N p s, locCechD (r p) b = c
+        (∀ c : ∀ s : Fin 0 → ι, N 0 s, locTupleCechD (r 0) c = 0 → c = 0) ∧
+        ∀ (p : ℕ) (c : ∀ t : Fin (p + 1) → ι, N (p + 1) t), locTupleCechD (r (p + 1)) c = 0 →
+          ∃ b : ∀ s : Fin p → ι, N p s, locTupleCechD (r p) b = c
 
 /-! ### Cohomology of schemes (Mathlib's `Sheaf.H'` on the site of opens) -/
 

@@ -192,9 +192,9 @@ theorem locCechD_sum_smul {p : ℕ} {N : (Fin p → ι) → Type x} {N' : (Fin (
     [∀ t, Module R (N' t)]
     (r : ∀ (j : Fin (p + 1)) (t : Fin (p + 1) → ι), N (t ∘ j.succAbove) →ₗ[R] N' t)
     {κ : Type*} (S : Finset κ) (a : κ → R) (E : κ → ∀ s, N s) :
-    locCechD r (fun s => ∑ k ∈ S, a k • E k s) = fun t => ∑ k ∈ S, a k • locCechD r (E k) t := by
+    locTupleCechD r (fun s => ∑ k ∈ S, a k • E k s) = fun t => ∑ k ∈ S, a k • locTupleCechD r (E k) t := by
   funext t
-  simp only [locCechD, map_sum, map_smul, Finset.smul_sum]
+  simp only [locTupleCechD, map_sum, map_smul, Finset.smul_sum]
   rw [Finset.sum_comm]
   refine Finset.sum_congr rfl fun k _ => Finset.sum_congr rfl fun j _ => ?_
   rw [smul_comm]
@@ -217,7 +217,7 @@ theorem localizationCechExact : LocalizationCechExact.{u, v, w, x} := by
     have h0 : ∀ k, can f N ℓ s (Fin.cons k s) (dvd_cons f k s) (c s) = 0 := by
       intro k
       have h1 := congrFun hc (Fin.cons k s)
-      simp only [locCechD, Pi.zero_apply] at h1
+      simp only [locTupleCechD, Pi.zero_apply] at h1
       rw [Fin.sum_univ_succ] at h1
       simp only [Fin.val_zero, pow_zero, one_smul, Finset.univ_eq_empty, Finset.sum_empty,
         add_zero] at h1
@@ -239,7 +239,7 @@ theorem localizationCechExact : LocalizationCechExact.{u, v, w, x} := by
       ⟨Finset.univ.sup e, fun ks => Finset.le_sup (Finset.mem_univ ks)⟩
     choose E hE using fun (k : ι) (s : Fin p → ι) => he (k, s) n (hn (k, s))
     have key : ∀ k (t : Fin (p + 1) → ι), can f N ℓ t (Fin.cons k t) (dvd_cons f k t)
-        (locCechD (r p) (E k) t - f k ^ n • c t) = 0 := by
+        (locTupleCechD (r p) (E k) t - f k ^ n • c t) = 0 := by
       intro k t
       have hA : ∀ i : Fin (p + 1),
           (∏ a, f ((Fin.cons k (t ∘ i.succAbove) : Fin (p + 1) → ι) a)) ∣
@@ -247,10 +247,10 @@ theorem localizationCechExact : LocalizationCechExact.{u, v, w, x} := by
         intro i
         rw [prod_cons, prod_cons]
         exact mul_dvd_mul_left _ (dvd_face f t i)
-      have h1 : can f N ℓ t (Fin.cons k t) (dvd_cons f k t) (locCechD (r p) (E k) t) =
+      have h1 : can f N ℓ t (Fin.cons k t) (dvd_cons f k t) (locTupleCechD (r p) (E k) t) =
           f k ^ n • ∑ i : Fin (p + 1), (-1 : ℤ) ^ (i : ℕ) •
             can f N ℓ _ (Fin.cons k t) (hA i) (c (Fin.cons k (t ∘ i.succAbove))) := by
-        simp only [locCechD, map_sum, map_zsmul, Finset.smul_sum]
+        simp only [locTupleCechD, map_sum, map_zsmul, Finset.smul_sum]
         refine Finset.sum_congr rfl fun i _ => ?_
         rw [hrcan, can_can f N ℓ _ _ _ _ _ ((dvd_face f t i).trans (dvd_cons f k t)),
           ← can_can f N ℓ _ _ _ (dvd_cons f k (t ∘ i.succAbove)) (hA i), hE, map_smul, smul_comm]
@@ -258,7 +258,7 @@ theorem localizationCechExact : LocalizationCechExact.{u, v, w, x} := by
           ∑ i : Fin (p + 1), (-1 : ℤ) ^ (i : ℕ) •
             can f N ℓ _ (Fin.cons k t) (hA i) (c (Fin.cons k (t ∘ i.succAbove))) := by
         have h3 := congrFun hc (Fin.cons k t)
-        simp only [locCechD, Pi.zero_apply] at h3
+        simp only [locTupleCechD, Pi.zero_apply] at h3
         rw [Fin.sum_univ_succ] at h3
         simp only [Fin.val_zero, pow_zero, one_smul, Fin.val_succ, pow_succ, mul_neg, mul_one,
           neg_smul, Finset.sum_neg_distrib] at h3
@@ -281,7 +281,7 @@ theorem localizationCechExact : LocalizationCechExact.{u, v, w, x} := by
     refine ⟨fun s => ∑ k, (u k * f k ^ m) • E k s, ?_⟩
     rw [locCechD_sum_smul]
     funext t
-    calc ∑ k, (u k * f k ^ m) • locCechD (r p) (E k) t = ∑ k, (u k * f k ^ (m + n)) • c t := by
+    calc ∑ k, (u k * f k ^ m) • locTupleCechD (r p) (E k) t = ∑ k, (u k * f k ^ (m + n)) • c t := by
           refine Finset.sum_congr rfl fun k _ => ?_
           have := hd (k, t) m (hm (k, t))
           rw [smul_sub, sub_eq_zero] at this

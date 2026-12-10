@@ -576,3 +576,22 @@ imported… and Spec.AffineVanishing), `replay: leanchecker accepted 101 modules
 `DRAFT PASS: 139 targets (not yet 'verified': spec review pending)`.
 CI: first run of the Lean gate on GitHub that reached verify.sh — pull_request run 48531317270, job
 "verify", pass in 13m44s (draft mode).  Draft mode in CI is not "verified".
+
+## 2026-12-10 — T064: lemma K (monomial model), packages P0–P2, rename in Spec/SchemeCoh.lean (draft)
+SPEC CHANGE (unreviewed draft file, reported in the PR): in Spec/SchemeCoh.lean the differential
+`locCechD` is renamed `locTupleCechD` (name only; same definition), because Spec/CechRees.lean declares a
+different `locCechD` (alternating complex) and no file could import both.
+K, monomial model: Spec/CechRees.lean, CechRees/{Complex,Ambient,Monomial,ReesLocal}.lean, eight targets
+(augmented alternating Čech complex of localisations; polynomial ring exact below the top; KMonoExact for
+n > −Σwt; not exact at n = −Σwt; local-to-global).
+P0–P2: Spec/{CechCompare,ProjCoh,ProjCohAlg}.lean, ProjCoh/*.lean, eight targets: X′ named as Proj of a ray
+subring with the conclusion of StatementMSchemeIsoOffVertex; unordered vs alternating Čech complexes;
+H^{n+1}(Proj S, O) = 0 ⇔ alternating Čech complex of the (S_{f_σ})_0 exact at position n+2; ray subring vs
+multigraded ring.  Spec/CechCompare.lean's awayCechRes contains two proof terms (needed by Mathlib's
+awayMap).  Stated only: ReesStartCechDegreeZero.
+Gate (read from the output file): sh lean/scripts/verify.sh, draft, with replay, exit 0:
+`coverage: 155 targets proved / 168 propositions stated`, `replay: leanchecker accepted 117 modules`,
+`DRAFT PASS: 155 targets (not yet 'verified': spec review pending)`.  The 13 statements without a target:
+Spec/CechGeneral.lean (9) and ReesCechLocalModel, ReesCechDegreeZero (proof drafts exist, next gate run),
+ReesStartCechDegreeZero, AffineVanishing (no proof).
+CI: pull_request run 48535898253 on 44a79c2, job "verify", pass in 13m40s (draft mode).
