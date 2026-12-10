@@ -1,0 +1,36 @@
+START twcubic_p2 p=2 w={1, 1, 1, 1} gens={x*z - y^2, y*u - z^2, x*u - y*z}
+TAG twcubic_p2 p=2  steps r = {}  p|r at steps {}
+final ideal: ideal(vv_1^2+vv_0*vv_2,vv_2^2+vv_1*vv_3,vv_1*vv_2+vv_0*vv_3)
+irrelevant ideal: 4 monomial generators; equals the monomial ideal of G: true; equal modulo I: true
+R: dim 2, weights {1, 1, 1, 1}, complete intersection: false, dim H^1_m(R)_n (n = 0..6): {0, 0, 0, 0, 0, 0, 0}
+META [4,1,2,0,-3,6,2]
+DEGS [[1,1],[1,1],[1,1],[1,1],[-1,0]]
+KAPPA []
+EXPO [[0,0,0,1,4,7,10,13,16,19],[0,0,0,0,0,0,0,0,0,0]]
+EXPW [[],[]]
+POINC A 0 0 [[1,[0,0]],[-3,[2,2]],[2,[3,3]]]
+POINC E 1 1 []
+POINC E 1 2 [[2,[-1,-1]],[-8,[0,0]],[12,[1,1]],[-8,[2,2]],[2,[3,3]]]
+   b=1 cpu .036599
+POINC E 2 1 []
+POINC E 2 2 [[5,[-2,-2]],[-18,[-1,-1]],[22,[0,0]],[-8,[1,1]],[-3,[2,2]],[2,[3,3]]]
+   b=2 cpu .029421
+POINC E 3 1 []
+POINC E 3 2 [[3,[-4,-4]],[-4,[-3,-3]],[-9,[-2,-2]],[18,[-1,-1]],[-7,[0,0]],[-3,[2,2]],[2,[3,3]]]
+   b=3 cpu .076129
+POINC E 4 1 []
+POINC E 4 2 [[6,[-5,-5]],[-13,[-4,-4]],[15,[-2,-2]],[-8,[-1,-1]],[1,[0,0]],[-3,[2,2]],[2,[3,3]]]
+   b=4 cpu .035246
+END
+DIRECT b=1 O     i=0: [0, 0, 0, 1, 4, 7, 10, 13, 16, 19]
+DIRECT b=1 O     i=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+DIRECT b=2 O     i=0: [0, 0, 0, 1, 4, 7, 10, 13, 16, 19]
+DIRECT b=2 O     i=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+DIRECT b=3 O     i=0: [0, 0, 0, 1, 4, 7, 10, 13, 16, 19]
+DIRECT b=3 O     i=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+DIRECT b=4 O     i=0: [0, 0, 0, 1, 4, 7, 10, 13, 16, 19]
+DIRECT b=4 O     i=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+EXPECT weights n = -3..6
+EXPECT O     i=0: [0, 0, 0, 1, 4, 7, 10, 13, 16, 19]
+EXPECT O     i=1: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+VERDICT twcubic_p2.run2.log: b computed 1..4; values constant for b >= 1; agrees with the prediction at b = 4: True; sum over the window of dim H^i(O), i=1..: [0]; of dim H^i(omega), i=1..: NOT COMPUTED (final ring not a complete intersection in this presentation)

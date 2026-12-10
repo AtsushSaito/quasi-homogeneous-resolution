@@ -1,0 +1,67 @@
+ -- setting random seed to 1
+LPLUS hyp p=5 w={4, 3, 6} step 1 r=3 L=21  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=5 w={4, 3, 6} step 2 r=2 L=14  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/16
+LPLUS hyp p=5 w={4, 3, 6} step 3 r=2 L=14  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/18
+LPLUS hyp p=2 w={3, 3, 3, 2} step 1 r=3 L=12  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={3, 3, 3, 2} step 1 r=3 L=12  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={3, 3, 3, 2} step 2 r=2 L=8  strong (L+) fails 0/22  weak (L+) fails 0/22  G'' strata outside U'': 0/22
+LPLUS hyp p=7 w={21, 14, 6} step 1 r=7 L=154  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=7 w={21, 14, 6} step 2 r=3 L=66  strong (L+) fails 0/20  weak (L+) fails 0/18  G'' strata outside U'': 0/12
+LPLUS hyp p=7 w={21, 14, 6} step 3 r=2 L=44  strong (L+) fails 0/12  weak (L+) fails 0/12  G'' strata outside U'': 0/12
+LPLUS hyp p=7 w={21, 14, 6} step 4 r=2 L=44  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=7 w={21, 14, 6} step 5 r=2 L=44  strong (L+) fails 0/14  weak (L+) fails 0/14  G'' strata outside U'': 0/14
+LPLUS hyp p=5 w={3, 4, 4} step 1 r=4 L=20  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={3, 3, 3, 2} step 1 r=3 L=12  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/22
+LPLUS hyp p=2 w={3, 3, 3, 2} step 2 r=2 L=8  strong (L+) fails 0/22  weak (L+) fails 0/22  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={9, 6, 2} step 1 r=3 L=30  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=5 w={9, 6, 2} step 2 r=2 L=20  strong (L+) fails 0/20  weak (L+) fails 0/18  G'' strata outside U'': 0/12
+LPLUS hyp p=5 w={9, 6, 2} step 3 r=2 L=20  strong (L+) fails 0/12  weak (L+) fails 0/12  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={6, 4, 9} step 1 r=4 L=40  strong (L+) fails 0/24  weak (L+) fails 0/20  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={6, 4, 9} step 2 r=3 L=30  strong (L+) fails 0/30  weak (L+) fails 0/27  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={6, 4, 9} step 3 r=3 L=30  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={6, 4, 9} step 4 r=2 L=20  strong (L+) fails 0/28  weak (L+) fails 0/24  G'' strata outside U'': 0/16
+LPLUS hyp p=2 w={6, 4, 9} step 5 r=2 L=20  strong (L+) fails 0/32  weak (L+) fails 0/29  G'' strata outside U'': 0/18
+LPLUS hyp p=2 w={6, 4, 9} step 6 r=2 L=20  strong (L+) fails 0/36  weak (L+) fails 0/33  G'' strata outside U'': 0/20
+LPLUS hyp p=2 w={21, 14, 6} step 1 r=7 L=154  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={21, 14, 6} step 2 r=6 L=132  strong (L+) fails 0/10  weak (L+) fails 0/10  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={21, 14, 6} step 3 r=3 L=66  strong (L+) fails 0/20  weak (L+) fails 0/18  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={21, 14, 6} step 4 r=2 L=44  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={21, 14, 6} step 5 r=2 L=44  strong (L+) fails 0/14  weak (L+) fails 0/14  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={4, 3, 6} step 1 r=3 L=21  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={4, 3, 6} step 2 r=2 L=14  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={4, 3, 6} step 3 r=2 L=14  strong (L+) fails 0/28  weak (L+) fails 0/26  G'' strata outside U'': 0/18
+LPLUS hyp p=2 w={15, 10, 6} step 1 r=5 L=80  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={15, 10, 6} step 2 r=3 L=48  strong (L+) fails 0/20  weak (L+) fails 0/17  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={15, 10, 6} step 3 r=3 L=48  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={15, 10, 6} step 4 r=2 L=32  strong (L+) fails 0/28  weak (L+) fails 0/25  G'' strata outside U'': 0/16
+LPLUS hyp p=2 w={15, 10, 6} step 5 r=2 L=32  strong (L+) fails 0/32  weak (L+) fails 0/31  G'' strata outside U'': 0/18
+LPLUS hyp p=2 w={15, 10, 6} step 6 r=2 L=32  strong (L+) fails 0/36  weak (L+) fails 0/34  G'' strata outside U'': 0/20
+LPLUS hyp p=2 w={15, 10, 6} step 7 r=2 L=32  strong (L+) fails 0/40  weak (L+) fails 0/37  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={4, 3, 6} step 1 r=3 L=21  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=5 w={4, 3, 6} step 2 r=2 L=14  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/16
+LPLUS hyp p=5 w={4, 3, 6} step 3 r=2 L=14  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/18
+LPLUS hyp p=3 w={4, 3, 6} step 1 r=3 L=21  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=3 w={4, 3, 6} step 2 r=2 L=14  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/16
+LPLUS hyp p=3 w={4, 3, 6} step 3 r=2 L=14  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/18
+LPLUS hyp p=5 w={3, 4, 4} step 1 r=4 L=20  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={21, 14, 6} step 1 r=7 L=154  strong (L+) fails 0/16  weak (L+) fails 0/14  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={21, 14, 6} step 2 r=6 L=132  strong (L+) fails 0/10  weak (L+) fails 0/10  G'' strata outside U'': 0/10
+LPLUS hyp p=2 w={21, 14, 6} step 3 r=3 L=66  strong (L+) fails 0/20  weak (L+) fails 0/18  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={21, 14, 6} step 4 r=2 L=44  strong (L+) fails 0/12  weak (L+) fails 0/12  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={21, 14, 6} step 5 r=2 L=44  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=3 w={2, 2, 3} step 1 r=2 L=8  strong (L+) fails 0/16  weak (L+) fails 0/18  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={6, 4, 9} step 1 r=2 L=20  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=2 w={6, 4, 9} step 2 r=3 L=30  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=2 w={6, 4, 9} step 3 r=2 L=20  strong (L+) fails 0/28  weak (L+) fails 0/25  G'' strata outside U'': 0/16
+LPLUS hyp p=2 w={6, 4, 9} step 4 r=2 L=20  strong (L+) fails 0/48  weak (L+) fails 0/40  G'' strata outside U'': 0/18
+LPLUS hyp p=2 w={6, 4, 9} step 5 r=2 L=20  strong (L+) fails 0/54  weak (L+) fails 0/44  G'' strata outside U'': 0/20
+LPLUS hyp p=5 w={3, 3, 3, 2} step 1 r=3 L=12  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={3, 3, 3, 2} step 2 r=2 L=8  strong (L+) fails 0/22  weak (L+) fails 0/22  G'' strata outside U'': 0/22
+LPLUS hyp p=3 w={3, 3, 3, 2} step 1 r=3 L=12  strong (L+) fails 0/32  weak (L+) fails 0/30  G'' strata outside U'': 0/22
+LPLUS hyp p=3 w={3, 3, 3, 2} step 2 r=2 L=8  strong (L+) fails 0/22  weak (L+) fails 0/22  G'' strata outside U'': 0/22
+LPLUS hyp p=5 w={6, 4, 9} step 1 r=2 L=20  strong (L+) fails 0/16  weak (L+) fails 0/16  G'' strata outside U'': 0/12
+LPLUS hyp p=5 w={6, 4, 9} step 2 r=3 L=30  strong (L+) fails 0/24  weak (L+) fails 0/22  G'' strata outside U'': 0/14
+LPLUS hyp p=5 w={6, 4, 9} step 3 r=2 L=20  strong (L+) fails 0/42  weak (L+) fails 0/34  G'' strata outside U'': 0/16
+LPLUS hyp p=5 w={6, 4, 9} step 4 r=2 L=20  strong (L+) fails 0/48  weak (L+) fails 0/38  G'' strata outside U'': 0/18
+LPLUS hyp p=5 w={6, 4, 9} step 5 r=2 L=20  strong (L+) fails 0/36  weak (L+) fails 0/33  G'' strata outside U'': 0/20
+SUMMARY kind=hyp seed=1: runs 20, steps 65, steps where strong (L+) fails for the minimal L: 0, steps where weak (L+) fails: 0, steps after which G'' is not inside U_chi'': 0

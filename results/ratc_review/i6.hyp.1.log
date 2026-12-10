@@ -1,0 +1,47 @@
+ -- setting random seed to 1
+I6 hyp p=5 w={2, 2, 3} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={2, 2, 3} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={2, 2, 3} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={2, 2, 3} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 12, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 3: |Lambda| = 15, rays of Lambda^+ : 4, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 4: |Lambda| = 31, rays of Lambda^+ : 5, strata of G: 16, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 5: |Lambda| = 63, rays of Lambda^+ : 6, strata of G: 18, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={15, 10, 6} max stage 6: |Lambda| = 127, rays of Lambda^+ : 7, strata of G: 20, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={2, 2, 3} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={2, 2, 3} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} max stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} max stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} rand stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 3, 3, 2} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 16, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 3, 3, 2} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 22, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 3, 3, 2} rand stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 22, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} max stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} max stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} max stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={2, 2, 3} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=5 w={3, 4, 4} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={5, 2, 2} max stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={5, 2, 2} max stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 4, 4} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 4, 4} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={3, 4, 4} rand stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={4, 3, 6} rand stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={4, 3, 6} rand stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 12, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={4, 3, 6} rand stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 16, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=3 w={4, 3, 6} rand stage 3: |Lambda| = 15, rays of Lambda^+ : 4, strata of G: 18, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 0: |Lambda| = 1, rays of Lambda^+ : 1, strata of G: 8, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 1: |Lambda| = 3, rays of Lambda^+ : 2, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 2: |Lambda| = 7, rays of Lambda^+ : 3, strata of G: 10, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 3: |Lambda| = 15, rays of Lambda^+ : 4, strata of G: 12, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 4: |Lambda| = 31, rays of Lambda^+ : 5, strata of G: 12, (stratum, ray) pairs outside the cone: 0
+I6 hyp p=2 w={21, 14, 6} max stage 5: |Lambda| = 63, rays of Lambda^+ : 6, strata of G: 14, (stratum, ray) pairs outside the cone: 0
+SUMMARY (I6) kind=hyp seed=1: runs 15, stages 45, (stratum, ray) pairs 1422, stages where (I6) fails: 0
