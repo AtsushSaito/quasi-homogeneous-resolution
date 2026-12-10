@@ -431,3 +431,16 @@ StatementM.lean; only trivial instances of QHSetting exhibited.
 Not checked: toolchain binaries, correctness of Mathlib's definitions, proofs line by line (Rees part:
 statement only), the paper note, novelty, CI.
 verify.sh (draft), exit 0, last line: `DRAFT PASS: 95 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — independent statement review of Spec/StatementM.lean (read-only subagent)
+A fresh subagent, told not to read the audit, the journal or the notes and not to trust docstrings,
+unfolded the definitions down to Mathlib and compared with docs/MATH.md §1–§2.  Its verdict for both
+StatementMScheme and StatementMSchemeIsoOffVertex: as intended (scheme instead of algebraic space).
+Points it raised: (a) Mathlib's BirationalOver says "π maps a dense open U isomorphically onto a dense
+open V", not "π⁻¹(V) → V is an isomorphism"; equivalent for separated π (paper argument, not in Lean);
+(b) "smooth", not "regular", in hypothesis and conclusion (matches MATH.md); (c) the vertex is not
+assumed singular — for k[x,y] with weights (1,2) π = id is a witness, so as an existence statement
+"isomorphism over X∖{v}" loses nothing; (d) not stated: projectivity, blow-up sequence, normal crossings,
+minimality, equivariance, functoriality.  Not checked by it: truth of the statement, the edge cases in
+Lean.  The coordinator's own reading agreed, except that its caveat "π need not be an isomorphism at a
+smooth vertex" concerns the X′ built in the proof, not the existence statement (point (c)).
