@@ -83,3 +83,16 @@ QHKernels.RouteC.homogeneousEtaleCoordinates QHKernels.Spec.HomogeneousEtaleCoor
 QHKernels.RouteC.extendedWeightedReesSmooth QHKernels.Spec.ExtendedWeightedReesSmooth
 QHKernels.RouteC.weightedReesDescent QHKernels.Spec.WeightedReesDescent
 QHKernels.RouteC.weightedReesSmooth QHKernels.Spec.WeightedReesSmooth
+QHKernels.RouteC.stepLatticeFree QHKernels.Spec.StepLatticeFree
+QHKernels.RouteC.cyclicQuotientExists QHKernels.Spec.CyclicQuotientExists
+QHKernels.RouteC.subgroupsOfIndexFinite QHKernels.Spec.SubgroupsOfIndexFinite
+QHKernels.RouteC.stabDegreesGenerated QHKernels.Spec.StabDegreesGenerated
+QHKernels.RouteC.semistableSubsetGood QHKernels.Spec.SemistableSubsetGood
+QHKernels.RouteC.stepAwaySmooth QHKernels.Spec.StepAwaySmooth
+QHKernels.RouteC.routeCStart QHKernels.Spec.RouteCStart
+QHKernels.RouteC.routeCStepInv QHKernels.Spec.RouteCStepInv
+QHKernels.RouteC.projIsoOverUnitLocusRestrict QHKernels.Spec.ProjIsoOverUnitLocusRestrict
+QHKernels.RouteC.routeCEnd QHKernels.Spec.RouteCEnd
+QHKernels.RouteC.routeCLoop QHKernels.Spec.RouteCLoop
+QHKernels.RouteC.statementMScheme QHKernels.Spec.StatementMScheme
+QHKernels.RouteC.statementMSchemeIsoOffVertex QHKernels.Spec.StatementMSchemeIsoOffVertex

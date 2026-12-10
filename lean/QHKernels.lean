@@ -45,3 +45,11 @@ import QHKernels.RouteC.ReesNorm
 import QHKernels.RouteC.ReesCoords
 import QHKernels.RouteC.ReesSmooth
 import QHKernels.RouteC.ReesDescent
+import QHKernels.Spec.RouteCM5
+import QHKernels.RouteC.M5Lattice
+import QHKernels.RouteC.M5Bridge
+import QHKernels.RouteC.M5Start
+import QHKernels.RouteC.M5Step
+import QHKernels.RouteC.M5Proj
+import QHKernels.RouteC.M5End
+import QHKernels.RouteC.M5Main

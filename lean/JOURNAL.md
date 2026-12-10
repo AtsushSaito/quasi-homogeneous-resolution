@@ -388,3 +388,26 @@ steps; 300 s at step 13); terminates with a pruned family (23 steps), rchoice=pr
 Findings about the plan: (P_0, g) is not determined — stratum, cyclic quotient and generator of μ_r are
 choices, "choice-free" is not literally true; step counts differ between choices.  No step found wrong.
 Not established: anything in general, characteristic 0, dimension ≥ 4, the isomorphism off the vertex.
+
+## 2026-12-10 — T057 (route C milestones M5 + M6): StatementMScheme, StatementMSchemeIsoOffVertex (DRAFT)
+Spec/RouteCM5.lean (unreviewed intermediate statements) and RouteC/M5{Lattice,Bridge,Start,Step,Proj,End,
+Main}.lean.  Thirteen new targets, among them
+  RouteC.statementMScheme : Spec.StatementMScheme
+  RouteC.statementMSchemeIsoOffVertex : Spec.StatementMSchemeIsoOffVertex
+Spec/StatementM.lean, spec.lock and verify.sh are unchanged (git diff empty).  This is a DRAFT pass:
+all route C spec files are AI drafts not reviewed by a human, Spec/StatementM.lean included; nothing is
+"verified" until verify.sh --strict passes in CI on main.
+Design: induction on Prod.Lex (max index on the good set, ncard stepExtremal) over a Prop-structure
+Spec.RouteCInv (invariants I1–I4); no sequence of rings is built.  Bridge M3 ↔ M4 by a hand-built
+coarsening of gradings (stepAwaySmooth).  M6 by IsIso of toSpecZero over D(ρ), glued over the cover of the
+punctured cone.  R = k: X′ = Spec R, π = 𝟙.  statementMScheme is statementMSchemeIsoOffVertex minus the
+last clause.  Deviations from the note: Ρ arbitrary in the invariant; (I2) without bound; χ ≠ 0 a field of
+the invariant; finiteness of the set of lattices via generators; r a prime power; G″ restricted to
+homogeneous primes; degree-0 generators kept at the start.  No statement of the note was found false.
+RouteC/M5Bridge.lean and Step*.lean use `set_option linter.unusedSectionVars false`.
+Size: 7558 lines in QHKernels/RouteC/*.lean (the plan guessed 13–20k).
+verify.sh (draft), exit 0, last lines: `coverage: 95 targets proved / 95 propositions stated`,
+`DRAFT PASS: 95 targets (not yet 'verified': spec review pending)`.
+Axioms of both final theorems: [propext, Classical.choice, Quot.sound].
+verify.sh --strict fails as expected (unreviewed spec files).  lean4checker/comparator replay (step 7 of
+verify.sh) is not enabled.  An independent audit (T058) was started.
