@@ -9,10 +9,18 @@ STATUS 2026-12-10: drafted by AI, unreviewed.
 public import Mathlib.Algebra.Module.LocalizedModule.Basic
 public import Mathlib.RingTheory.Ideal.Span
 public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.AlgebraicGeometry.Modules.Tilde
+public import Mathlib.AlgebraicGeometry.AffineScheme
+public import Mathlib.CategoryTheory.Sites.SheafCohomology.Basic
+public import Mathlib.CategoryTheory.Abelian.GrothendieckCategory.HasExt
+public import Mathlib.CategoryTheory.Abelian.GrothendieckAxioms.Sheaf
+public import Mathlib.Algebra.Category.Grp.AB
 
 @[expose] public section
 
 namespace QHKernels.Spec
+
+open CategoryTheory AlgebraicGeometry TopologicalSpace Opposite
 
 universe u v w x
 
@@ -52,5 +60,91 @@ def LocalizationCechExact : Prop :=
         (∀ c : ∀ s : Fin 0 → ι, N 0 s, locCechD (r 0) c = 0 → c = 0) ∧
         ∀ (p : ℕ) (c : ∀ t : Fin (p + 1) → ι, N (p + 1) t), locCechD (r (p + 1)) c = 0 →
           ∃ b : ∀ s : Fin p → ι, N p s, locCechD (r p) b = c
+
+/-! ### Cohomology of schemes (Mathlib's `Sheaf.H'` on the site of opens) -/
+
+/-- The structure sheaf as an `X.Modules`. -/
+noncomputable def structureModule (X : Scheme.{u}) : X.Modules :=
+  SheafOfModules.unit X.ringCatSheaf
+
+/-- The abelian sheaf underlying an `O_X`-module, on the site of opens of `X`. -/
+noncomputable def abSheaf {X : Scheme.{u}} (M : X.Modules) :
+    Sheaf (Opens.grothendieckTopology X) AddCommGrpCat.{u} := ⟨M.presheaf, M.isSheaf⟩
+
+/-- `H^i(U, M) = 0`, with Mathlib's `Sheaf.H'`: `Ext^i` in abelian sheaves on `X` from the free
+abelian sheaf on `U` to the abelian sheaf underlying `M`.  (That this agrees with `Ext` in
+`X.Modules`, or with the cohomology of the restriction of `M` to `U`, is not stated.) -/
+def CohomologyVanishesOn {X : Scheme.{u}} (M : X.Modules) (i : ℕ) (U : X.Opens) : Prop :=
+  Limits.IsZero (Sheaf.H'.{u} (abSheaf M) i U)
+
+/-- One half of quasi-coherence, in elementary form: on every affine open `W`, a section of `M`
+over a basic open `D(f)` extends to `W` after multiplication by a power of `f`.
+(The other half, "a section on `W` that vanishes on `D(f)` is killed by a power of `f`", is not
+needed for the vanishing and is not part of this predicate.) -/
+def SectionsExtend {X : Scheme.{u}} (M : X.Modules) : Prop :=
+  ∀ (W : X.Opens), IsAffineOpen W → ∀ (f : Γ(X, W)) (s : Γ(M, X.basicOpen f)),
+    ∃ (n : ℕ) (t : Γ(M, W)), M.presheaf.map (homOfLE (X.basicOpen_le f)).op t =
+      (X.presheaf.map (homOfLE (X.basicOpen_le f)).op f) ^ n • s
+
+/-- (A6, engine) Affine vanishing for every `O_X`-module whose sections extend from basic opens
+of affine opens up to powers (`SectionsExtend`): `H^i(U, M) = 0` for `U` affine, `i > 0`.
+No Noetherian hypothesis, no separatedness. -/
+def AffineVanishingOfSectionsExtend : Prop :=
+  ∀ (X : Scheme.{u}) (M : X.Modules), SectionsExtend M → ∀ U : X.Opens, IsAffineOpen U →
+    ∀ i : ℕ, 0 < i → CohomologyVanishesOn M i U
+
+/-- (A6, structure sheaf) `H^i(U, O_X) = 0` for every affine open `U` of a scheme and `i > 0`. -/
+def AffineVanishingStructure : Prop :=
+  ∀ (X : Scheme.{u}) (U : X.Opens), IsAffineOpen U → ∀ i : ℕ, 0 < i →
+    CohomologyVanishesOn (structureModule X) i U
+
+/-- (A6) Serre vanishing: `H^i(U, M) = 0` for `M` quasi-coherent (Mathlib's
+`SheafOfModules.IsQuasicoherent`), `U` an affine open, `i > 0`. -/
+def AffineVanishing : Prop :=
+  ∀ (X : Scheme.{u}) (M : X.Modules), M.IsQuasicoherent → ∀ U : X.Opens, IsAffineOpen U →
+    ∀ i : ℕ, 0 < i → CohomologyVanishesOn M i U
+
+/-! ### Čech cochains of an abelian presheaf (elementary form) -/
+
+/-- The Čech differential of an abelian presheaf `P` on a topological space, for a family of
+opens `U : ι → Opens X`, on unordered cochains: a `p`-cochain is a family
+`c s ∈ P(⋂ₖ U (s k))` indexed by ALL tuples `s : Fin (p + 1) → ι` (no alternation condition), and
+`(d c) t = ∑ j, (-1) ^ j • (c (t ∘ j.succAbove))|_{⋂ₖ U (t k)}`. -/
+def sheafCechD {X : TopCat.{u}} (P : TopCat.Presheaf AddCommGrpCat.{u} X) {ι : Type w}
+    (U : ι → Opens X) {p : ℕ} (c : ∀ s : Fin (p + 1) → ι, P.obj (op (⨅ k, U (s k)))) :
+    ∀ t : Fin (p + 2) → ι, P.obj (op (⨅ k, U (t k))) :=
+  fun t => ∑ j : Fin (p + 2), (-1 : ℤ) ^ (j : ℕ) •
+    P.map (homOfLE (le_iInf fun k => iInf_le (fun k => U (t k)) (j.succAbove k))).op
+      (c (t ∘ j.succAbove))
+
+/-- The unordered Čech complex of `P` for the family `U` is exact in degree `p + 1`: every
+`(p + 1)`-cocycle is the differential of a `p`-cochain.  (Unordered Čech cohomology `Ȟ^{p+1}`
+vanishes.  For a finite family it has the same cohomology as the alternating complex; that
+comparison is not stated here.) -/
+def SheafCechExactAt {X : TopCat.{u}} (P : TopCat.Presheaf AddCommGrpCat.{u} X) {ι : Type w}
+    (U : ι → Opens X) (p : ℕ) : Prop :=
+  ∀ c : (∀ t : Fin (p + 2) → ι, P.obj (op (⨅ k, U (t k)))), sheafCechD P U c = 0 →
+    ∃ b : (∀ s : Fin (p + 1) → ι, P.obj (op (⨅ k, U (s k)))), sheafCechD P U b = c
+
+/-- (A3, vanishing form of Leray's theorem) `X` a scheme, `M` an `O_X`-module, `U` a finite
+family of opens covering `X` such that `M` has no higher cohomology on every finite intersection
+`⋂ₖ U (s k)`.  Then for every `n`: Čech `Ȟ^{n+1}(U, M) = 0` ⇔ `H^{n+1}(X, M) = 0`.
+
+Not stated: an isomorphism `Ȟ^n ≅ H^n` (the plan's `CechComparison`); only the equivalence of
+vanishing, degree by degree.  The family may have repetitions and empty members. -/
+def CechVanishingIff : Prop :=
+  ∀ (X : Scheme.{u}) (M : X.Modules) (ι : Type w) [Finite ι] (U : ι → X.Opens), (⨆ i, U i) = ⊤ →
+    (∀ (p : ℕ) (s : Fin (p + 1) → ι) (i : ℕ), 0 < i → CohomologyVanishesOn M i (⨅ k, U (s k))) →
+    ∀ n : ℕ, (SheafCechExactAt M.presheaf U n ↔ CohomologyVanishesOn M (n + 1) ⊤)
+
+/-- (A3 + A6 for the structure sheaf) for a finite cover of a scheme by opens all of whose finite
+intersections are affine (e.g. affine opens of a separated scheme, or the `D₊(f)` of a `Proj`):
+`H^{n+1}(X, O_X) = 0` ⇔ the unordered Čech complex of the rings `Γ(⋂ₖ U (s k), O_X)` is exact in
+degree `n + 1`. -/
+def CechVanishingIffStructure : Prop :=
+  ∀ (X : Scheme.{u}) (ι : Type w) [Finite ι] (U : ι → X.Opens), (⨆ i, U i) = ⊤ →
+    (∀ (p : ℕ) (s : Fin (p + 1) → ι), IsAffineOpen (⨅ k, U (s k))) →
+    ∀ n : ℕ, (SheafCechExactAt (structureModule X).presheaf U n ↔
+      CohomologyVanishesOn (structureModule X) (n + 1) ⊤)
 
 end QHKernels.Spec
