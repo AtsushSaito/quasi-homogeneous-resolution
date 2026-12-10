@@ -641,3 +641,28 @@ Minor: (M1) existential in the resolution; independence of the resolution, R^iπ
 (M5) index convention: H^{i+1}(X′, O) ↔ [H^{i+2}_m(R)]_n.  Edge cases: N ≤ 2 must be excluded (cusp
 x³ = y²: d = 6 ≥ 5 but the resolution is affine).  Not checked: proofs line by line; CI --strict.
 The auditor could not write its report file; the full report is in the session transcript only.
+
+## 2026-12-10 — T064: instances on both sides; ω side, packages W-a and W-d (draft)
+Examples: Spec/ExamplesRational.lean, ExamplesRational/{Basic,Domain,Charts,Setting,Main}.lean, nine
+targets.  General lemma for Fermat-type hypersurfaces Σ x_i^{a_i} (N ≥ 3, every a_i non-zero in k):
+domain, x̄_i ≠ 0, grading, QHSetting, hence FermatRationalO.  Instances: A1ConeRationalO (any field:
+vanishing), E8RationalO (2, 3, 5 ≠ 0 in k: vanishing), CubicConeNotRationalO (3 ≠ 0: not all H^i vanish),
+Brieskorn237NotRationalO (x²+y³+z⁷, d = 42 ≥ 41).  Not covered: characteristics dividing an exponent
+(E_8 in characteristic 2, 3, 5 — the case of original interest).  The non-vanishing statements are about
+the X′ that exists, not about every resolution.
+ω side: Spec/RationalOmega.lean, RationalOmega/{Quasicoherent,Canonical,Twist,Residue,Jacobian,HypOmega,
+Conditional}.lean, fourteen targets: quasi-coherent ⇒ SectionsExtend, hence Spec.AffineVanishing (stated
+earlier without proof) and the Čech criterion; the same for Ω and ω, on Proj; residue map of a
+hypersurface; Jacobian ideal from smoothness; HypersurfacePuncturedOmegaCech (the Čech complex of
+⋀^M Ω_R is exact in degrees n > 0 at positions ≥ 2, any characteristic).
+NOT proved (stated only): RouteCTheoremOmegaHypersurface, HypersurfaceRationalOmega,
+HypersurfaceRationalBoth.  Conditional.lean derives the last two from the first; no target lines.
+Gate: first run FAILED at the replay step (`FAIL: leanchecker rejected QHKernels`, exit 1): the replay of
+the root scanned the build directory while a parallel agent was building QHKernels.Spec.RationalOmega2
+(object file missing at that moment); no declaration was rejected.  Second run (read from the output
+file): sh lean/scripts/verify.sh, draft, with replay, exit 0:
+`coverage: 198 targets proved / 218 propositions stated`, `replay: leanchecker accepted 161 modules`,
+`DRAFT PASS: 198 targets (not yet 'verified': spec review pending)`.  Of the 20 statements without a
+target, 15 are in Spec/RationalOmega2.lean (not yet imported; 11 have proof drafts), 3 are the ω goals
+above, 1 is ReesStartCechDegreeZero (false for infinite families), 1 … see the next gate run.
+CI: pull_request run 48552521922 on 43560f2, job "verify", pass in 22m1s (draft mode).

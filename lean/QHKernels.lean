@@ -144,3 +144,17 @@ import QHKernels.RationalO.StepKFilt
 import QHKernels.RationalO.StepKProj
 import QHKernels.RationalO.StepRadical
 import QHKernels.RationalO.TheoremO
+import QHKernels.Spec.ExamplesRational
+import QHKernels.ExamplesRational.Basic
+import QHKernels.ExamplesRational.Domain
+import QHKernels.ExamplesRational.Charts
+import QHKernels.ExamplesRational.Setting
+import QHKernels.ExamplesRational.Main
+import QHKernels.Spec.RationalOmega
+import QHKernels.RationalOmega.Quasicoherent
+import QHKernels.RationalOmega.Canonical
+import QHKernels.RationalOmega.Twist
+import QHKernels.RationalOmega.Residue
+import QHKernels.RationalOmega.Jacobian
+import QHKernels.RationalOmega.HypOmega
+import QHKernels.RationalOmega.Conditional
