@@ -704,3 +704,29 @@ NOTE: commit e646911 (installed by the human's other session) adds step 8, non-v
 verify.sh.  With witnesses.txt empty the CURRENT gate fails in every mode (NO WITNESS) for all targets with
 hypotheses (173 of the 198 targets at 2d0770f).  This commit therefore does NOT pass the current gate.
 Witness work is in progress (QHKernels/Witness/).
+
+## 2026-12-11 — non-vacuity witnesses for all targets; ω side: Prop 5.1 on Proj (draft)
+Gate step 8 (installed in e646911) requires, for every target proposition with a hypothesis, a theorem of
+type `nonvacuous% P`.  QHKernels/Witness/{Core*,Model*,Cech*,Rat*}.lean (26 modules) give 194 witnesses,
+registered in lean/witnesses.txt.  No proposition with unsatisfiable hypotheses was found.  No witness uses
+an empty index type, the zero ring or a trivial grading.  Thin witnesses (recorded by the agents): étale
+map = identity (WeightedReesEtaleOverMonomial, ReesEtaleTopFormEquiv, ReesOmegaCechLocalModel,
+ReesOmegaLocalDegreeZero); prime = generic point (StepBelow*, StepOffCentre, StepMeasure, StepTermination);
+RayProjOmegaCechIff / RayProjOmegaPieceIso with final stage = start stage (0 steps); LocCechTwistIff with
+the trivial twist; FreeTopFormNatural with f = id; stages of route C obtained from existence theorems by
+choice.  Headline statements: StatementMScheme, StatementMSchemeIsoOffVertex — the A_1 cone xy = z² with
+weights (1,3,2) (action not free off the vertex; Model.not_free_of_isStart); HypersurfaceRationalO — the
+A_1 cone with weights (1,1,1); RouteCTheoremO — weights (1,3,2), at least one step.
+ω side: Spec/RationalOmega3Proj.lean (new, unreviewed) and RationalOmega3/Proj*.lean (17 modules), six
+targets: RayProjOmegaCechIff (statement of Spec/RationalOmega2.lean unchanged), RayProjOmegaPieceIso,
+GradedUnitsTopForm, FreeTopForm, FreeTopFormNatural, AwayKaehlerTopPiece.  Findings: no smoothness needed
+(KaehlerTopTorsion in degree d+1 suffices); the identification depends on the order of a ℤ-basis of the
+grading group (orientation is data).
+Gate (current verify.sh with step 8; isolated copy; read from the output file), draft, exit 0:
+`coverage: 223 targets proved / 232 propositions stated`, `replay: leanchecker accepted 233 modules`,
+`non-vacuity: 194 witnesses / 194 target propositions with hypotheses`,
+`DRAFT PASS: 223 targets (not yet 'verified': spec review pending)`.
+The gate also reports (draft: report only; --strict: failure) that Spec/Omega.lean imports
+QHKernels.Omega.Defs.  Awaiting the human's decision.
+Not in this commit (no witnesses yet): RationalOmega4/ (Lemma K-ω global, Lemma 5.4; five targets).
+CI: pull_request run 48577201226 on e646911, job "verify", FAILED as expected (no witnesses at that commit).
