@@ -687,3 +687,20 @@ RouteCReachOmegaCechIff, RouteCStepOmegaCechIff, RayProjOmegaCechIff (no proof);
 RayOmegaRadicalIff (proof drafts exist, next gate run); ReesStartCechDegreeZero (false for infinite
 families).
 CI: pull_request run 48560945435 on d362130, job "verify", pass in 24m2s (draft mode).
+
+## 2026-12-11 — T064: ω side: start (Prop 5.2), radical (T1-b for top forms), local model of K-ω (draft)
+RationalOmega3/{Start*,Radical*}.lean: reesStartOmegaCech, rayOmegaRadicalIff, exactly as stated in
+Spec/RationalOmega2.lean (no statement changed).  Finding: the ambient-subgroup method of
+Spec/CechGeneral.lean is not available for ⋀^d Ω (torsion; restriction maps not injective); the radical
+argument is done for localised modules.  Orientation in Start: ds first (sign (−1)^D against the note).
+Spec/RationalOmega3Step.lean (new, unreviewed; auxiliary definitions awayGradedPiece, reesBiPiece) and
+RationalOmega3/Step*.lean: EtaleKaehlerBasis, ReesEtaleTopFormEquiv, ReesOmegaCechLocalModel,
+ReesOmegaLocalDegreeZero, KaehlerTopAwayEquiv, KaehlerTopAwayPiece.  No Euler derivation or coaction is
+used (generators and the Leibniz rule), so p | r is covered.
+Gate with the PREVIOUS verify.sh (isolated copy made before commit e646911; read from the output file):
+exit 0, `coverage: 217 targets proved / 227 propositions stated`, `replay: leanchecker accepted 189
+modules`, `DRAFT PASS: 217 targets`.
+NOTE: commit e646911 (installed by the human's other session) adds step 8, non-vacuity witnesses, to
+verify.sh.  With witnesses.txt empty the CURRENT gate fails in every mode (NO WITNESS) for all targets with
+hypotheses (173 of the 198 targets at 2d0770f).  This commit therefore does NOT pass the current gate.
+Witness work is in progress (QHKernels/Witness/).
