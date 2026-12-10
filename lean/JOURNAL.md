@@ -666,3 +666,24 @@ file): sh lean/scripts/verify.sh, draft, with replay, exit 0:
 target, 15 are in Spec/RationalOmega2.lean (not yet imported; 11 have proof drafts), 3 are the ω goals
 above, 1 is ReesStartCechDegreeZero (false for infinite families), 1 … see the next gate run.
 CI: pull_request run 48552521922 on 43560f2, job "verify", pass in 22m1s (draft mode).
+
+## 2026-12-10 — T064: ω side, packages W-b/W-c part 1 (draft); clarification of the previous entry
+Clarification: the 20 statements without a target in the previous entry were 16 of Spec/RationalOmega2.lean
+(11 with proof drafts, 5 stated only), the 3 ω goals of Spec/RationalOmega.lean, and
+ReesStartCechDegreeZero.
+Spec/RationalOmega2.lean (not Props: kaehlerTopPiece, kaehlerTopPieceInt, the inductive RouteCReachIn) and
+RationalOmega2/{TopPiece,Transfer,PolyTop,MonoOmega,MonoPsi,HypPiece,Chain,Rank,Assemble}.lean, eleven
+targets: graded pieces of top Kähler differentials; hypOmegaPiece is that grading; transport of Čech
+exactness along a linear equivalence; top form of a polynomial ring; monomial model of Lemma K-ω
+(dX∧dτ = τ^{Σω} dY∧dτ, also when p | ω_i); RouteCReachIn; torsion of ⋀^{M+1} Ω_R for hypersurfaces; rank of
+the grading group after e steps.  Assemble.lean and Chain.lean contain REDUCTIONS (conditional theorems,
+no target): RouteCTheoremOmegaHypersurface follows from four statements.
+Gate, run in an isolated copy of lean/ (to avoid the build race with parallel agents; read from the output
+file): sh scripts/verify.sh, draft, with replay, exit 0:
+`coverage: 209 targets proved / 218 propositions stated`, `replay: leanchecker accepted 171 modules`,
+`DRAFT PASS: 209 targets (not yet 'verified': spec review pending)`.
+Without a target (9): HypersurfaceRationalOmega, HypersurfaceRationalBoth, RouteCTheoremOmegaHypersurface,
+RouteCReachOmegaCechIff, RouteCStepOmegaCechIff, RayProjOmegaCechIff (no proof); ReesStartOmegaCech,
+RayOmegaRadicalIff (proof drafts exist, next gate run); ReesStartCechDegreeZero (false for infinite
+families).
+CI: pull_request run 48560945435 on d362130, job "verify", pass in 24m2s (draft mode).

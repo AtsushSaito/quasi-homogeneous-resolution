@@ -158,3 +158,13 @@ import QHKernels.RationalOmega.Residue
 import QHKernels.RationalOmega.Jacobian
 import QHKernels.RationalOmega.HypOmega
 import QHKernels.RationalOmega.Conditional
+import QHKernels.Spec.RationalOmega2
+import QHKernels.RationalOmega2.TopPiece
+import QHKernels.RationalOmega2.Transfer
+import QHKernels.RationalOmega2.PolyTop
+import QHKernels.RationalOmega2.MonoOmega
+import QHKernels.RationalOmega2.MonoPsi
+import QHKernels.RationalOmega2.HypPiece
+import QHKernels.RationalOmega2.Chain
+import QHKernels.RationalOmega2.Rank
+import QHKernels.RationalOmega2.Assemble
