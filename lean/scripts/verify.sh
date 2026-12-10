@@ -50,11 +50,19 @@ for f in $(grep -vE '^#|^$' spec.lock | awk '{print $2}'); do
 done
 
 # 2. Spec files: no proofs and no escape hatches (definitions and Prop statements only).
-SPEC_BANNED='^\s*(theorem|lemma|axiom|macro|syntax|elab|unsafe|opaque|run_cmd|initialize)\b|sorry|admit|native_decide|implemented_by|extern|set_option'
+SPEC_BANNED='^\s*(theorem|lemma|axiom|macro|syntax|elab|unsafe|opaque|run_cmd|initialize)\b|sorry|admit|native_decide|implemented_by|extern|set_option|^\s*(scoped )?(notation|infixl?|infixr|prefix|postfix)\b|macro_rules|binder_predicate|declare_syntax_cat'
 if grep -nE "$SPEC_BANNED" $spec_files; then echo "FAIL: banned construct in a spec file"; exit 1; fi
 
+# 2b. Spec files should import only Mathlib and other spec files: a definition taken from a proof
+#     file is not covered by the review recorded in spec.lock.  Reported in draft mode, fatal in --strict.
+spec_imports=$(grep -nE '^(public )?import ' $spec_files | grep -vE 'import (Mathlib|QHKernels\.Spec)(\.|$)' || true)
+if [ -n "$spec_imports" ]; then
+  echo "SPEC IMPORTS OUTSIDE Mathlib AND QHKernels.Spec:"; echo "$spec_imports"
+  [ "$STRICT" -eq 0 ] || { echo "FAIL (--strict): a spec file imports a non-spec file"; exit 1; }
+fi
+
 # 3. Proof files: no escape hatches.
-PROOF_BANNED='sorry|admit|native_decide|ofReduceBool|^\s*axiom\b|unsafe|implemented_by|extern|^\s*opaque\b|csimp|skipKernelTC|run_cmd|run_meta|#eval|^\s*initialize\b|^\s*(macro|syntax|elab)\b|addDecl|Lean\.Elab|Lean\.Meta|open Lean'
+PROOF_BANNED='sorry|admit|native_decide|ofReduceBool|^\s*axiom\b|unsafe|implemented_by|extern|^\s*opaque\b|csimp|skipKernelTC|run_cmd|run_meta|#eval|^\s*initialize\b|^\s*(macro|syntax|elab)\b|addDecl|Lean\.Elab|Lean\.Meta|open Lean|^\s*(scoped )?(notation|infixl?|infixr|prefix|postfix)\b|macro_rules|binder_predicate|declare_syntax_cat'
 if [ -n "$proof_files" ] && grep -nE "$PROOF_BANNED" $proof_files; then
   echo "FAIL: banned construct in a proof file"; exit 1
 fi
@@ -107,6 +115,44 @@ if [ "${REPLAY:-1}" != 0 ]; then
   fi
 else
   echo "replay: SKIPPED (REPLAY=0)"
+fi
+
+# 8. Non-vacuity.  A statement `∀ x…, H… → C` is true for free if nothing satisfies its hypotheses.
+#    For every target proposition with at least one hypothesis (a binder that is a proof),
+#    witnesses.txt must name a theorem of type `nonvacuous% P` (scripts/Nonvacuous.lean): one choice
+#    of all the binders that satisfies all the hypotheses.  The witness may use only standard axioms.
+#    A target without its witness does not count: a missing or wrong witness fails in every mode.
+nv=scripts/.Nonvacuous.generated.lean
+props=$(grep -vE '^#|^$' targets.txt | awk '{print $2}' | sort -u)
+{ echo "import QHKernels"; echo "import Lean"; cat scripts/Nonvacuous.lean
+  for p in $props; do echo "#needs_witness $p"; done; } > "$nv"
+lake env lean "$nv" > nonvacuous.out || { cat nonvacuous.out; echo "FAIL: non-vacuity scan did not run"; exit 1; }
+need=$(sed -n 's/.*NEEDS-WITNESS \([^ ]*\).*/\1/p' nonvacuous.out | sort -u)
+nneed=$(printf '%s\n' $need | grep -c . || true)
+scanned=$(grep -cE 'NEEDS-WITNESS|NO-HYPOTHESIS' nonvacuous.out || true)
+[ "$scanned" -eq "$(printf '%s\n' $props | grep -c .)" ] || { echo "FAIL: non-vacuity scan incomplete"; exit 1; }
+touch witnesses.txt
+{ echo "import QHKernels"; echo "import Lean"; cat scripts/Nonvacuous.lean; } > "$nv"
+missing=""; nwit=0
+for p in $need; do
+  w=$(grep -vE '^#|^$' witnesses.txt | awk -v p="$p" '$2 == p {print $1}' | head -1)
+  if [ -z "$w" ]; then missing="$missing $p"; continue; fi
+  echo "example : True := by have := ($w : nonvacuous% $p); trivial" >> "$nv"
+  echo "#print axioms $w" >> "$nv"
+  nwit=$((nwit + 1))
+done
+if [ "$nwit" -gt 0 ]; then
+  lake env lean "$nv" > nonvacuous.out || { cat nonvacuous.out; echo "FAIL: a witness does not have type nonvacuous% of its proposition"; exit 1; }
+  got=$(grep -c "depends on axioms\|does not depend on any axioms" nonvacuous.out || true)
+  [ "$got" -eq "$nwit" ] || { echo "FAIL: expected $nwit audited witnesses, got $got"; exit 1; }
+  bad=$(grep -oE '\[[^]]*\]' nonvacuous.out | tr -d '[] ' | tr ',' '\n' | sort -u \
+        | grep -vE '^(propext|Classical\.choice|Quot\.sound)$' || true)
+  [ -z "$bad" ] || { echo "FAIL: non-standard axioms in a witness: $bad"; exit 1; }
+fi
+echo "non-vacuity: $nwit witnesses / $nneed target propositions with hypotheses"
+if [ -n "$missing" ]; then
+  echo "NO WITNESS ($((nneed - nwit))):$missing"
+  echo "FAIL: a target whose proposition has hypotheses counts only together with a non-vacuity witness"; exit 1
 fi
 
 if [ -n "$unreviewed" ]; then
