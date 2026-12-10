@@ -4,9 +4,32 @@
 #                                       unreviewed spec files are reported, not fatal.
 #   sh lean/scripts/verify.sh --strict  additionally every spec file must be listed in spec.lock.
 # "Verified" means: --strict exits 0, run from a clean checkout (CI), on a commit of main.
+#   REPLAY=0        skip step 7 (kernel replay of the project's modules; on by default)
+#   REPLAY_FRESH=1  step 7 also replays every import, Mathlib included (slow; CI on main and weekly)
 set -eu
 cd "$(dirname "$0")/.."
 STRICT=0; [ "${1:-}" = "--strict" ] && STRICT=1
+
+# 0. Dependencies: every package must be at the commit recorded in lake-manifest.json, unmodified.
+python3 - <<'PY'
+import json, subprocess, sys, os
+man = json.load(open('lake-manifest.json'))
+bad = []
+for pkg in man['packages']:
+    d = os.path.join('.lake', 'packages', pkg['name'])
+    if not os.path.isdir(d):
+        bad.append(f"{pkg['name']}: not fetched"); continue
+    head = subprocess.run(['git', '-C', d, 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+    if head != pkg['rev']:
+        bad.append(f"{pkg['name']}: at {head[:12]}, manifest says {pkg['rev'][:12]}")
+    dirty = subprocess.run(['git', '-C', d, 'status', '--porcelain', '--untracked-files=no'],
+                           capture_output=True, text=True).stdout.strip()
+    if dirty:
+        bad.append(f"{pkg['name']}: tracked files modified")
+if bad:
+    print('FAIL: dependencies differ from lake-manifest.json:'); print('\n'.join('  ' + b for b in bad)); sys.exit(1)
+print(f"dependencies: {len(man['packages'])} packages at their manifest revisions, unmodified")
+PY
 
 spec_files=$(find QHKernels -path 'QHKernels/Spec*' -name '*.lean' | sort)
 proof_files=$(find QHKernels -name '*.lean' ! -path 'QHKernels/Spec*' | sort)
@@ -60,8 +83,31 @@ bad=$(grep -oE '\[[^]]*\]' audit.out | tr -d '[] ' | tr ',' '\n' | sort -u \
 stated=$(grep -hoE '^def [A-Za-z0-9_]+ : Prop' $spec_files | wc -l)
 echo "coverage: $n targets proved / $stated propositions stated"
 
-# 7. Independent replay (enable once the tools are added as dependencies):
-#    lake exe lean4checker QHKernels ;  comparator …
+# 7. Independent kernel replay with the toolchain's leanchecker.  `#print axioms` does not see a
+#    declaration whose kernel check was skipped; the replay does.
+if [ "${REPLAY:-1}" != 0 ]; then
+  # Modules = the root and everything it imports from this project.  A file under QHKernels/ that the
+  # root does not import is not built and not checked: it is listed, and it fails --strict.
+  mods=$( { echo QHKernels; sed -n 's/^import \(QHKernels\.[A-Za-z0-9_.]*\).*/\1/p' QHKernels.lean; } | sort -u)
+  stray=$(find QHKernels -name '*.lean' | sed 's/\.lean$//; s#/#.#g' | sort | comm -23 - "$(printf '%s\n' $mods | sort > .replay-mods.tmp; echo .replay-mods.tmp)")
+  rm -f .replay-mods.tmp
+  if [ -n "$stray" ]; then
+    echo "NOT IMPORTED by QHKernels.lean (not built, not checked): $(echo $stray)"
+    [ "$STRICT" -eq 1 ] && { echo "FAIL: files outside the root module in strict mode"; exit 1; }
+  fi
+  nmods=0
+  for m in $mods; do
+    lake env leanchecker "$m" || { echo "FAIL: leanchecker rejected $m"; exit 1; }
+    nmods=$((nmods + 1))
+  done
+  echo "replay: leanchecker accepted $nmods modules"
+  if [ "${REPLAY_FRESH:-0}" = 1 ]; then
+    lake env leanchecker --fresh QHKernels || { echo "FAIL: leanchecker --fresh rejected QHKernels"; exit 1; }
+    echo "replay: leanchecker --fresh accepted QHKernels with all its imports"
+  fi
+else
+  echo "replay: SKIPPED (REPLAY=0)"
+fi
 
 if [ -n "$unreviewed" ]; then
   echo "UNREVIEWED spec files:$unreviewed"

@@ -86,7 +86,15 @@ echo "coverage: $n targets proved / $stated propositions stated"
 # 7. Independent kernel replay with the toolchain's leanchecker.  `#print axioms` does not see a
 #    declaration whose kernel check was skipped; the replay does.
 if [ "${REPLAY:-1}" != 0 ]; then
-  mods=$( { echo QHKernels; find QHKernels -name '*.lean' | sed 's/\.lean$//; s#/#.#g'; } | sort)
+  # Modules = the root and everything it imports from this project.  A file under QHKernels/ that the
+  # root does not import is not built and not checked: it is listed, and it fails --strict.
+  mods=$( { echo QHKernels; sed -n 's/^import \(QHKernels\.[A-Za-z0-9_.]*\).*/\1/p' QHKernels.lean; } | sort -u)
+  stray=$(find QHKernels -name '*.lean' | sed 's/\.lean$//; s#/#.#g' | sort | comm -23 - "$(printf '%s\n' $mods | sort > .replay-mods.tmp; echo .replay-mods.tmp)")
+  rm -f .replay-mods.tmp
+  if [ -n "$stray" ]; then
+    echo "NOT IMPORTED by QHKernels.lean (not built, not checked): $(echo $stray)"
+    [ "$STRICT" -eq 1 ] && { echo "FAIL: files outside the root module in strict mode"; exit 1; }
+  fi
   nmods=0
   for m in $mods; do
     lake env leanchecker "$m" || { echo "FAIL: leanchecker rejected $m"; exit 1; }
