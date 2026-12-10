@@ -411,3 +411,23 @@ verify.sh (draft), exit 0, last lines: `coverage: 95 targets proved / 95 proposi
 Axioms of both final theorems: [propext, Classical.choice, Quot.sound].
 verify.sh --strict fails as expected (unreviewed spec files).  lean4checker/comparator replay (step 7 of
 verify.sh) is not enabled.  An independent audit (T058) was started.
+
+## 2026-12-10 — T058 (independent audit of route C; read-only subagent)
+Report: lean/AUDIT-2026-12-10.md.  Result: no problem found by this audit (no CRITICAL, no MAJOR); the
+status stays DRAFT (spec files unreviewed, no CI).
+Statements: names in Spec/StatementM.lean resolve to AlgebraicGeometry.{Smooth, IsProper, Spec,
+Scheme.BirationalOver, morphismRestrict}; QHSetting and puncturedSpec read as intended.  Scratch Lean
+tests (not in the repo): QHSetting holds for k[x_1..x_n] with standard and positive weighted gradings;
+fails for weights (0,1); BirationalOver π (𝟙) forces X′ non-empty, π dominant, X′ irreducible.  No
+singular example formalised (T059).
+Cheating: both targets are closed terms of the Spec types; axioms [propext, Classical.choice, Quot.sound];
+gate greps clean; manifest/toolchain/lakefile/verify.sh/spec.lock unchanged; packages at manifest revs,
+clean; Mathlib 913696b confirmed upstream.
+Kernel re-check: clean rebuild in a scratch copy; toolchain `leanchecker` exit 0 on all 56 modules and
+with --fresh on RouteC.M5Main (8.5 min); negative control (False via debug.skipKernelTC) rejected by
+leanchecker, invisible to #print axioms.
+Minor: verify.sh step 7 disabled (human-only file); lakefile rev = "master"; stale header in
+StatementM.lean; only trivial instances of QHSetting exhibited.
+Not checked: toolchain binaries, correctness of Mathlib's definitions, proofs line by line (Rees part:
+statement only), the paper note, novelty, CI.
+verify.sh (draft), exit 0, last line: `DRAFT PASS: 95 targets (not yet 'verified': spec review pending)`.
