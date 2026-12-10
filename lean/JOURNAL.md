@@ -488,3 +488,18 @@ H^i), S (invariance along the route C loop; depends on the paper proof T062, not
 duality).  Estimate 33,000–54,000 lines.  Largest risk named by the plan: RouteCLoop is an existence
 statement that does not name the final ring, so the loop must be re-done with a named conclusion.
 All proposed statements compile as `def … : Prop` in a scratch file; none is in the repo yet.
+
+## 2026-12-10 — T062 (paper, unreviewed; nothing checked in Lean)
+docs/notes-ja/rationality-route-c-2026-12-10.md: an argument for the cohomology of the ROUTE C resolution
+π: X′ = Proj S → X that uses only Čech complexes of graded rings (no stacks, no derived categories, no
+Grothendieck duality).  Claims (all "argument written", unreviewed): (O) R^iπ_*O ≅ [H^{i+1}_m(R)]_{≥0} for
+i ≥ 1, π_*O = normalisation; (ω-a) H^i(X′, Ω^D) ≅ [H^i(X∖v, Ω^D_R)]_{>0}; with (D1) (fundamental local
+isomorphism, cited, not read) and (D2) (argument written): R^iπ_*ω ≅ ([H^{D−i}_m(R)]_{<0})^∨,
+R^{D−1}π_*ω = 0.  Hypersurfaces (n ≥ 3) need only (O) and (ω-a): all higher direct images vanish iff
+d < Σw_i, in every characteristic; p_g = Σ_{j=0}^{d−Σw} dim R_j.
+Key lemma: for a smooth Z/r-graded domain A, the degree-0 part of the Čech complex of the extended weighted
+Rees algebra on the y_i (ω_i ≠ 0) is quasi-isomorphic to A (via the F1 local model; same when p | r).
+FINDING: the comparison needs U_χ = G, shown only under an extra largeness condition (L+) on the integer L
+of each step; without it no argument (gap G1).  Gaps G1–G9 in §10; work packages WP1–WP23 in §12.
+Computations (narrow): scripts/ratc_step_toric.py (14 rows equal), scripts/ratc_duality.m2 (11 runs);
+no cohomology was computed on a route C X′ itself.

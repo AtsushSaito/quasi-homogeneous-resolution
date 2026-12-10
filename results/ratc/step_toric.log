@@ -1,0 +1,18 @@
+== A2_w12_r2: weights (1, 2), r = 2, box [-9,9]
+  m =   -8: dim H^j_g(A)_m (j=0..) = [0, 0, 12]   dim H^j_g''(A'')_(m,0) = [0, 0, 12, 0]   equal
+  m =   -6: dim H^j_g(A)_m (j=0..) = [0, 0, 6]   dim H^j_g''(A'')_(m,0) = [0, 0, 6, 0]   equal
+  m =   -4: dim H^j_g(A)_m (j=0..) = [0, 0, 2]   dim H^j_g''(A'')_(m,0) = [0, 0, 2, 0]   equal
+  m =   -2: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    0: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    2: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    4: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  RESULT A2_w12_r2: all equal
+== A2_w23_r3: weights (2, 3), r = 3, box [-9,9]
+  m =  -12: dim H^j_g(A)_m (j=0..) = [0, 0, 8]   dim H^j_g''(A'')_(m,0) = [0, 0, 8, 0]   equal
+  m =   -9: dim H^j_g(A)_m (j=0..) = [0, 0, 4]   dim H^j_g''(A'')_(m,0) = [0, 0, 4, 0]   equal
+  m =   -6: dim H^j_g(A)_m (j=0..) = [0, 0, 1]   dim H^j_g''(A'')_(m,0) = [0, 0, 1, 0]   equal
+  m =   -3: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    0: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    3: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  m =    6: dim H^j_g(A)_m (j=0..) = [0, 0, 0]   dim H^j_g''(A'')_(m,0) = [0, 0, 0, 0]   equal
+  RESULT A2_w23_r3: all equal
