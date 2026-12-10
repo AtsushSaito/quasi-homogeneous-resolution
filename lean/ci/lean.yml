@@ -41,7 +41,7 @@ jobs:
           BASE: origin/${{ github.base_ref }}
         run: |
           changed=$(git diff --name-only "$BASE"...HEAD)
-          protected=$(echo "$changed" | grep -E '^(lean/spec\.lock|lean/scripts/verify\.sh|lean/CLAUDE\.md|\.github/workflows/|\.claude/agents/)' || true)
+          protected=$(echo "$changed" | grep -E '^(lean/spec\.lock|lean/scripts/|lean/CLAUDE\.md|lean/lake-manifest\.json|lean/lean-toolchain|lean/lakefile\.toml|\.github/workflows/|\.claude/agents/)' || true)
           if git cat-file -e "$BASE:lean/spec.lock" 2>/dev/null; then
             for f in $(git show "$BASE:lean/spec.lock" | grep -vE '^#|^$' | awk '{print "lean/"$2}'); do
               echo "$changed" | grep -qx "$f" && protected="$protected $f"
@@ -59,6 +59,10 @@ jobs:
           if git cat-file -e "$BASE:lean/targets.txt" 2>/dev/null &&
              git diff "$BASE"...HEAD -- lean/targets.txt | grep -E '^-[^-]'; then
             echo "targets.txt: lines removed or changed"; exit 1
+          fi
+          if git cat-file -e "$BASE:lean/witnesses.txt" 2>/dev/null &&
+             git diff "$BASE"...HEAD -- lean/witnesses.txt | grep -E '^-[^-]'; then
+            echo "witnesses.txt: lines removed or changed"; exit 1
           fi
           new=$(for f in $protected; do git cat-file -e "$BASE:$f" 2>/dev/null || echo "$f"; done)
           if [ -n "$new" ]; then
@@ -108,7 +112,7 @@ jobs:
             echo "### lean/scripts/verify.sh (${{ github.event_name }})"
             echo '```'
             if [ -f verify.log ]; then
-              grep -E '^(dependencies|coverage|replay|UNREVIEWED|DRAFT PASS|PASS|FAIL)' verify.log || tail -20 verify.log
+              grep -E '^(dependencies|coverage|replay|non-vacuity|NO WITNESS|SPEC IMPORTS|UNREVIEWED|DRAFT PASS|PASS|FAIL)' verify.log || tail -20 verify.log
             else
               echo "verify.sh did not run (an earlier step failed)"
             fi
@@ -119,7 +123,7 @@ jobs:
       - name: Proposed CI files not yet installed (notice only)
         if: always()
         run: |
-          for pair in "lean/ci/lean.yml:.github/workflows/lean.yml" "lean/ci/verify.sh:lean/scripts/verify.sh"; do
+          for pair in "lean/ci/lean.yml:.github/workflows/lean.yml" "lean/ci/verify.sh:lean/scripts/verify.sh" "lean/ci/Nonvacuous.lean:lean/scripts/Nonvacuous.lean"; do
             src=${pair%%:*}; dst=${pair##*:}
             if [ -f "$src" ] && ! diff -q <(grep -v '^# PROPOSAL\|^# A human installs' "$src") <(grep -v '^# PROPOSAL\|^# A human installs' "$dst") >/dev/null; then
               echo "::notice file=$src::$src differs from $dst — a proposal is waiting for 'sh lean/ci/install.sh'"

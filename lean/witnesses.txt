@@ -1,0 +1,4 @@
+# One line per non-vacuity witness:  <theorem name>  <Spec proposition>
+# verify.sh (step 8) checks that the theorem has type `nonvacuous% <proposition>` (scripts/Nonvacuous.lean):
+# one choice of all the binders of the proposition that satisfies all its hypotheses at once.
+# Agents may ADD lines; they may not remove or change one.

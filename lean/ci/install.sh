@@ -10,7 +10,7 @@ cd "$root"
 APPLY=0; [ "${1:-}" = "--apply" ] && APPLY=1
 
 changed=0
-for pair in "lean/ci/lean.yml:.github/workflows/lean.yml" "lean/ci/verify.sh:lean/scripts/verify.sh"; do
+for pair in "lean/ci/lean.yml:.github/workflows/lean.yml" "lean/ci/verify.sh:lean/scripts/verify.sh" "lean/ci/Nonvacuous.lean:lean/scripts/Nonvacuous.lean"; do
   src=${pair%%:*}; dst=${pair##*:}
   if [ -f "$dst" ] && diff -q "$src" "$dst" >/dev/null; then
     echo "up to date: $dst"
@@ -30,5 +30,5 @@ if [ "$changed" -eq 0 ]; then echo "Nothing to install."; exit 0; fi
 if [ "$APPLY" -eq 0 ]; then
   echo
   echo "Nothing was changed.  After reading the diff above:  sh lean/ci/install.sh --apply"
-  echo "Then commit the two files yourself; in a pull request add the label 'human-reviewed'."
+  echo "Then commit the installed files yourself; in a pull request add the label 'human-reviewed'."
 fi
