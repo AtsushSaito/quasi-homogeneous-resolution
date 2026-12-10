@@ -301,3 +301,20 @@ Not stated: L4 for A_f at a homogeneous f (needs a GradedAlgebra structure on Lo
 Mathlib; T053); torsion grading groups.
 verify.sh (draft), last lines: `coverage: 39 targets proved / 41 propositions stated`,
 `DRAFT PASS: 39 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — T047, T048 (route C: full paper argument and independent review)
+T047: docs/notes-ja/route-c-proof-2026-12-10.md.  Theorem C: k any field, R f.g. N-graded k-domain,
+R_0 = k, Spec R∖{v} smooth ⇒ X′ = Proj S (S f.g. graded R-domain, S_0 = R; X′ = X if R = k) smooth,
+π proper, birational, isomorphism over X∖{v}.  No stacks, no Bergh.  Six gaps in PLAN §3 repaired
+(units in every degree of M; F1 localisation; F1 linearisation replaced by smooth fixed locus + graded
+split conormal sequence + (I/I²)_0 = 0 + Nakayama; non-homogeneous primes via the homogeneous core;
+Lemma 3 via direct summand; Lemma 2 restated).  Examples by hand: k[x,y] (1,2); E_8 in 7 steps
+r = 5,4,3,3,2,2,2; k[x,y,z] (2,3,6).  The author's throwaway Python script is not in the repo.
+T048 (independent subagent): no FATAL issue; conditional GO for M3–M5.  Own Macaulay2 implementation
+(scripts/routec_review_*.m2, results/routec_review/): 35 single + 63 random runs, 0 failures, 5 random
+runs cut off at the step cap; non-toric examples to the end: x²+y³+z⁷, E_8, E_6, E_7, D_4, D_5 in small
+characteristics, two 3-folds; 48 steps with p | r.  GAP-1: six standard facts not compared with sources.
+GAP-2: F1 must be stated for smooth finite-type ℤ/r-graded k-algebras, not necessarily domains.
+GAP-3: all examples have ≤ 1 relation; none of codimension ≥ 2 or dimension ≥ 4 (T056).  Not
+reproduced: "11 steps with r maximal" of the note (7 in the reviewer's run).  Weights (6,10,15) not run
+to the end.  Both the argument and the review are by AI: this is not a claim that Theorem C is correct.

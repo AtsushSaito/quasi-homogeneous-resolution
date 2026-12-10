@@ -1,0 +1,16 @@
+== w469  p=0  weights={4, 6, 9}  mode=max/first
+start: F = x^9 + y^6 + z^4   (r_max,|N|) = (3,1)
+step 1: r=3  P0 nonvanishing {y,z}  omega!=0: x:1 s:2  F'' = x^9*t1^3 + y^6 + z^4
+   (r_max,|N|) = (2,2)
+step 2: r=2  P0 nonvanishing {y,z,s}  omega!=0: x:1 t1:1  F'' = x^9*t1^3*t2^6 + y^6 + z^4
+   (r_max,|N|) = (2,1)
+step 3: r=2  P0 nonvanishing {x,y,t1,t2}  omega!=0: z:1 s:1  F'' = x^9*t1^3*t2^6 + y^6 + z^4*t3^2
+   (r_max,|N|) = (1,0)
+final: 7 generators, rank 4, F = x^9*t1^3*t2^6 + y^6 + z^4*t3^2
+   U_chi strata: 14; G strata: 14 (U_chi = G)
+   charts (minimal realised semistable strata): 6
+   chart, vanishing {s,t3}: k[z_0..z_1, w^(+-1) x1]/(ww_0^9+ww_0^6+zz_1^2)  singular=false
+   chart, vanishing {z,t3}: k[z_0..z_1, w^(+-1) x1]/(zz_0^4*zz_1^2*ww_0^3+ww_0^3+1)  singular=false
+   chart, vanishing {t1,t2}: k[z_0..z_1, w^(+-1) x1]/(zz_0^3*zz_1^6+ww_0^6+ww_0^4)  singular=false
+   chart, vanishing {x,t2}: k[z_0..z_1, w^(+-1) x1]/(zz_0^9*zz_1^6*ww_0^6+ww_0^2+1)  singular=false
+RESULT w469 p=0 max/first: steps=3 failures=0

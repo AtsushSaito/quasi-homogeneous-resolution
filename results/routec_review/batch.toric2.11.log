@@ -1,0 +1,9 @@
+RESULT toric2 p=0 rand/rand: steps=3 failures=0
+RESULT toric2 p=2 rand/rand: steps=3 failures=0
+RESULT toric2 p=5 max/rand: steps=5 failures=0
+RESULT toric2 p=3 rand/rand: steps=4 failures=0
+RESULT toric2 p=2 rand/rand: steps=3 failures=0
+RESULT toric2 p=3 max/rand: steps=7 failures=0
+RESULT toric2 p=0 rand/rand: steps=5 failures=0
+RESULT toric2 p=5 rand/rand: steps=6 failures=0
+RESULT toric2 p=2 max/rand: steps=9 failures=0

@@ -1,0 +1,16 @@
+RESULT hyp p=5 rand/rand: steps=6 failures=0
+RESULT hyp p=2 rand/rand: steps=1 failures=0
+RESULT hyp p=5 max/rand: steps=6 failures=0
+RESULT hyp p=5 rand/rand: steps=6 failures=0
+RESULT hyp p=5 rand/rand: steps=1 failures=0
+RESULT hyp p=2 max/rand: steps=1 failures=0
+RESULT hyp p=5 rand/rand: steps=2 failures=0
+RESULT hyp p=7 rand/rand: steps=7 failures=0
+RESULT hyp p=5 max/rand: steps=2 failures=0
+RESULT hyp p=5 rand/rand: steps=3 failures=0
+RESULT hyp p=5 rand/rand: steps=1 failures=0
+RESULT hyp p=5 max/rand: steps=6 failures=0
+RESULT hyp p=5 rand/rand: steps=5 failures=0
+RESULT hyp p=2 rand/rand: steps=1 failures=0
+RESULT hyp p=7 max/rand: steps=7 failures=0
+RESULT hyp p=2 rand/rand: steps=3 failures=0

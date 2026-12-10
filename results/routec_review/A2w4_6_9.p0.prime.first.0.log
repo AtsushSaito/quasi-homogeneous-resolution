@@ -1,0 +1,30 @@
+== A2w4_6_9  p=0  weights={4, 6, 9}  mode=prime/first
+start: F = 0   (r_max,|N|) = (9,1)
+step 1: r=3  P0 nonvanishing {z}  omega!=0: x:1 s:2  F'' = 0
+   (r_max,|N|) = (6,1)
+step 2: r=2  P0 nonvanishing {z,s}  omega!=0: x:1 t1:1  F'' = 0
+   (r_max,|N|) = (4,1)
+step 3: r=2  P0 nonvanishing {x,t1,t2}  omega!=0: z:1 s:1  F'' = 0
+   (r_max,|N|) = (3,2)
+step 4: r=3  P0 nonvanishing {x,z,s,t3}  omega!=0: y:2 t1:1  F'' = 0
+   (r_max,|N|) = (3,1)
+step 5: r=3  P0 nonvanishing {z,s,t1,t3,t4}  omega!=0: x:2 y:2 t2:2  F'' = 0
+   (r_max,|N|) = (2,5)
+step 6: r=2  P0 nonvanishing {x,z,s,t1,t3,t4}  omega!=0: t5:1  F'' = 0
+   (r_max,|N|) = (2,4)
+step 7: r=2  P0 nonvanishing {x,y,z,s,t3,t5,t6}  omega!=0: t1:1 t4:1  F'' = 0
+   (r_max,|N|) = (2,3)
+step 8: r=2  P0 nonvanishing {x,z,t1,t2,t4,t5,t6,t7}  omega!=0: y:1 s:1 t3:1  F'' = 0
+   (r_max,|N|) = (2,2)
+step 9: r=2  P0 nonvanishing {x,s,t1,t2,t4,t5,t6,t7,t8}  omega!=0: y:1 z:1 t3:1  F'' = 0
+   (r_max,|N|) = (2,1)
+step 10: r=2  P0 nonvanishing {x,y,s,t3,t4,t5,t6,t7,t8,t9}  omega!=0: z:1 t2:1  F'' = 0
+   (r_max,|N|) = (1,0)
+final: 14 generators, rank 11, F = 0
+   U_chi strata: 68; G strata: 68 (U_chi = G)
+   charts (minimal realised semistable strata): 21
+   chart, vanishing {t1,t2,t10}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {x,t2,t10}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {z,t1,t10}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {x,z,t10}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+RESULT A2w4_6_9 p=0 prime/first: steps=10 failures=0

@@ -1,0 +1,16 @@
+== A1w4_6  p=2  weights={4, 6}  mode=prime/first
+start: F = 0   (r_max,|N|) = (6,1)
+step 1: r=2  P0 nonvanishing {y}  omega!=0: s:1  F'' = 0
+   (r_max,|N|) = (3,1)   [p | r]
+step 2: r=3  P0 nonvanishing {y,s}  omega!=0: x:1 t1:1  F'' = 0
+   (r_max,|N|) = (2,1)
+step 3: r=2  P0 nonvanishing {x,s,t2}  omega!=0: y:1 t1:1  F'' = 0
+   (r_max,|N|) = (1,0)   [p | r]
+final: 6 generators, rank 4, F = 0
+   U_chi strata: 10; G strata: 10 (U_chi = G)
+   charts (minimal realised semistable strata): 4
+   chart, vanishing {t1,t3}: k[z_0..z_1, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {y,t3}: k[z_0..z_1, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {t1,t2}: k[z_0..z_1, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {x,t2}: k[z_0..z_1, w^(+-1) x0]/(0)  singular=false
+RESULT A1w4_6 p=2 prime/first: steps=3 failures=0
