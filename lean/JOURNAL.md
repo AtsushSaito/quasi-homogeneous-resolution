@@ -595,3 +595,19 @@ Gate (read from the output file): sh lean/scripts/verify.sh, draft, with replay,
 Spec/CechGeneral.lean (9) and ReesCechLocalModel, ReesCechDegreeZero (proof drafts exist, next gate run),
 ReesStartCechDegreeZero, AffineVanishing (no proof).
 CI: pull_request run 48535898253 on 44a79c2, job "verify", pass in 13m40s (draft mode).
+
+## 2026-12-10 — T064: lemma K, (S-K) and (S-Kloc) (draft, unreviewed)
+Spec/CechGeneral.lean (new; ambient form of the alternating Čech complex: ambCechD, AmbCechExactOn; nine
+Props: comparison with the complex of localised modules, local-to-global, T1-a, cone / one step of T1-b,
+reindexing, flat base change) and CechRees/{General,GeneralCone,GeneralFlat,GeneralRadical,ReesAmb,
+ReesEmbed,ReesLocalModel,ReesDegreeZero}.lean.  Eleven targets, among them reesCechLocalModel and
+reesCechDegreeZero exactly as stated in Spec/CechRees.lean (that file's header still says "NOT proved";
+unchanged).  Observations: the hypotheses 2 ≤ r, c j ≠ 0, "k a field" of ReesCechDegreeZero are not used;
+ReesCechLocalModel uses only flatness.  Not stated: T1-b as a quasi-isomorphism for modules, cohomology
+groups, (A′)_0 = A.
+Gate (read from the output file): sh lean/scripts/verify.sh, draft, with replay, exit 0:
+`coverage: 166 targets proved / 168 propositions stated` (without a target: ReesStartCechDegreeZero —
+found FALSE for infinite index sets, see next entry — and AffineVanishing),
+`replay: leanchecker accepted 126 modules`,
+`DRAFT PASS: 166 targets (not yet 'verified': spec review pending)`.
+CI: pull_request run 48540926012 on 6457b3e, job "verify", pass in 21m15s (draft mode).

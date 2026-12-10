@@ -156,3 +156,14 @@ QHKernels.ProjCoh.projCohVanishingIffAway QHKernels.Spec.ProjCohVanishingIffAway
 QHKernels.ProjCoh.awayCechIffLocCechOfEmbedding QHKernels.Spec.AwayCechIffLocCechOfEmbedding
 QHKernels.ProjCoh.awayCechIffLocCech QHKernels.Spec.AwayCechIffLocCech
 QHKernels.ProjCoh.rayCechIffMultigraded QHKernels.Spec.RayCechIffMultigraded
+QHKernels.CechRees.locCechExactIffAmb QHKernels.Spec.LocCechExactIffAmb
+QHKernels.CechRees.ambCechExactOfLocal QHKernels.Spec.AmbCechExactOfLocal
+QHKernels.CechRees.ambCechUnitHomotopy QHKernels.Spec.AmbCechUnitHomotopy
+QHKernels.CechRees.ambCechExactOfUnitIdeal QHKernels.Spec.AmbCechExactOfUnitIdeal
+QHKernels.CechRees.ambCechInsert QHKernels.Spec.AmbCechInsert
+QHKernels.CechRees.ambCechErase QHKernels.Spec.AmbCechErase
+QHKernels.CechRees.ambCechInsertIff QHKernels.Spec.AmbCechInsertIff
+QHKernels.CechRees.ambCechReindex QHKernels.Spec.AmbCechReindex
+QHKernels.CechRees.ambCechFlatBaseChange QHKernels.Spec.AmbCechFlatBaseChange
+QHKernels.CechRees.reesCechLocalModel QHKernels.Spec.ReesCechLocalModel
+QHKernels.CechRees.reesCechDegreeZero QHKernels.Spec.ReesCechDegreeZero
