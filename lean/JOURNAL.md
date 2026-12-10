@@ -730,3 +730,36 @@ The gate also reports (draft: report only; --strict: failure) that Spec/Omega.le
 QHKernels.Omega.Defs.  Awaiting the human's decision.
 Not in this commit (no witnesses yet): RationalOmega4/ (Lemma K-ω global, Lemma 5.4; five targets).
 CI: pull_request run 48577201226 on e646911, job "verify", FAILED as expected (no witnesses at that commit).
+
+## 2026-12-11 — ω side completed for hypersurfaces: Grauert–Riemenschneider-type vanishing (draft)
+RationalOmega4/ (27 modules; Lemma K-ω global: reesOmegaCechDegreeZero, reesOmegaPsiDegreeZero; Lemma 5.4:
+reesRootTopForm; formal smoothness of A′ over k[τ] and of A″ over k[τ″]; Spec/RationalOmega4Step.lean, new)
+and RationalOmega5/ (44 modules; Spec/RationalOmega5Step.lean, new: locCechPieceG, stepCoarse, reesFinePiece
+and six Props).  Targets with statements unchanged: RouteCStepOmegaCechIff, RouteCTheoremOmegaHypersurface,
+HypersurfaceRationalOmega, HypersurfaceRationalBoth.
+Findings of the agents: (1) the families of a step are not on the ray, so a generic-index piece
+locCechPieceG was introduced; (2) Spec.ReesOmegaPsiDegreeZero states only half of what the step needs
+(divisibility of every ψτ η by τ is missing); supplied as the lemma reesOmegaPsiDivisible, spec unchanged;
+(3) KOverAway.lean and HIffAway.lean are redundant copies of Away.lean (to be removed).
+Witnesses: Witness/{Om4Rees,Om5Route,Om5Fine}.lean, 14 lines; RouteCStepOmegaCechIff has a real step
+(A_1 cone, weights (1,3,2)) with the torsion hypothesis shown.
+Independent audit (subagent, not shown the authors' reasoning) of HypersurfaceRationalOmega,
+HypersurfaceRationalBoth, RouteCTheoremOmegaHypersurface: as intended; CRITICAL 0, MAJOR 0, MINOR 4 (stale
+"NOT proved" comments in Spec/RationalOmega.lean; hypothesis x̄_i ≠ 0 excludes f = c·x_i; existential
+form; still draft).  It instantiated the statements for x³+y³+z³ (char ≠ 3: not all H^i(O) vanish, all
+H^i(ω), i > 0, vanish, same X′) and for the A_1 cone over any field.  Not checked: proofs line by line.
+Second, adversarial audit of all headline statements (definitions unfolded to Mathlib, degenerate inputs,
+trivialisation of X′): CRITICAL 0; MAJOR 4, all about documentation (stale "nothing is proved" headers in
+13 spec files, top-level README silent about Lean, ω side uncommitted at that time, names with "Rational"
+stronger than the existential statements).
+Gate (current verify.sh; isolated copy; no other build running; read from the output file), draft, exit 0:
+`coverage: 238 targets proved / 240 propositions stated`, `replay: leanchecker accepted 309 modules`,
+`non-vacuity: 208 witnesses / 208 target propositions with hypotheses`,
+`DRAFT PASS: 238 targets (not yet 'verified': spec review pending)`.
+Cost of the gate: 80 minutes wall clock, peak resident memory 11.9 GB.  An earlier run of this gate was
+stopped by the host for lack of memory (not a failure of the gate).
+CI: pull_request run 48593926127 on 39b20f1, job "verify": FAILED after 55 minutes with "The hosted runner
+lost communication with the server" (no log; consistent with memory or CPU starvation).  needs-human:
+the replay step of scripts/verify.sh replays 309 modules one by one; a cheaper replay is to be proposed
+in lean/ci/.
+Also in this commit: lean/README.md (new), a Lean section in the top-level README.md.
