@@ -28,3 +28,12 @@ import QHKernels.RouteC.M2Graded
 import QHKernels.RouteC.M2Rees
 import QHKernels.RouteC.M2Proj
 import QHKernels.RouteC.M2Main
+import QHKernels.Spec.RouteCStep
+import QHKernels.RouteC.StepBasic
+import QHKernels.RouteC.StepExists
+import QHKernels.RouteC.StepStructure
+import QHKernels.RouteC.StepBelow
+import QHKernels.RouteC.StepOffCentre
+import QHKernels.RouteC.StepIndex
+import QHKernels.RouteC.StepCertificates
+import QHKernels.RouteC.StepMeasure

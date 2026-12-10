@@ -338,3 +338,19 @@ The coordinator read the three end statements against StatementMScheme: same bin
 verify.sh (draft), last lines: `coverage: 51 targets proved / 53 propositions stated`,
 `DRAFT PASS: 51 targets (not yet 'verified': spec review pending)`.
 Unproved stated props: StatementMScheme, StatementMSchemeIsoOffVertex.
+
+## 2026-12-10 — T055 (route C milestone M4): the step A ↦ A″ (draft)
+Spec/RouteCStep.lean (unreviewed; 8 defs, 15 Props) and RouteC/Step{Basic,Exists,Structure,Below,
+OffCentre,Index,Certificates,Measure}.lean.  A″ is characterised (IsStep: φ : B → A[T;T⁻¹] injective,
+image of ℬ(m,n) = {a·T^n : a ∈ 𝒜 m ∩ I_n}), graded by stepLattice ω ⊆ ι × ℤ; StepExists gives a model
+(universe max u v).  Props: StepExists, StepAdjoin, StepGenerators, StepFiniteType, StepGradeZero (S1);
+StepBelowHomogeneous, StepBelowPrime, StepBelowCentre (S2); StepOffCentre, StepOffCentreLaurent (e);
+StepUnits (h); StepIndexDrop (d); StepCertificates (g); StepMeasure, StepTermination (f).
+Findings: (h) is false for r = 1 (A = k[x,x⁻¹]); `1 < r` and surjectivity of ω are hypotheses (the note
+always has r > 1).  (d) is stated as a divisibility [M″:M″_{P″}]·r ∣ [M:M_P]·ω(a), stronger than the
+note's inequality.  No statement of the note's §4–§5 was found false.  Not needed: k a field, A a domain.
+Not stated (left for M5/M3): finitely many subgroups of given index in ℤ^n (a hypothesis here);
+stepLattice has a ℤ-basis; S1(5), S1(7); smoothness; the iteration.
+Proof files use `set_option linter.unusedSectionVars false`.
+verify.sh (draft), last lines: `coverage: 66 targets proved / 68 propositions stated`,
+`DRAFT PASS: 66 targets (not yet 'verified': spec review pending)`.
