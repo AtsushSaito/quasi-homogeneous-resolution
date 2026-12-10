@@ -37,3 +37,11 @@ import QHKernels.RouteC.StepOffCentre
 import QHKernels.RouteC.StepIndex
 import QHKernels.RouteC.StepCertificates
 import QHKernels.RouteC.StepMeasure
+import QHKernels.Spec.RouteCRees
+import QHKernels.RouteC.ReesFixed
+import QHKernels.RouteC.ReesMonomial
+import QHKernels.RouteC.ReesBaseChange
+import QHKernels.RouteC.ReesNorm
+import QHKernels.RouteC.ReesCoords
+import QHKernels.RouteC.ReesSmooth
+import QHKernels.RouteC.ReesDescent
