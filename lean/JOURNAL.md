@@ -456,3 +456,23 @@ one).  The grading is not defined in the spec file; existence is a separate stat
 x² + y³ + z⁵ with weights (15,10,6).
 verify.sh (draft), last lines: `coverage: 101 targets proved / 101 propositions stated`,
 `DRAFT PASS: 101 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — T061 (CI proposals; nothing installed)
+Finding: CI has never run the Lean gate on PR #6.  The job stops after 10 s in the step "Human-only files
+must not change": main does not contain lean/ yet (PRs #1 and #2 are unmerged and included in #6), so the
+human-only files appear in the diff as added.  All gate results reported so far are local runs.
+Proposals in lean/ci/ (the destinations are human-only, so nothing was copied):
+  verify.sh  = scripts/verify.sh + step 0 (every package at its lake-manifest.json revision, tracked files
+               unmodified) + step 7 (leanchecker on every project module; REPLAY_FRESH=1 adds
+               `leanchecker --fresh QHKernels`, i.e. all imports including Mathlib; REPLAY=0 skips).
+  lean.yml   = guard that treats a file as human-only only if it exists on the base branch and reads
+               spec.lock from the base branch; toolchain/package cache; manifest-unchanged check; draft +
+               replay on pull requests; --strict + full replay on main, weekly and on manual dispatch; job
+               summary; notice when a proposal in lean/ci/ is not installed.
+  install.sh = shows the diff; copies only with --apply (for a human).
+Local checks: sh -n on both scripts; YAML parses; the new guard simulated against origin/main gives no
+violation and lists the 7 newly added human-only files; `sh lean/ci/verify.sh` (draft, REPLAY=1) exit 0:
+`dependencies: 9 packages at their manifest revisions, unmodified`, `replay: leanchecker accepted 63
+modules`, `DRAFT PASS: 101 targets (not yet 'verified': spec review pending)`; more than 10 minutes.
+Not tested: the workflow on GitHub (it cannot run before a human installs it); REPLAY_FRESH=1 on the
+whole library (earlier only on RouteC.M5Main, 8.5 min); runner time and memory.
