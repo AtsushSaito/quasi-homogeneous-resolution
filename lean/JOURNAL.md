@@ -611,3 +611,33 @@ found FALSE for infinite index sets, see next entry — and AffineVanishing),
 `replay: leanchecker accepted 126 modules`,
 `DRAFT PASS: 166 targets (not yet 'verified': spec review pending)`.
 CI: pull_request run 48540926012 on 6457b3e, job "verify", pass in 21m15s (draft mode).
+
+## 2026-12-10 — T064: Theorem O (O-side rationality) for the route C resolution; hypersurfaces (draft)
+Spec/RationalO.lean (unreviewed) and RationalO/*.lean (20 files).  Nine targets:
+ReesStartCechDegreeZeroFinite, LocCechRadicalIff, RouteCStageRayGenerators, RouteCStepCechIff,
+RouteCReachCechIff, RouteCTheoremO (H^{i+1}(Proj ℬ, O) = 0 ⇔ for all n ≥ 0 the degree-n part of the
+augmented alternating Čech complex of R is exact at position i+2), LocalCohPieceIffLocCech,
+HypersurfaceLocCechIff, HypersurfaceRationalO (∃ X′ π with the conclusion of StatementMSchemeIsoOffVertex
+and ((∀ i > 0, H^i(X′, O) = 0) ⇔ d < Σw); N ≥ 3, any characteristic; cohomology = Mathlib's Sheaf.H′).
+FINDING: Spec.ReesStartCechDegreeZero (Spec/ProjCohAlg.lean) is false for an infinite index type
+(R_0 = k^ℕ, R = R_0[x_1, x_2, …]/(x_i x_j, c·x_j − c(j) x_j)); corrected statement with [Finite J].  The
+false statement stays in the spec file without a target.
+Hypotheses added relative to the note: "∃ ρ ∈ Ρ, ρ ≠ 0" in the step/reach statements; 0 < w_i and
+x̄_i ≠ 0 for hypersurfaces.  The double complex (T3) is not used.
+Gate (read from the output file): sh lean/scripts/verify.sh, draft, with replay, exit 0:
+`coverage: 175 targets proved / 177 propositions stated`, `replay: leanchecker accepted 147 modules`,
+`DRAFT PASS: 175 targets (not yet 'verified': spec review pending)`.
+CI: pull_request run 48546472443 on cda14de, job "verify", pass in 24m41s (draft mode).
+
+## 2026-12-10 — independent audit of Spec.HypersurfaceRationalO and Spec.RouteCTheoremO (subagent; local build)
+Verdict: both statements say what is intended; no CRITICAL or MAJOR finding.  Checked: axioms (three
+standard ones); `example : Spec.X := thm` in a fresh file; greps over all files under QHKernels/ (no
+banned token, no shadowing of Mathlib names); leanchecker on the 20 RationalO modules; unfolding of
+CohomologyVanishesOn to Mathlib's Sheaf.H′ on ⊤ of the abelian sheaf underlying O_X; BirationalOver forces
+X′ irreducible; non-vacuity: all hypotheses instantiated in Lean for the A_1 cone.
+Minor: (M1) existential in the resolution; independence of the resolution, R^iπ_*O as sheaves and
+π_*O = O are not stated; (M2) no instance with d ≥ Σw (since addressed, next entry's package);
+(M4) the R side is the Čech form; agreement with Mathlib's localCohomology is not stated anywhere;
+(M5) index convention: H^{i+1}(X′, O) ↔ [H^{i+2}_m(R)]_n.  Edge cases: N ≤ 2 must be excluded (cusp
+x³ = y²: d = 6 ≥ 5 but the resolution is affine).  Not checked: proofs line by line; CI --strict.
+The auditor could not write its report file; the full report is in the session transcript only.
