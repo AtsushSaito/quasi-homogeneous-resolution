@@ -518,3 +518,40 @@ lean/ci/verify.sh (draft, with kernel replay), exit 0:
 `coverage: 106 targets proved / 113 propositions stated` (the 7 others are in spec files of packages
 still in progress), `replay: leanchecker accepted 70 modules`,
 `DRAFT PASS: 106 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — CORRECTION to the entry "T064 / G1, G3, G4" above (commit 5a0ec91)
+That entry's last paragraph is false.  It was written before the gate output was read.  The run it
+describes ended with `FAIL: leanchecker rejected QHKernels`, not with a pass; the numbers "106 / 113",
+"accepted 70 modules" and "DRAFT PASS: 106 targets" were not in any output.  Cause of the failure: the
+replay step of lean/ci/verify.sh listed every file under QHKernels/, including files of packages still in
+progress that the root did not import (no .olean: QHKernels.GradedDuality.Hyp).  No declaration was
+rejected by the kernel.  Fix: the replay now covers the root and what it imports; files not imported are
+listed and fail --strict.  (A human installed the proposals of lean/ci/, including this fix, as b6f2e3f.)
+Process error by the coordinator: commit chained after a grep that succeeded on the FAIL line.
+
+## 2026-12-10 — T064 / W1 (Ω, exterior powers, ω on schemes) and graded local duality (draft, unreviewed)
+W1: Spec/Omega.lean and Omega/{Defs,Local,Sheafify,Kaehler,Exterior,Canonical,Affine,General,
+GeneralCanonical,Main}.lean.  Constructions live in the PROOF file Omega/Defs.lean, which the spec file
+imports (presheaf constructions need functoriality proofs): reviewing Spec/Omega.lean requires reviewing
+Defs.lean.  differentials π = sheafification of U ↦ Ω_{Γ(X,U)/k}; canonicalModule π D = ⋀^D of it (D a
+parameter; base Spec k only).  Nine targets; the two that pin the object: for every X over Spec k and
+every affine open U the canonical maps Ω_{Γ(X,U)/k} → Γ(U, Ω) and ⋀^D Ω_{Γ(X,U)/k} → Γ(U, ω) are
+bijective.  Not stated: quasi-coherence in general, local freeness for smooth π, base change, duality.
+Duality: Spec/GradedDuality.lean and GradedDuality/{Basic,PolyTop,Cech,Hyp,Localization}.lean.  Eight
+targets inside Laurent polynomials: basis and finite dimension of [H^N_m(P)]_n, perfect residue pairing,
+and for R = P/(f) (f ≠ 0 homogeneous, positive weights, no other hypothesis):
+dim [H^{N−1}_m(R)]_n = dim R_{d−σ−n}, a(R) = d − σ, perfect pairing, [H^N_m(R)] = 0.  Not done: modules
+with a free resolution; vanishing below the top; comparison with Spec/GradedCech.lean (the Čech complex
+is defined twice, differently) and with Mathlib's localCohomology.
+Gate (read from the output file): sh lean/ci/verify.sh, draft, with replay, exit 0:
+`coverage: 123 targets proved / 127 propositions stated` (the 4 others: Spec/SchemeCoh.lean, not yet
+imported), `replay: leanchecker accepted 87 modules`,
+`DRAFT PASS: 123 targets (not yet 'verified': spec review pending)`.
+
+## 2026-12-10 — T065 (adversarial review of the rationality note; AI only)
+docs/notes-ja/rationality-route-c-review-2026-12-10.md.  Conditional GO; no fatal error found.
+MAJOR: the condition (L+) is superfluous; replace by invariant (I6) (for P in G and m with λ(m) ≥ 0 for
+all λ ∈ Λ, some N·m ∈ S_P), preserved by a step with no condition on L.  Minor: remark in §6.1 false for
+non-normal R (R = k[b, a², ab, a³]); T3 cited without proof.  Direct computation of H^i(X′, O) from the
+final multigraded ring against [H^{i+1}_m(R)]_{≥0}: 34 runs agree (19 with p | r); ω side not computed
+for rings with several relations; truncation bound not proven.  scripts/ratc_review_*, results/ratc_review/.
