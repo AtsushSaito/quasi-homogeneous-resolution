@@ -121,7 +121,7 @@ fi
 #    For every target proposition with at least one hypothesis (a binder that is a proof),
 #    witnesses.txt must name a theorem of type `nonvacuous% P` (scripts/Nonvacuous.lean): one choice
 #    of all the binders that satisfies all the hypotheses.  The witness may use only standard axioms.
-#    Missing witnesses are reported in draft mode and fatal in --strict; a wrong witness always fails.
+#    A target without its witness does not count: a missing or wrong witness fails in every mode.
 nv=scripts/.Nonvacuous.generated.lean
 props=$(grep -vE '^#|^$' targets.txt | awk '{print $2}' | sort -u)
 { echo "import QHKernels"; echo "import Lean"; cat scripts/Nonvacuous.lean
@@ -152,7 +152,7 @@ fi
 echo "non-vacuity: $nwit witnesses / $nneed target propositions with hypotheses"
 if [ -n "$missing" ]; then
   echo "NO WITNESS ($((nneed - nwit))):$missing"
-  [ "$STRICT" -eq 0 ] || { echo "FAIL (--strict): target propositions without a non-vacuity witness"; exit 1; }
+  echo "FAIL: a target whose proposition has hypotheses counts only together with a non-vacuity witness"; exit 1
 fi
 
 if [ -n "$unreviewed" ]; then
