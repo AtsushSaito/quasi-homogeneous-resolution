@@ -60,3 +60,10 @@ import QHKernels.Examples.A1Charts
 import QHKernels.Examples.A1Main
 import QHKernels.Examples.A1Singular
 import QHKernels.Examples.A1Weighted
+import QHKernels.Spec.GradedCech
+import QHKernels.GradedCech.Abstract
+import QHKernels.GradedCech.Laurent
+import QHKernels.GradedCech.Bridge
+import QHKernels.GradedCech.Polynomial
+import QHKernels.GradedCech.Hypersurface
+import QHKernels.GradedCech.Complex

@@ -503,3 +503,18 @@ FINDING: the comparison needs U_χ = G, shown only under an extra largeness cond
 of each step; without it no argument (gap G1).  Gaps G1–G9 in §10; work packages WP1–WP23 in §12.
 Computations (narrow): scripts/ratc_step_toric.py (14 rows equal), scripts/ratc_duality.m2 (11 runs);
 no cohomology was computed on a route C X′ itself.
+
+## 2026-12-10 — T064 / G1, G3, G4 (graded Čech local cohomology; draft, unreviewed)
+Spec/GradedCech.lean (unreviewed) and GradedCech/{Abstract,Laurent,Bridge,Polynomial,Hypersurface,
+Complex}.lean (1,157 lines).  Five targets: CechDSq, CechPieceFace, PolynomialLocalCohomology,
+HypersurfaceLocalCohomology, HypersurfaceCMAndAInvariant (GradedCM and (AInvariantNeg ⇔ d < Σw) for
+k[x]/(f) a domain, f ≠ 0, any characteristic).
+FINDING: the clause of PLAN-rationality.md "[H^{N−1}_m(R)]_n = 0 ⇔ n > d − Σw" is false (paper
+counterexamples, not formalised: k[t²,t³] at n = 0; x²+y³+z⁵ with weights (15,10,6) at n = −2: the piece
+is dual to R_{d−Σw−n}).  Stated instead: vanishing for n > d − Σw and non-vanishing at n = d − Σw.
+Deviations: hypothesis "no variable is zero in R" added; 0 < w_i dropped; no CochainComplex object.
+Not done: sharp description of the top piece, comparison with Mathlib's localCohomology (G5, G6).
+lean/ci/verify.sh (draft, with kernel replay), exit 0:
+`coverage: 106 targets proved / 113 propositions stated` (the 7 others are in spec files of packages
+still in progress), `replay: leanchecker accepted 70 modules`,
+`DRAFT PASS: 106 targets (not yet 'verified': spec review pending)`.

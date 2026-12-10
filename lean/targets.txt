@@ -102,3 +102,8 @@ QHKernels.Examples.a1ConeQHSetting QHKernels.Spec.A1ConeQHSetting
 QHKernels.Examples.a1ConeNotSmooth QHKernels.Spec.A1ConeNotSmooth
 QHKernels.Examples.a1ConeResolution QHKernels.Spec.A1ConeResolution
 QHKernels.Examples.a1ConeWeightedNotFree QHKernels.Spec.A1ConeWeightedNotFree
+QHKernels.GradedCech.cechDSq QHKernels.Spec.CechDSq
+QHKernels.GradedCech.cechPieceFace QHKernels.Spec.CechPieceFace
+QHKernels.GradedCech.polynomialLocalCohomology QHKernels.Spec.PolynomialLocalCohomology
+QHKernels.GradedCech.hypersurfaceLocalCohomology QHKernels.Spec.HypersurfaceLocalCohomology
+QHKernels.GradedCech.hypersurfaceCMAndAInvariant QHKernels.Spec.HypersurfaceCMAndAInvariant
