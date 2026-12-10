@@ -53,3 +53,10 @@ import QHKernels.RouteC.M5Step
 import QHKernels.RouteC.M5Proj
 import QHKernels.RouteC.M5End
 import QHKernels.RouteC.M5Main
+import QHKernels.Spec.Examples
+import QHKernels.Examples.A1Domain
+import QHKernels.Examples.A1Grading
+import QHKernels.Examples.A1Charts
+import QHKernels.Examples.A1Main
+import QHKernels.Examples.A1Singular
+import QHKernels.Examples.A1Weighted

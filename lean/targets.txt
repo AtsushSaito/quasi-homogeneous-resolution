@@ -96,3 +96,9 @@ QHKernels.RouteC.routeCEnd QHKernels.Spec.RouteCEnd
 QHKernels.RouteC.routeCLoop QHKernels.Spec.RouteCLoop
 QHKernels.RouteC.statementMScheme QHKernels.Spec.StatementMScheme
 QHKernels.RouteC.statementMSchemeIsoOffVertex QHKernels.Spec.StatementMSchemeIsoOffVertex
+QHKernels.Examples.a1ConeIsDomain QHKernels.Spec.A1ConeIsDomain
+QHKernels.Examples.a1ConeGradingExists QHKernels.Spec.A1ConeGradingExists
+QHKernels.Examples.a1ConeQHSetting QHKernels.Spec.A1ConeQHSetting
+QHKernels.Examples.a1ConeNotSmooth QHKernels.Spec.A1ConeNotSmooth
+QHKernels.Examples.a1ConeResolution QHKernels.Spec.A1ConeResolution
+QHKernels.Examples.a1ConeWeightedNotFree QHKernels.Spec.A1ConeWeightedNotFree

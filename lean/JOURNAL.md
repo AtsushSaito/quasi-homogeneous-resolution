@@ -444,3 +444,15 @@ assumed singular — for k[x,y] with weights (1,2) π = id is a witness, so as a
 minimality, equivariance, functoriality.  Not checked by it: truth of the statement, the edge cases in
 Lean.  The coordinator's own reading agreed, except that its caveat "π need not be an isomorphism at a
 smooth vertex" concerns the X′ built in the proof, not the existence statement (point (c)).
+
+## 2026-12-10 — T059 (singular example of QHSetting: the A_1 cone) (DRAFT)
+Spec/Examples.lean (unreviewed) and Examples/A1{Domain,Grading,Charts,Main,Singular,Weighted}.lean
+(1015 lines).  A1Cone k = MvPolynomial (Fin 3) k ⧸ (X 0 * X 1 − X 2 ^ 2), k any field.  Six targets:
+a1ConeIsDomain, a1ConeGradingExists (degrees a, b, c with a + b = 2c), a1ConeQHSetting (every grading
+with x, y, z homogeneous of positive degree), a1ConeNotSmooth (Spec R → Spec k is not smooth),
+a1ConeResolution (statementMSchemeIsoOffVertex applied), a1ConeWeightedNotFree (weights (1,3,2):
+FreeOffVertex fails, μ_3 on the line x = z = 0 — so this instance needs the general theorem, not the M2
+one).  The grading is not defined in the spec file; existence is a separate statement.  Not attempted:
+x² + y³ + z⁵ with weights (15,10,6).
+verify.sh (draft), last lines: `coverage: 101 targets proved / 101 propositions stated`,
+`DRAFT PASS: 101 targets (not yet 'verified': spec review pending)`.
