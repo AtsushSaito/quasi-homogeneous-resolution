@@ -15,6 +15,7 @@ human direction and has not been refereed. The author field is a placeholder (`\
 | `main.tex` | the paper (amsart, one file) |
 | `refs.bib` | bibliography (BibTeX, 59 entries; not all are cited — BibTeX prints only the cited ones) |
 | `main.pdf` | built output (30 pages at the time of writing) |
+| `summary-ja.md` | Japanese summary of the results (setting, Theorems A–D, Corollaries E–F, examples, caveats) |
 
 ## Build
 
