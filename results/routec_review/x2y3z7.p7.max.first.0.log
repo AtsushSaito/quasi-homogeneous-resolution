@@ -1,0 +1,20 @@
+== x2y3z7  p=7  weights={21, 14, 6}  mode=max/first
+start: F = x^2 + y^3 + z^7   (r_max,|N|) = (7,1)
+step 1: r=7  P0 nonvanishing {x,y}  omega!=0: z:6 s:6  F'' = x^2 + y^3 + z^7*t1^6
+   (r_max,|N|) = (6,1)   [p | r]
+step 2: r=6  P0 nonvanishing {x,y,z}  omega!=0: t1:1  F'' = x^2 + y^3 + z^7*t1^6*t2
+   (r_max,|N|) = (3,1)
+step 3: r=3  P0 nonvanishing {x,z,t1,t2}  omega!=0: y:2 s:2  F'' = x^2 + y^3*t3^2 + z^7*t1^6*t2
+   (r_max,|N|) = (2,2)
+step 4: r=2  P0 nonvanishing {x,y,z,t1,t2}  omega!=0: t3:1  F'' = x^2 + y^3*t3^2*t4 + z^7*t1^6*t2
+   (r_max,|N|) = (2,1)
+step 5: r=2  P0 nonvanishing {y,z,t1,t2,t3,t4}  omega!=0: x:1 s:1  F'' = x^2*t5 + y^3*t3^2*t4 + z^7*t1^6*t2
+   (r_max,|N|) = (1,0)
+final: 9 generators, rank 6, F = x^2*t5 + y^3*t3^2*t4 + z^7*t1^6*t2
+   U_chi strata: 14; G strata: 14 (U_chi = G)
+   charts (minimal realised semistable strata): 6
+   chart, vanishing {s,t5}: k[z_0..z_1, w^(+-1) x1]/(ww_0^8+ww_0^7+zz_1)  singular=false
+   chart, vanishing {x,t5}: k[z_0..z_1, w^(+-1) x1]/(zz_0^2*zz_1*ww_0^7+ww_0+1)  singular=false
+   chart, vanishing {s,t4}: k[z_0..z_1, w^(+-1) x1]/(zz_1+ww_0+1)  singular=false
+   chart, vanishing {y,t4}: k[z_0..z_1, w^(+-1) x1]/(zz_0^3*zz_1*ww_0^7+ww_0+1)  singular=false
+RESULT x2y3z7 p=7 max/first: steps=5 failures=0

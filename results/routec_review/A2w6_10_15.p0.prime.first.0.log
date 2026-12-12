@@ -1,0 +1,24 @@
+== A2w6_10_15  p=0  weights={6, 10, 15}  mode=prime/first
+start: F = 0   (r_max,|N|) = (15,1)
+step 1: r=3  P0 nonvanishing {z}  omega!=0: y:1 s:2  F'' = 0
+   (r_max,|N|) = (10,2)
+step 2: r=2  P0 nonvanishing {z,s}  omega!=0: y:1 t1:1  F'' = 0
+   (r_max,|N|) = (10,1)
+step 3: r=2  P0 nonvanishing {y,t1,t2}  omega!=0: z:1 s:1  F'' = 0
+   (r_max,|N|) = (5,4)
+step 4: r=5  P0 nonvanishing {y,z,t1,t2}  omega!=0: x:4 s:1  F'' = 0
+   (r_max,|N|) = (5,3)
+step 5: r=5  P0 nonvanishing {y,s,t1,t2,t4}  omega!=0: x:3 z:3 t3:4  F'' = 0
+   (r_max,|N|) = (5,2)
+step 6: r=5  P0 nonvanishing {y,z,s,t3,t4,t5}  omega!=0: x:4 t1:2 t2:4  F'' = 0
+   (r_max,|N|) = (5,1)
+step 7: r=5  P0 nonvanishing {z,s,t1,t3,t4,t5,t6}  omega!=0: x:2 y:4 t2:4  F'' = 0
+   (r_max,|N|) = (4,4)
+step 8: r=2  P0 nonvanishing {y,z,s,t1,t3,t4,t5,t6}  omega!=0: t7:1  F'' = 0
+   (r_max,|N|) = (4,3)
+step 9: r=2  P0 nonvanishing {x,y,z,s,t3,t4,t5,t7,t8}  omega!=0: t6:1  F'' = 0
+   (r_max,|N|) = (4,2)
+step 10: r=2  P0 nonvanishing {y,s,t1,t2,t3,t4,t6,t7,t8,t9}  omega!=0: x:1 z:1 t5:1  F'' = 0
+   (r_max,|N|) = (4,1)
+step 11: r=2  P0 nonvanishing {x,y,z,t1,t2,t5,t6,t7,t8,t9,t10}  omega!=0: s:1 t4:1  F'' = 0
+INCOMPLETE: run stopped by the reviewer (too slow: 2^N strata in pure M2); no FAIL line up to here

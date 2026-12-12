@@ -1,0 +1,3 @@
+CONE 4quinticB p=5 dim Y = 3; omega_Y = cotangentSheaf(3, Y), rank 1
+TIME LIMIT 300 s reached: the M2 run was stopped
+CONE no result (limit 300 s or error)

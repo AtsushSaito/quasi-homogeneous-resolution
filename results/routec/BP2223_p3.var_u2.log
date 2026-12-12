@@ -1,0 +1,21 @@
+START	BP2223_p3	p=3	w={3, 3, 3, 2}	gens={x^2 + y^2 + z^2 + u^3}	phase=iter	rchoice=max	umult=-1	pick=first	stopat=-1	prunecert=0
+A4	BP2223_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	BP2223_p3	step=0	N=5	rank=1	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=22	rmax=3	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.570742
+GOOD	BP2223_p3	step=0	vars=x,y,z,u,s	degs={{3}, {3}, {3}, {2}, {-1}}	G=x y z u
+IDEAL	BP2223_p3	step=0	ideal(u^3+x^2+y^2+z^2)
+STEP	BP2223_p3	step=1	P0={x,y,z}	indexP0=3	r=3	omega={0, 0, 0, 1, 1}	p|r=true
+STAGE	BP2223_p3	step=1	N=6	rank=2	dim=5	dimPredicted=5	numgensI=1	goodStrataNonempty=30	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={12, 3}	nLambda=3	sec=.902509
+GOOD	BP2223_p3	step=1	vars=x,y,z,u,s,t1	degs={{3, 0}, {3, 0}, {3, 0}, {2, 1}, {-1, 1}, {0, -3}}	G=x*u x*s y*u y*s z*u z*s u*t1
+IDEAL	BP2223_p3	step=1	ideal(u^3*t1+x^2+y^2+z^2)
+FINAL	BP2223_p3	steps=1	free=true	measureAlwaysDropped=true	nCharts=7	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={12, 3}	rList={3}	anyP|r=true	sec=1.59071
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	BP2223_p3	{x,u}	slice at {x,u}	dim=3	smooth=true	ideal=ideal(y^2+z^2+t1+1)	sec=.008456
+CHART	BP2223_p3	{x,s}	slice at {x,s}	dim=3	smooth=true	ideal=ideal(u^3*t1+y^2+z^2+1)	sec=.010016
+CHART	BP2223_p3	{y,u}	slice at {y,u}	dim=3	smooth=true	ideal=ideal(x^2+z^2+t1+1)	sec=.058715
+CHART	BP2223_p3	{y,s}	slice at {y,s}	dim=3	smooth=true	ideal=ideal(u^3*t1+x^2+z^2+1)	sec=.009381
+CHART	BP2223_p3	{z,u}	slice at {z,u}	dim=3	smooth=true	ideal=ideal(x^2+y^2+t1+1)	sec=.0073
+CHART	BP2223_p3	{z,s}	slice at {z,s}	dim=3	smooth=true	ideal=ideal(u^3*t1+x^2+y^2+1)	sec=.012093
+CHART	BP2223_p3	{u,t1}	index=2	covered by 3 strata charts, slices at {x,u} {y,u} {z,u}	smooth=true	sec=.088915
+RESULT	BP2223_p3	steps=1	free=true	charts=7	empty=0	sliceSmooth=7	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=1.79537
+END	BP2223_p3	phase=iter	sec=1.7957

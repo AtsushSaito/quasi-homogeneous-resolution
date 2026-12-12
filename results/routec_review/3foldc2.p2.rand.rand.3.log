@@ -1,0 +1,14 @@
+== 3foldc2  p=2  weights={3, 3, 3, 2}  mode=rand/rand
+start: F = x*y + z^2 + w^3   (r_max,|N|) = (3,1)
+step 1: r=3  P0 nonvanishing {x,y,z}  omega!=0: w:2 s:2  F'' = x*y + z^2 + w^3*t1^2
+   (r_max,|N|) = (2,1)
+step 2: r=2  P0 nonvanishing {y,w}  omega!=0: t1:1  F'' = x*y + z^2 + w^3*t1^2*t2
+   (r_max,|N|) = (1,0)   [p | r]
+final: 7 generators, rank 3, F = x*y + z^2 + w^3*t1^2*t2
+   U_chi strata: 22; G strata: 22 (U_chi = G)
+   charts (minimal realised semistable strata): 5
+   chart, vanishing {y,z,s,t2}: k[z_0..z_3, w^(+-1) x0]/(zz_1^2+zz_0+zz_3)  singular=false
+   chart, vanishing {x,z,s,t2}: k[z_0..z_3, w^(+-1) x0]/(zz_1^2+zz_0+zz_3)  singular=false
+   chart, vanishing {y,z,w,t2}: k[z_0..z_3, w^(+-1) x0]/(zz_2^3*zz_3+zz_1^2+zz_0)  singular=false
+   chart, vanishing {x,z,w,t2}: k[z_0..z_3, w^(+-1) x0]/(zz_2^3*zz_3+zz_1^2+zz_0)  singular=false
+RESULT 3foldc2 p=2 rand/rand: steps=2 failures=0

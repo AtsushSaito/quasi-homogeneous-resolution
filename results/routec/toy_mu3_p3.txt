@@ -1,0 +1,24 @@
+TOY	p=3	step=0	degs={{1}, {2}, {3}, {-3}}	ideal=ideal(u*ui-1)	G=	singOnGood=0
+TOYSTRATUM	step=0	{x1,x2,u,ui}	index=1
+TOYSTRATUM	step=0	{x1,u,ui}	index=1
+TOYSTRATUM	step=0	{x2,u,ui}	index=1
+TOYSTRATUM	step=0	{u,ui}	index=3
+TOYSTEP	P0={u,ui}	index=3	r=3	omega={1, 2, 0, 0}
+TOY	p=3	step=1	degs={{1, 1}, {2, 2}, {3, 0}, {-3, 0}, {0, -3}}	ideal=ideal(u*ui-1)	G=x1 x2	singOnGood=0
+TOYSTRATUM	step=1	{x1,x2,u,ui,t1}	index=1
+TOYSTRATUM	step=1	{x1,x2,u,ui}	index=1
+TOYSTRATUM	step=1	{x1,u,ui,t1}	index=1
+TOYSTRATUM	step=1	{x1,u,ui}	index=1
+TOYSTRATUM	step=1	{x2,u,ui,t1}	index=1
+TOYSTRATUM	step=1	{x2,u,ui}	index=2
+TOYSTEP	P0={x2,u,ui}	index=2	r=2	omega={1, 0, 0, 0, 1}
+TOY	p=3	step=2	degs={{1, 1, 1}, {2, 2, 0}, {3, 0, 0}, {-3, 0, 0}, {0, -3, 1}, {0, 0, -2}}	ideal=ideal(u*ui-1)	G=x1*t2 x1*x2 x2*t1	singOnGood=0
+TOYSTRATUM	step=2	{x1,x2,u,ui,t1,t2}	index=1
+TOYSTRATUM	step=2	{x1,x2,u,ui,t1}	index=1
+TOYSTRATUM	step=2	{x1,x2,u,ui,t2}	index=1
+TOYSTRATUM	step=2	{x1,x2,u,ui}	index=1
+TOYSTRATUM	step=2	{x1,u,ui,t1,t2}	index=1
+TOYSTRATUM	step=2	{x1,u,ui,t2}	index=1
+TOYSTRATUM	step=2	{x2,u,ui,t1,t2}	index=1
+TOYSTRATUM	step=2	{x2,u,ui,t1}	index=1
+TOYEND	steps=2	free=true

@@ -1,0 +1,8 @@
+CONE segP1P2 p=3 dim Y = 3; omega_Y = cotangentSheaf(3, Y), rank 1
+CONE O     i=1 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=2 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=3 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=2 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=3 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT segP1P2 3 O [0,0,0] W [0,0,0]

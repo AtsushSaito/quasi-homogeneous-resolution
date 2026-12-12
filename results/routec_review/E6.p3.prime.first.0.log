@@ -1,0 +1,16 @@
+== E6  p=3  weights={4, 3, 6}  mode=prime/first
+start: F = x^3 + y^4 + z^2   (r_max,|N|) = (3,1)
+step 1: r=3  P0 nonvanishing {y,z}  omega!=0: x:1 s:2  F'' = x^3*t1 + y^4 + z^2
+   (r_max,|N|) = (2,2)   [p | r]
+step 2: r=2  P0 nonvanishing {y,z,s}  omega!=0: x:1 t1:1  F'' = x^3*t1*t2^2 + y^4 + z^2
+   (r_max,|N|) = (2,1)
+step 3: r=2  P0 nonvanishing {x,z,t1,t2}  omega!=0: y:1 s:1  F'' = x^3*t1*t2^2 + y^4*t3^2 + z^2
+   (r_max,|N|) = (1,0)
+final: 7 generators, rank 4, F = x^3*t1*t2^2 + y^4*t3^2 + z^2
+   U_chi strata: 14; G strata: 14 (U_chi = G)
+   charts (minimal realised semistable strata): 6
+   chart, vanishing {s,t3}: k[z_0..z_1, w^(+-1) x1]/(zz_1^2+ww_0+1)  singular=false
+   chart, vanishing {y,t3}: k[z_0..z_1, w^(+-1) x1]/(zz_0^4*zz_1^2*ww_0+ww_0+1)  singular=false
+   chart, vanishing {t1,t2}: k[z_0..z_1, w^(+-1) x1]/(zz_0*zz_1^2*ww_0^2+ww_0^2+1)  singular=false
+   chart, vanishing {x,t2}: k[z_0..z_1, w^(+-1) x1]/(zz_0^3*zz_1^2+ww_0^2+1)  singular=false
+RESULT E6 p=3 prime/first: steps=3 failures=0

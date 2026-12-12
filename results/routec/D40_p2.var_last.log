@@ -1,0 +1,19 @@
+START	D40_p2	p=2	w={2, 2, 3}	gens={z^2 + x^2*y + x*y^2}	phase=iter	rchoice=max	umult=1	pick=last	stopat=-1	prunecert=0
+A4	D40_p2	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	D40_p2	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=2	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.161717
+GOOD	D40_p2	step=0	vars=x,y,z,s	degs={{2}, {2}, {3}, {-1}}	G=x y z
+IDEAL	D40_p2	step=0	ideal(x^2*y+x*y^2+z^2)
+STEP	D40_p2	step=1	P0={y}	indexP0=2	r=2	omega={0, 0, 1, 1}	p|r=true
+STAGE	D40_p2	step=1	N=5	rank=2	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=14	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={8, 2}	nLambda=3	sec=.32289
+GOOD	D40_p2	step=1	vars=x,y,z,s,t1	degs={{2, 0}, {2, 0}, {3, 1}, {-1, 1}, {0, -2}}	G=x*z x*s y*z y*s z*t1
+IDEAL	D40_p2	step=1	ideal(x^2*y+x*y^2+z^2*t1)
+FINAL	D40_p2	steps=1	free=true	measureAlwaysDropped=true	nCharts=5	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={8, 2}	rList={2}	anyP|r=true	sec=.628915
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	D40_p2	{x,z}	slice at {x,z}	dim=2	smooth=true	ideal=ideal(y^2+y+t1)	sec=.007942
+CHART	D40_p2	{x,s}	slice at {x,s}	dim=2	smooth=true	ideal=ideal(z^2*t1+y^2+y)	sec=.007526
+CHART	D40_p2	{y,z}	slice at {y,z}	dim=2	smooth=true	ideal=ideal(x^2+x+t1)	sec=.05291
+CHART	D40_p2	{y,s}	slice at {y,s}	dim=2	smooth=true	ideal=ideal(z^2*t1+x^2+x)	sec=.016861
+CHART	D40_p2	{z,t1}	index=3	covered by 1 strata charts, slices at {x,z}	smooth=true	sec=.021121
+RESULT	D40_p2	steps=1	free=true	charts=5	empty=0	sliceSmooth=5	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=.745504
+END	D40_p2	phase=iter	sec=.745825

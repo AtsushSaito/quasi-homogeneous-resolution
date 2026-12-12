@@ -1,0 +1,43 @@
+START	E7_p3	p=3	w={6, 4, 9}	gens={z^2 + x^3 + x*y^3}	phase=iter	rchoice=prime	umult=1	pick=first	stopat=-1	prunecert=0
+A4	E7_p3	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	E7_p3	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=4	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.227999
+GOOD	E7_p3	step=0	vars=x,y,z,s	degs={{6}, {4}, {9}, {-1}}	G=x y z
+IDEAL	E7_p3	step=0	ideal(x*y^3+x^3+z^2)
+STEP	E7_p3	step=1	P0={y}	indexP0=4	r=2	omega={0, 0, 1, 1}	p|r=false
+STAGE	E7_p3	step=1	N=5	rank=2	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=12	rmax=3	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={20, 2}	nLambda=3	sec=.315062
+GOOD	E7_p3	step=1	vars=x,y,z,s,t1	degs={{6, 0}, {4, 0}, {9, 1}, {-1, 1}, {0, -2}}	G=x*z x*s y*z y*s z*t1
+IDEAL	E7_p3	step=1	ideal(x*y^3+x^3+z^2*t1)
+STEP	E7_p3	step=2	P0={x,z,t1}	indexP0=3	r=3	omega={0, 1, 0, 2, 0}	p|r=true
+STAGE	E7_p3	step=2	N=6	rank=3	dim=5	dimPredicted=5	numgensI=1	goodStrataNonempty=14	rmax=2	nTopLattices=3	measureDropped=true	singOnGood=none	I3maximalNonGood=6	I3withoutCertificate=0	chi={600, 60, 3}	nLambda=7	sec=.502031
+GOOD	E7_p3	step=2	vars=x,y,z,s,t1,t2	degs={{6, 0, 0}, {4, 0, 1}, {9, 1, 0}, {-1, 1, 2}, {0, -2, 0}, {0, 0, -3}}	G=x*y*z x*z*s x*s*t2 y*z*t2 y*s*t2 y*z*t1 z*s*t1
+IDEAL	E7_p3	step=2	ideal(x*y^3*t2+x^3+z^2*t1)
+STEP	E7_p3	step=3	P0={x,z,s,t1}	indexP0=2	r=2	omega={0, 1, 0, 0, 0, 1}	p|r=false
+STAGE	E7_p3	step=3	N=7	rank=4	dim=6	dimPredicted=6	numgensI=1	goodStrataNonempty=16	rmax=2	nTopLattices=2	measureDropped=true	singOnGood=none	I3maximalNonGood=10	I3withoutCertificate=0	chi={12000, 1200, 60, 2}	nLambda=15	sec=.70885
+GOOD	E7_p3	step=3	vars=x,y,z,s,t1,t2,t3	degs={{6, 0, 0, 0}, {4, 0, 1, 1}, {9, 1, 0, 0}, {-1, 1, 2, 0}, {0, -2, 0, 0}, {0, 0, -3, 1}, {0, 0, 0, -2}}	G=x*y*z*t3 x*y*z*s x*z*s*t2 x*s*t2*t3 y*z*t2*t3 y*s*t2*t3 y*z*t1*t3 y*z*s*t1 z*s*t1*t2
+IDEAL	E7_p3	step=3	ideal(x*y^3*t2*t3^2+x^3+z^2*t1)
+STEP	E7_p3	step=4	P0={y,z,t2,t3}	indexP0=2	r=2	omega={1, 0, 0, 1, 1, 0, 0}	p|r=false
+STAGE	E7_p3	step=4	N=8	rank=5	dim=7	dimPredicted=7	numgensI=1	goodStrataNonempty=18	rmax=2	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=15	I3withoutCertificate=0	chi={240000, 24000, 1200, 40, 2}	nLambda=31	sec=.853319
+GOOD	E7_p3	step=4	vars=x,y,z,s,t1,t2,t3,t4	degs={{6, 0, 0, 0, 1}, {4, 0, 1, 1, 0}, {9, 1, 0, 0, 0}, {-1, 1, 2, 0, 1}, {0, -2, 0, 0, 1}, {0, 0, -3, 1, 0}, {0, 0, 0, -2, 0}, {0, 0, 0, 0, -2}}	G=x*y*z*t3*t4 x*y*z*s*t4 x*z*s*t2*t4 x*s*t2*t3*t4 x*y*z*t2*t3 y*z*s*t2*t3 y*z*t1*t2*t3 y*s*t2*t3*t4 y*z*t1*t3*t4 y*z*s*t1*t4 z*s*t1*t2*t4
+IDEAL	E7_p3	step=4	ideal(x*y^3*t2*t3^2+x^3*t4+z^2*t1)
+STEP	E7_p3	step=5	P0={y,s,t2,t3,t4}	indexP0=2	r=2	omega={1, 0, 1, 0, 1, 0, 0, 0}	p|r=false
+STAGE	E7_p3	step=5	N=9	rank=6	dim=8	dimPredicted=8	numgensI=1	goodStrataNonempty=20	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=21	I3withoutCertificate=0	chi={4800000, 480000, 24000, 800, 40, 2}	nLambda=63	sec=1.26641
+GOOD	E7_p3	step=5	vars=x,y,z,s,t1,t2,t3,t4,t5	degs={{6, 0, 0, 0, 1, 1}, {4, 0, 1, 1, 0, 0}, {9, 1, 0, 0, 0, 1}, {-1, 1, 2, 0, 1, 0}, {0, -2, 0, 0, 1, 1}, {0, 0, -3, 1, 0, 0}, {0, 0, 0, -2, 0, 0}, {0, 0, 0, 0, -2, 0}, {0, 0, 0, 0, 0, -2}}	G=x*y*z*t3*t4*t5 x*y*z*s*t4*t5 x*z*s*t2*t4*t5 x*s*t2*t3*t4*t5 x*y*z*t2*t3*t5 y*z*s*t2*t3*t5 y*z*t1*t2*t3*t5 x*y*s*t2*t3*t4 y*z*s*t2*t3*t4 y*s*t1*t2*t3*t4 y*z*t1*t3*t4*t5 y*z*s*t1*t4*t5 z*s*t1*t2*t4*t5
+IDEAL	E7_p3	step=5	ideal(x*y^3*t2*t3^2+x^3*t4*t5+z^2*t1*t5)
+FINAL	E7_p3	steps=5	free=true	measureAlwaysDropped=true	nCharts=13	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={4800000, 480000, 24000, 800, 40, 2}	rList={2, 3, 2, 2, 2}	anyP|r=true	sec=4.49827
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	E7_p3	{x,y,z,t3,t4,t5}	slice at {x,y,z,t3,t4,t5}	dim=2	smooth=true	ideal=ideal(t1+t2+1)	sec=.00861
+CHART	E7_p3	{x,y,z,s,t4,t5}	slice at {x,y,z,s,t4,t5}	dim=2	smooth=true	ideal=ideal(t2*t3^2+t1+1)	sec=.016415
+CHART	E7_p3	{x,z,s,t2,t4,t5}	slice at {x,z,s,t2,t4,t5}	dim=2	smooth=true	ideal=ideal(y^3*t3^2+t1+1)	sec=.057547
+CHART	E7_p3	{x,s,t2,t3,t4,t5}	index=3	covered by 2 strata charts, slices at {x,y,s,t2,t3,t4} {x,z,s,t1,t2,t3}	smooth=true	sec=.031849
+CHART	E7_p3	{x,y,z,t2,t3,t5}	slice at {x,y,z,t2,t3,t5}	dim=2	smooth=true	ideal=ideal(t1+t4+1)	sec=.008665
+CHART	E7_p3	{y,z,s,t2,t3,t5}	slice at {y,z,s,t2,t3,t5}	dim=2	smooth=true	ideal=ideal(x^3*t4+x+t1)	sec=.008269
+CHART	E7_p3	{y,z,t1,t2,t3,t5}	slice at {y,z,t1,t2,t3,t5}	dim=2	smooth=true	ideal=ideal(x^3*t4+x+1)	sec=.055604
+CHART	E7_p3	{x,y,s,t2,t3,t4}	slice at {x,y,s,t2,t3,t4}	dim=2	smooth=true	ideal=ideal(z^2*t1*t5+t5+1)	sec=.00873
+CHART	E7_p3	{y,z,s,t2,t3,t4}	slice at {y,z,s,t2,t3,t4}	dim=2	smooth=true	ideal=ideal(x^3*t5+t1*t5+x)	sec=.013234
+CHART	E7_p3	{y,s,t1,t2,t3,t4}	slice at {y,s,t1,t2,t3,t4}	dim=2	smooth=true	ideal=ideal(x^3*t5+z^2*t5+x)	sec=.015141
+CHART	E7_p3	{y,z,t1,t3,t4,t5}	index=3	covered by 1 strata charts, slices at {x,y,z,t1,t3,t5}	smooth=true	sec=.063977
+CHART	E7_p3	{y,z,s,t1,t4,t5}	index=3	covered by 1 strata charts, slices at {x,y,z,s,t1,t5}	smooth=true	sec=.023595
+CHART	E7_p3	{z,s,t1,t2,t4,t5}	index=3	covered by 1 strata charts, slices at {x,z,s,t1,t2,t5}	smooth=true	sec=.029532
+RESULT	E7_p3	steps=5	free=true	charts=13	empty=0	sliceSmooth=13	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=4.85554
+END	E7_p3	phase=iter	sec=4.85585

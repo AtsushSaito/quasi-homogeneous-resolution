@@ -1,0 +1,5 @@
+.lake/
+audit.out
+scripts/.Audit.generated.lean
+nonvacuous.out
+scripts/.Nonvacuous.generated.lean

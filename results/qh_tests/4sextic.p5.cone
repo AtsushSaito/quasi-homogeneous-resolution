@@ -1,0 +1,8 @@
+CONE 4sextic p=5 dim Y = 3; omega_Y = cotangentSheaf(3, Y), rank 1
+CONE O     i=1 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=2 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=3 n=0..8: {5, 1, 0, 0, 0, 0, 0, 0, 0} total 6
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=2 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=3 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT 4sextic 5 O [0,0,6] W [0,0,0]

@@ -1,0 +1,4 @@
+CONE cubic p=7 dim Y = 1; omega_Y = cotangentSheaf(1, Y), rank 1
+CONE O     i=1 n=0..8: {1, 0, 0, 0, 0, 0, 0, 0, 0} total 1
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT cubic 7 O [1] W [0]

@@ -1,0 +1,55 @@
+START	wci2345a_p5	p=5	w={2, 3, 4, 5}	gens={y*u + z^2 + x^4, z*u + y^3 + x^3*y}	phase=exc	rchoice=max	umult=1	pick=first	stopat=-1	prunecert=0
+A4	wci2345a_p5	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	wci2345a_p5	step=0	N=5	rank=1	dim=3	dimPredicted=3	numgensI=2	goodStrataNonempty=12	rmax=5	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.354748
+GOOD	wci2345a_p5	step=0	vars=x,y,z,u,s	degs={{2}, {3}, {4}, {5}, {-1}}	G=x y z u
+IDEAL	wci2345a_p5	step=0	ideal(x^4+z^2+y*u,x^3*y+y^3+z*u)
+STEP	wci2345a_p5	step=1	P0={u}	indexP0=5	r=5	omega={2, 3, 4, 0, 4}	p|r=true
+STAGE	wci2345a_p5	step=1	N=6	rank=2	dim=4	dimPredicted=4	numgensI=5	goodStrataNonempty=14	rmax=4	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=3	I3withoutCertificate=0	chi={30, 5}	nLambda=3	sec=.664655
+GOOD	wci2345a_p5	step=1	vars=x,y,z,u,s,t1	degs={{2, 2}, {3, 3}, {4, 4}, {5, 0}, {-1, 4}, {0, -5}}	G=x*t1 y*t1 z*t1 x*u y*u z*u u*s
+IDEAL	wci2345a_p5	step=1	ideal(x*y^3*t1-y*z^2*t1-y^2*u+x*z*u,x^3*y*t1+y^3*t1+z*u,x^4*t1+z^2*t1+y*u,x^3*y^2-x^4*z+y^4-z^3,y^5*t1+x^2*y*z^2*t1+x^2*y^2*u-x^3*z*u+y^2*z*u)
+STEP	wci2345a_p5	step=2	P0={u,s}	indexP0=4	r=4	omega={2, 1, 0, 0, 0, 1}	p|r=false
+STAGE	wci2345a_p5	step=2	N=7	rank=3	dim=5	dimPredicted=5	numgensI=8	goodStrataNonempty=16	rmax=2	nTopLattices=2	measureDropped=true	singOnGood=none	I3maximalNonGood=6	I3withoutCertificate=0	chi={720, 120, 4}	nLambda=7	sec=1.64626
+GOOD	wci2345a_p5	step=2	vars=x,y,z,u,s,t1,t2	degs={{2, 2, 2}, {3, 3, 1}, {4, 4, 0}, {5, 0, 0}, {-1, 4, 0}, {0, -5, 1}, {0, 0, -4}}	G=x*t1*t2 y*t1*t2 z*t1*t2 x*u*t2 y*u*t2 x*z*u y*z*u z*u*t1 x*u*s y*u*s u*s*t1
+IDEAL	wci2345a_p5	step=2	ideal(x*y^3*t1*t2-y*z^2*t1-y^2*u+x*z*u,x^3*y*t1*t2^2+y^3*t1*t2+z*u,x^4*t1*t2^2+z^2*t1+y*u,x^3*y^2*t2^2-x^4*z*t2^2+y^4*t2-z^3,y^5*t1*t2+x^2*y*z^2*t1*t2+x^2*y^2*u*t2-x^3*z*u*t2+y^2*z*u,x^3*y^4*u*t2-x^4*y^2*z*u*t2+y^5*z^2*t1+x^2*y*z^4*t1+y^6*u+x^2*y^2*z^2*u-x^3*z^3*u,y^5*z^3*t1^2+x^2*y*z^5*t1^2+x^4*y^3*u^2*t2-x^5*y*z*u^2*t2+y^6*z*u*t1+x*y^4*z^2*u*t1+2*x^2*y^2*z^3*u*t1-x^3*z^4*u*t1+x*y^5*u^2+x^2*y^3*z*u^2-x^3*y*z^2*u^2,y^6*z^2*t1^2+x^2*y^2*z^4*t1^2+y^7*u*t1+2*x^2*y^3*z^2*u*t1-2*x^3*y*z^3*u*t1+x^2*y^4*u^2-2*x^3*y^2*z*u^2+x^4*z^2*u^2)
+STEP	wci2345a_p5	step=3	P0={x,z,t1,t2}	indexP0=2	r=2	omega={0, 1, 0, 1, 1, 0, 0}	p|r=false
+STAGE	wci2345a_p5	step=3	N=8	rank=4	dim=6	dimPredicted=6	numgensI=7	goodStrataNonempty=18	rmax=2	nTopLattices=1	measureDropped=true	singOnGood=none	I3maximalNonGood=10	I3withoutCertificate=0	chi={8640, 1440, 48, 2}	nLambda=15	sec=2.191
+GOOD	wci2345a_p5	step=3	vars=x,y,z,u,s,t1,t2,t3	degs={{2, 2, 2, 0}, {3, 3, 1, 1}, {4, 4, 0, 0}, {5, 0, 0, 1}, {-1, 4, 0, 1}, {0, -5, 1, 0}, {0, 0, -4, 0}, {0, 0, 0, -2}}	G=x*y*t1*t2 x*u*t1*t2 x*s*t1*t2 y*t1*t2*t3 y*z*t1*t2 z*u*t1*t2 z*s*t1*t2 x*u*t2*t3 y*u*t2*t3 x*z*u*t3 y*z*u*t3 z*u*t1*t3 x*u*s*t3 y*u*s*t3 u*s*t1*t3
+IDEAL	wci2345a_p5	step=3	ideal(x*y^3*t1*t2*t3-y*z^2*t1-y^2*u*t3+x*z*u,x^3*y*t1*t2^2+y^3*t1*t2*t3+z*u,x^4*t1*t2^2+z^2*t1+y*u*t3,x^3*y^2*t2^2*t3-x^4*z*t2^2+y^4*t2*t3^2-z^3,x^3*y*z^2*t1*t2+x^3*y^2*u*t2*t3-x^4*z*u*t2+y^3*z^2*t1*t3+y^4*u*t3^2,y^5*t1*t2*t3^2+x^2*y*z^2*t1*t2+x^2*y^2*u*t2*t3-x^3*z*u*t2+y^2*z*u*t3,x^4*y^2*z*u*t1*t2*t3-y^5*z^2*t1^2*t3^2-y^6*u*t1*t3^3-x^2*y*z^4*t1^2-2*x^2*y^2*z^2*u*t1*t3-x^2*y^3*u^2*t3^2+x^3*z^3*u*t1+x^3*y*z*u^2*t3)
+STEP	wci2345a_p5	step=4	P0={x,u,s,t2,t3}	indexP0=2	r=2	omega={0, 1, 0, 0, 0, 1, 0, 0}	p|r=false
+STAGE	wci2345a_p5	step=4	N=9	rank=5	dim=7	dimPredicted=7	numgensI=4	goodStrataNonempty=18	rmax=1	nTopLattices=0	measureDropped=true	singOnGood=none	I3maximalNonGood=13	I3withoutCertificate=0	chi={103680, 17280, 576, 24, 2}	nLambda=31	sec=2.30213
+GOOD	wci2345a_p5	step=4	vars=x,y,z,u,s,t1,t2,t3,t4	degs={{2, 2, 2, 0, 0}, {3, 3, 1, 1, 1}, {4, 4, 0, 0, 0}, {5, 0, 0, 1, 0}, {-1, 4, 0, 1, 0}, {0, -5, 1, 0, 1}, {0, 0, -4, 0, 0}, {0, 0, 0, -2, 0}, {0, 0, 0, 0, -2}}	G=x*y*t1*t2*t4 x*u*t1*t2*t4 x*s*t1*t2*t4 y*t1*t2*t3*t4 y*z*t1*t2*t4 z*u*t1*t2*t4 z*s*t1*t2*t4 x*y*u*t2*t3 x*u*t1*t2*t3 y*u*t2*t3*t4 x*y*z*u*t3 x*z*u*t1*t3 y*z*u*t3*t4 z*u*t1*t3*t4 x*y*u*s*t3 x*u*s*t1*t3 y*u*s*t3*t4 u*s*t1*t3*t4
+IDEAL	wci2345a_p5	step=4	ideal(x^4*t1*t2^2+z^2*t1+y*u*t3,x^3*y*t1*t2^2*t4+y^3*t1*t2*t3*t4^2+z*u,x^3*y^2*t2^2*t3*t4+y^4*t2*t3^2*t4^2-x^4*z*t2^2-z^3,x^3*y*z^2*t1*t2*t4+x^3*y^2*u*t2*t3*t4+y^3*z^2*t1*t3*t4^2+y^4*u*t3^2*t4^2-x^4*z*u*t2)
+FINAL	wci2345a_p5	steps=4	free=true	measureAlwaysDropped=true	nCharts=18	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={103680, 17280, 576, 24, 2}	rList={5, 4, 2, 2}	anyP|r=true	sec=7.71548
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	wci2345a_p5	{x,y,t1,t2,t4}	slice at {x,y,t1,t2,t4}	dim=2	smooth=true	ideal=ideal(z*u+t3+1,z^2+u*t3+1)	sec=.013867
+CHART	wci2345a_p5	{x,u,t1,t2,t4}	slice at {x,u,t1,t2,t4}	dim=2	smooth=true	ideal=ideal(z^2+y*t3+1,y^3*t3+y+z)	sec=.009799
+CHART	wci2345a_p5	{x,s,t1,t2,t4}	slice at {x,s,t1,t2,t4}	dim=2	smooth=true	ideal=ideal(y*u*t3+z^2+1,y^3*t3+z*u+y)	sec=.015688
+CHART	wci2345a_p5	{y,t1,t2,t3,t4}	index=3	covered by 3 strata charts, slices at {x,y,z,t1,t3} {x,y,u,t1,t2} {y,z,u,t1,t4}	smooth=true	sec=.140812
+CHART	wci2345a_p5	{y,z,t1,t2,t4}	index=2	covered by 3 strata charts, slices at {x,y,z,u,t1} {x,y,z,t1,t3} {y,z,u,t1,t4}	smooth=true	sec=.193926
+CHART	wci2345a_p5	{z,u,t1,t2,t4}	index=2	covered by 2 strata charts, slices at {x,y,z,u,t1} {y,z,u,t1,t4}	smooth=true	sec=.072843
+CHART	wci2345a_p5	{z,s,t1,t2,t4}	index=2	covered by 2 strata charts, slices at {x,z,s,t1,t4} {y,z,u,s,t4}	smooth=true	sec=.230119
+CHART	wci2345a_p5	{x,y,u,t2,t3}	slice at {x,y,u,t2,t3}	dim=2	smooth=true	ideal=ideal(t1*t4^2+t1*t4+z,z^2*t1+t1+1,z^3-t4^2+z-t4)	sec=.015024
+CHART	wci2345a_p5	{x,u,t1,t2,t3}	slice at {x,u,t1,t2,t3}	dim=2	smooth=true	ideal=ideal(z^2+y+1,y^3*t4^2+y*t4+z)	sec=.065298
+CHART	wci2345a_p5	{y,u,t2,t3,t4}	index=3	covered by 2 strata charts, slices at {x,y,u,t1,t2} {y,z,u,t1,t4}	smooth=true	sec=.109421
+CHART	wci2345a_p5	{x,y,z,u,t3}	slice at {x,y,z,u,t3}	dim=2	smooth=true	ideal=ideal(t2^2*t4+t2*t4^2-t2^2-1,t1*t2*t4+t1*t4^2+t2*t4+t4^2-t2,t1*t2^2+t1+1)	sec=.012098
+CHART	wci2345a_p5	{x,z,u,t1,t3}	slice at {x,z,u,t1,t3}	dim=2	smooth=true	ideal=ideal(t2^2+y+1,y^3*t2*t4^2-y^2*t4-y*t4+1,y^4*t4^2+y^3*t4^2+y^2*t2*t4+y*t2*t4-t2)	sec=.011314
+CHART	wci2345a_p5	{y,z,u,t3,t4}	slice at {y,z,u,t3,t4}	dim=2	smooth=true	ideal=ideal(x^4*t2-x^3*t1*t2-x^3*t2-t1-1,x^3*t1*t2^2+t1*t2+1)	sec=.013105
+CHART	wci2345a_p5	{z,u,t1,t3,t4}	slice at {z,u,t1,t3,t4}	dim=2	smooth=true	ideal=ideal(x^3*y*t2^2+y^3*t2+1,x^4*t2^2+y+1,x^3*y^2*t2-x^4*t2+x^3*y*t2+y^4+y^3)	sec=.009285
+CHART	wci2345a_p5	{x,y,u,s,t3}	slice at {x,y,u,s,t3}	dim=2	smooth=true	ideal=ideal(z^2*t1+t1*t2^2+1,z^3+z*t2^2-t2^2*t4-t2*t4^2)	sec=.046691
+CHART	wci2345a_p5	{x,u,s,t1,t3}	slice at {x,u,s,t1,t3}	dim=2	smooth=true	ideal=ideal(z^2+t2^2+y,y^3*t2*t4^2+y*t2^2*t4+z)	sec=.008714
+CHART	wci2345a_p5	{y,u,s,t3,t4}	slice at {y,u,s,t3,t4}	dim=2	smooth=true	ideal=ideal(z^2*t1-x*t1*t2-x*z+1,x^3*t1*t2^2+t1*t2+z,x^4*z*t2^2-x^3*t2^2+z^3-t2,x^3*z^2*t1*t2-x^4*z*t2+x^3*t2+x*t1*t2+x*z)	sec=.00926
+CHART	wci2345a_p5	{u,s,t1,t3,t4}	slice at {u,s,t1,t3,t4}	dim=2	smooth=true	ideal=ideal(x^3*y*t2^2+y^3*t2+z,x^4*t2^2+z^2+y,x^3*y*z^2*t2+x^3*y^2*t2-x^4*z*t2+y^3*z^2+y^4)	sec=.01786
+RESULT	wci2345a_p5	steps=4	free=true	charts=18	empty=0	sliceSmooth=18	sliceSingular=0	hbSmooth=0	hbSingular=0	allChartsSmooth=true	fail=	sec=8.72516
+EXC	wci2345a_p5	field=GF(5^2)	components=5	dims(after quotient)={1, 1, 1, 1, 1}	sec=.649952
+EXCCOMP	wci2345a_p5	0	ideal(t4,z,x^4*t1*t2^2+y*u*t3)
+EXCCOMP	wci2345a_p5	1	ideal(t3,x^2*t2+2*z,y*z*t1*t4-x*u,x*y*t1*t2*t4+2*u)
+EXCCOMP	wci2345a_p5	2	ideal(t3,x^2*t2-2*z,y*z*t1*t4-x*u,x*y*t1*t2*t4-2*u)
+EXCCOMP	wci2345a_p5	3	ideal(t2,z,y)
+EXCCOMP	wci2345a_p5	4	ideal(s,x^4*t1*t2^2+z^2*t1+y*u*t3,x^3*y*t1*t2^2*t4+y^3*t1*t2*t3*t4^2+z*u,x^3*y^2*t2^2*t3*t4+y^4*t2*t3^2*t4^2-x^4*z*t2^2-z^3,x^3*y*z^2*t1*t2*t4+x^3*y^2*u*t2*t3*t4+y^3*z^2*t1*t3*t4^2+y^4*u*t3^2*t4^2-x^4*z*u*t2)
+EXCEDGE	wci2345a_p5	0	3	orbits(over this field)=1	dims={0}
+EXCEDGE	wci2345a_p5	0	4	orbits(over this field)=1	dims={0}
+EXCEDGE	wci2345a_p5	1	4	orbits(over this field)=1	dims={0}
+EXCEDGE	wci2345a_p5	2	4	orbits(over this field)=1	dims={0}
+EXCGRAPH	wci2345a_p5	field=GF(5^2)	curves=5	edges=4	valencies={1, 1, 1, 2, 3}	triplePoints=0	sec=2.7171
+END	wci2345a_p5	phase=exc	sec=11.4428

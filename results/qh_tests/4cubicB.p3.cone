@@ -1,0 +1,2 @@
+CONE 4cubicB p=3 dim Y = 3; omega_Y = cotangentSheaf(3, Y), rank 1
+CONE no result (stopped by hand after 10 min)

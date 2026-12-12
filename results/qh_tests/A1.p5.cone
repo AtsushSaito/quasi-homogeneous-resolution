@@ -1,0 +1,4 @@
+CONE A1 p=5 dim Y = 1; omega_Y = cotangentSheaf(1, Y), rank 1
+CONE O     i=1 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT A1 5 O [0] W [0]

@@ -1,0 +1,52 @@
+\contentsline {section}{\tocsection {}{1}{Introduction}}{2}{section.1}%
+\contentsline {subsection}{\tocsubsection {}{1.1}{The problem}}{2}{subsection.1.1}%
+\contentsline {subsection}{\tocsubsection {}{1.2}{Main results}}{2}{subsection.1.2}%
+\contentsline {subsection}{\tocsubsection {}{1.3}{What the statements do and do not say}}{4}{subsection.1.3}%
+\contentsline {subsection}{\tocsubsection {}{1.4}{Relation to known results}}{4}{subsection.1.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{Resolution}}{4}{section*.2}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The structure sheaf}}{5}{section*.3}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{The canonical sheaf}}{5}{section*.4}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{Independence of the resolution}}{5}{section*.5}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{$F$-singularities}}{6}{section*.6}%
+\contentsline {subsubsection}{\tocsubsubsection {}{}{Formalised mathematics}}{6}{section*.7}%
+\contentsline {subsection}{\tocsubsection {}{1.5}{What is new}}{6}{subsection.1.5}%
+\contentsline {subsection}{\tocsubsection {}{1.6}{Organisation}}{7}{subsection.1.6}%
+\contentsline {section}{\tocsection {}{2}{Setting and conventions}}{7}{section.2}%
+\contentsline {subsection}{\tocsubsection {}{2.1}{Graded rings}}{7}{subsection.2.1}%
+\contentsline {subsection}{\tocsubsection {}{2.2}{The setting}}{7}{subsection.2.2}%
+\contentsline {subsection}{\tocsubsection {}{2.3}{The augmented \v {C}ech complex and its graded strands}}{7}{subsection.2.3}%
+\contentsline {subsection}{\tocsubsection {}{2.4}{Differential forms}}{8}{subsection.2.4}%
+\contentsline {subsection}{\tocsubsection {}{2.5}{Cohomology}}{8}{subsection.2.5}%
+\contentsline {section}{\tocsection {}{3}{The construction of the resolution}}{8}{section.3}%
+\contentsline {subsection}{\tocsubsection {}{3.1}{Pairs and invariants}}{8}{subsection.3.1}%
+\contentsline {subsection}{\tocsubsection {}{3.2}{The start}}{9}{subsection.3.2}%
+\contentsline {subsection}{\tocsubsection {}{3.3}{The step}}{9}{subsection.3.3}%
+\contentsline {subsection}{\tocsubsection {}{3.4}{Smoothness of the weighted Rees algebra}}{11}{subsection.3.4}%
+\contentsline {subsection}{\tocsubsection {}{3.5}{The end}}{11}{subsection.3.5}%
+\contentsline {section}{\tocsection {}{4}{The structure sheaf}}{12}{section.4}%
+\contentsline {subsection}{\tocsubsection {}{4.1}{Cohomology of a scheme by a \v {C}ech complex}}{13}{subsection.4.1}%
+\contentsline {subsection}{\tocsubsection {}{4.2}{The start}}{13}{subsection.4.2}%
+\contentsline {subsection}{\tocsubsection {}{4.3}{Key lemma: a weighted blow-up does not change the cohomology of $\mathcal {O}$}}{13}{subsection.4.3}%
+\contentsline {subsection}{\tocsubsection {}{4.4}{The step and the end of the proof}}{14}{subsection.4.4}%
+\contentsline {section}{\tocsection {}{5}{Top differential forms}}{14}{section.5}%
+\contentsline {section}{\tocsection {}{6}{The bridge to the local cohomology of $R$}}{16}{section.6}%
+\contentsline {section}{\tocsection {}{7}{Hypersurfaces and complete intersections}}{18}{section.7}%
+\contentsline {subsection}{\tocsubsection {}{7.1}{Local cohomology}}{18}{subsection.7.1}%
+\contentsline {subsection}{\tocsubsection {}{7.2}{The residue map}}{19}{subsection.7.2}%
+\contentsline {subsection}{\tocsubsection {}{7.3}{The criterion}}{19}{subsection.7.3}%
+\contentsline {section}{\tocsection {}{8}{Examples}}{20}{section.8}%
+\contentsline {section}{\tocsection {}{9}{Independent tests}}{21}{section.9}%
+\contentsline {subsection}{\tocsubsection {}{9.1}{A second computation inside Lean}}{21}{subsection.9.1}%
+\contentsline {subsection}{\tocsubsection {}{9.2}{Computer algebra experiments}}{22}{subsection.9.2}%
+\contentsline {section}{\tocsection {}{10}{Formalisation and its status}}{22}{section.10}%
+\contentsline {subsection}{\tocsubsection {}{10.1}{Overview}}{22}{subsection.10.1}%
+\contentsline {subsection}{\tocsubsection {}{10.2}{Statement files and proof files}}{23}{subsection.10.2}%
+\contentsline {subsection}{\tocsubsection {}{10.3}{The acceptance gate}}{23}{subsection.10.3}%
+\contentsline {subsection}{\tocsubsection {}{10.4}{What has been checked, precisely}}{23}{subsection.10.4}%
+\contentsline {subsection}{\tocsubsection {}{10.5}{Trust base}}{24}{subsection.10.5}%
+\contentsline {subsection}{\tocsubsection {}{10.6}{How the work was done; what the human did}}{24}{subsection.10.6}%
+\contentsline {subsection}{\tocsubsection {}{10.7}{Reproducing}}{24}{subsection.10.7}%
+\contentsline {section}{\tocsection {}{11}{Limitations and open questions}}{25}{section.11}%
+\contentsline {section}{\tocsection {}{}{AI use statement}}{26}{section*.8}%
+\contentsline {section}{\tocsection {Appendix}{A}{Correspondence between the paper and the Lean development}}{26}{appendix.A}%
+\contentsline {section}{\tocsection {Appendix}{}{References}}{28}{section*.9}%

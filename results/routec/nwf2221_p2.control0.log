@@ -1,0 +1,20 @@
+START	nwf2221_p2	p=2	w={2, 2, 2, 1}	gens={x*y + z^2 + z*u^2 + u^4}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	nwf2221_p2	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	nwf2221_p2	step=0	N=5	rank=1	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=16	rmax=2	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.402188
+GOOD	nwf2221_p2	step=0	vars=x,y,z,u,s	degs={{2}, {2}, {2}, {1}, {-1}}	G=x y z u
+IDEAL	nwf2221_p2	step=0	ideal(u^4+z*u^2+x*y+z^2)
+STOPAT	nwf2221_p2	stopped by stopat with rmax=2
+FINAL	nwf2221_p2	steps=0	free=false	measureAlwaysDropped=true	nCharts=4	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.444141
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	nwf2221_p2	{x}	index=2	no slice; Hilbert basis: hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=4	smooth=false	sec=.084751
+CHART	nwf2221_p2	{y}	index=2	no slice; Hilbert basis: hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=4	smooth=false	sec=.024823
+CHART	nwf2221_p2	{z}	index=2	no slice; Hilbert basis: hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=5	smooth=false	sec=.075687
+CHART	nwf2221_p2	{u}	slice at {u}	dim=3	smooth=true	ideal=ideal(x*y+z^2+z+1)	sec=.00598
+RESULT	nwf2221_p2	steps=0	free=false	charts=4	empty=0	sliceSmooth=1	sliceSingular=0	hbSmooth=0	hbSingular=3	allChartsSmooth=false	fail=	sec=.648561
+CHARTHB	nwf2221_p2	{x}	hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=4	smooth=false	sec=.055535
+CHARTHB	nwf2221_p2	{y}	hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=4	smooth=false	sec=.018935
+CHARTHB	nwf2221_p2	{z}	hilbertBasis=7	generatorsKept=5	units=0	dim=3	numgensKernel=2	embDimAfterPruning=5	smooth=false	sec=.016762
+CHARTHB	nwf2221_p2	{u}	hilbertBasis=10	generatorsKept=4	units=0	dim=3	numgensKernel=1	embDimAfterPruning=4	smooth=true	sec=.056651
+RESULTHB	nwf2221_p2	charts=4	smooth=1	singular=3
+END	nwf2221_p2	phase=charts	sec=.797235

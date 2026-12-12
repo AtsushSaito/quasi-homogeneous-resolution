@@ -1,0 +1,362 @@
+name	family	p	n	d	sum_w	a	d<sum_w	rational(Artin,T015;surfaces only)	Fpure(Fedder)	Glassbrenner_e	Glassbrenner_c	isFRegular	isFRational	isFPure	testIdeal
+A1_p2_w1n1	C1	2	3	2	3	-1	true	true	true	1	z	true	true	true	ideal 1
+A2_p2_w1n1	C1	2	3	3	4	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p2_w1n1	C1	2	3	4	5	-1	true	true	true	1	z	true	true	true	ideal 1
+A4_p2_w1n1	C1	2	3	5	6	-1	true	true	true	1	z	true	true	true	ideal 1
+A5_p2_w1n1	C1	2	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A6_p2_w1n1	C1	2	3	7	8	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p2_w1n1	C1	2	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p2_whh1	C1	2	3	4	5	-1	true	true	true	1	z	true	true	true	ideal 1
+A5_p2_whh1	C1	2	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p2_whh1	C1	2	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A9_p2_whh1	C1	2	3	10	11	-1	true	true	true	1	z	true	true	true	ideal 1
+D40_p2	C1	2	3	6	7	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+D60_p2	C1	2	3	10	11	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+D80_p2	C1	2	3	14	15	-1	true	true	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+D50_p2	C1	2	3	8	9	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+D70_p2	C1	2	3	12	13	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+E60_p2	C1	2	3	12	13	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+E7_p2	C1	2	3	18	19	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+E8_p2	C1	2	3	30	31	-1	true	true	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+A1_p3_w1n1	C1	3	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+A2_p3_w1n1	C1	3	3	3	4	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p3_w1n1	C1	3	3	4	5	-1	true	true	true	1	z	true	true	true	ideal 1
+A4_p3_w1n1	C1	3	3	5	6	-1	true	true	true	1	z	true	true	true	ideal 1
+A5_p3_w1n1	C1	3	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A6_p3_w1n1	C1	3	3	7	8	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p3_w1n1	C1	3	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p3_whh1	C1	3	3	4	5	-1	true	true	true	1	z	true	true	true	ideal 1
+A5_p3_whh1	C1	3	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p3_whh1	C1	3	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A9_p3_whh1	C1	3	3	10	11	-1	true	true	true	1	z	true	true	true	ideal 1
+D4_p3	C1	3	3	6	7	-1	true	true	true	1	y	true	true	true	ideal 1
+D5_p3	C1	3	3	8	9	-1	true	true	true	1	y	true	true	true	ideal 1
+D6_p3	C1	3	3	10	11	-1	true	true	true	1	y	true	true	true	ideal 1
+D7_p3	C1	3	3	12	13	-1	true	true	true	1	y	true	true	true	ideal 1
+D8_p3	C1	3	3	14	15	-1	true	true	true	1	y	true	true	true	ideal 1
+E6_p3	C1	3	3	12	13	-1	true	true	false	none<=4	-	false	false	false	ideal(z,y,x)
+E7_p3	C1	3	3	18	19	-1	true	true	false	none<=4	-	false	false	false	ideal(z,y,x)
+E8_p3	C1	3	3	30	31	-1	true	true	false	none<=4	-	false	false	false	ideal(z,y,x)
+A1_p5_w1n1	C1	5	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+A2_p5_w1n1	C1	5	3	3	4	-1	true	true	true	1	x	true	true	true	ideal 1
+A3_p5_w1n1	C1	5	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+A4_p5_w1n1	C1	5	3	5	6	-1	true	true	true	1	z	true	true	true	ideal 1
+A5_p5_w1n1	C1	5	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A6_p5_w1n1	C1	5	3	7	8	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p5_w1n1	C1	5	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p5_whh1	C1	5	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+A5_p5_whh1	C1	5	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p5_whh1	C1	5	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A9_p5_whh1	C1	5	3	10	11	-1	true	true	true	1	z	true	true	true	ideal 1
+D4_p5	C1	5	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+D5_p5	C1	5	3	8	9	-1	true	true	true	1	y	true	true	true	ideal 1
+D6_p5	C1	5	3	10	11	-1	true	true	true	1	y	true	true	true	ideal 1
+D7_p5	C1	5	3	12	13	-1	true	true	true	1	y	true	true	true	ideal 1
+D8_p5	C1	5	3	14	15	-1	true	true	true	1	y	true	true	true	ideal 1
+E6_p5	C1	5	3	12	13	-1	true	true	true	1	x	true	true	true	ideal 1
+E7_p5	C1	5	3	18	19	-1	true	true	true	1	y	true	true	true	ideal 1
+E8_p5	C1	5	3	30	31	-1	true	true	false	none<=3	-	false	false	false	ideal(z,y,x)
+A1_p7_w1n1	C1	7	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+A2_p7_w1n1	C1	7	3	3	4	-1	true	true	true	1	x	true	true	true	ideal 1
+A3_p7_w1n1	C1	7	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+A4_p7_w1n1	C1	7	3	5	6	-1	true	true	true	1	x	true	true	true	ideal 1
+A5_p7_w1n1	C1	7	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+A6_p7_w1n1	C1	7	3	7	8	-1	true	true	true	1	z	true	true	true	ideal 1
+A7_p7_w1n1	C1	7	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A3_p7_whh1	C1	7	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+A5_p7_whh1	C1	7	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+A7_p7_whh1	C1	7	3	8	9	-1	true	true	true	1	z	true	true	true	ideal 1
+A9_p7_whh1	C1	7	3	10	11	-1	true	true	true	1	z	true	true	true	ideal 1
+D4_p7	C1	7	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+D5_p7	C1	7	3	8	9	-1	true	true	true	1	x	true	true	true	ideal 1
+D6_p7	C1	7	3	10	11	-1	true	true	true	1	y	true	true	true	ideal 1
+D7_p7	C1	7	3	12	13	-1	true	true	true	1	y	true	true	true	ideal 1
+D8_p7	C1	7	3	14	15	-1	true	true	true	1	y	true	true	true	ideal 1
+E6_p7	C1	7	3	12	13	-1	true	true	true	1	y	true	true	true	ideal 1
+E7_p7	C1	7	3	18	19	-1	true	true	true	1	x	true	true	true	ideal 1
+E8_p7	C1	7	3	30	31	-1	true	true	true	1	y	true	true	true	ideal 1
+BP233_p2	C2	2	3	6	7	-1	true	true	false	none<=7	-	false	false	false	ideal(z,y,x)
+BP235_p2	C2	2	3	30	31	-1	true	true	false	none<=7	-	false	false	false	ideal(y,x,z^2)
+BP237_p2	C2	2	3	42	41	1	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^3)
+BP255_p2	C2	2	3	10	9	1	false	false	false	none<=7	-	false	false	false	ideal(x,z^2,y^2)
+BP257_p2	C2	2	3	70	59	11	false	false	false	none<=7	-	false	false	false	ideal(x,y^2,z^3)
+BP277_p2	C2	2	3	14	11	3	false	false	false	none<=7	-	false	false	false	ideal(x,z^3,y^3)
+BP333_p2	C2	2	3	3	3	0	false	false	false	none<=7	-	false	false	false	ideal(z,y,x)
+BP334_p2	C2	2	3	12	11	1	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^2)
+BP335_p2	C2	2	3	15	13	2	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^2)
+BP336_p2	C2	2	3	6	5	1	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^3)
+BP337_p2	C2	2	3	21	17	4	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^3)
+BP345_p2	C2	2	3	60	47	13	false	false	false	none<=7	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)
+BP347_p2	C2	2	3	84	61	23	false	false	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)
+BP355_p2	C2	2	3	15	11	4	false	false	false	none<=7	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)
+BP356_p2	C2	2	3	30	21	9	false	false	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)
+BP357_p2	C2	2	3	105	71	34	false	false	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)
+BP367_p2	C2	2	3	42	27	15	false	false	false	none<=7	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y^3)
+BP377_p2	C2	2	3	21	13	8	false	false	false	none<=7	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y^3)
+BP455_p2	C2	2	3	20	13	7	false	false	false	none<=7	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP457_p2	C2	2	3	140	83	57	false	false	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,y*z^3,x*z^3,z^5)
+BP477_p2	C2	2	3	28	15	13	false	false	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,x*y^3,z^5,y^5)
+BP555_p2	C2	2	3	5	3	2	false	false	false	none<=7	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP556_p2	C2	2	3	30	17	13	false	false	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3)
+BP557_p2	C2	2	3	35	19	16	false	false	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,y*z^3,x*z^3,z^5)
+BP567_p2	C2	2	3	210	107	103	false	false	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,y^4,x*y^3,z^5)
+BP577_p2	C2	2	3	35	17	18	false	false	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,x*y^3,z^5,y^5)
+BP677_p2	C2	2	3	42	19	23	false	false	false	none<=7	-	false	false	false	ideal(y*z^3,x*z^3,y^3*z,x^3*z,x*y^3,x^3*y,x^4,z^5,y^5)
+BP777_p2	C2	2	3	7	3	4	false	false	false	none<=7	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x*y*z^3,x^2*z^3,y^3*z^2,x^3*z^2,y^4*z,x*y^3*z,x^3*y*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)
+BP222_p3	C2	3	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+BP223_p3	C2	3	3	6	8	-2	true	true	true	1	z	true	true	true	ideal 1
+BP224_p3	C2	3	3	4	5	-1	true	true	true	1	z	true	true	true	ideal 1
+BP225_p3	C2	3	3	10	12	-2	true	true	true	1	z	true	true	true	ideal 1
+BP226_p3	C2	3	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+BP227_p3	C2	3	3	14	16	-2	true	true	true	1	z	true	true	true	ideal 1
+BP234_p3	C2	3	3	12	13	-1	true	true	false	none<=4	-	false	false	false	ideal(z,y,x)
+BP235_p3	C2	3	3	30	31	-1	true	true	false	none<=4	-	false	false	false	ideal(z,y,x)
+BP237_p3	C2	3	3	42	41	1	false	false	false	none<=4	-	false	false	false	ideal(y,x,z^2)
+BP244_p3	C2	3	3	4	4	0	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+BP245_p3	C2	3	3	20	19	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+BP246_p3	C2	3	3	12	11	1	false	false	false	none<=4	-	false	false	false	ideal(y,x,z^2)
+BP247_p3	C2	3	3	28	25	3	false	false	false	none<=4	-	false	false	false	ideal(y,x,z^2)
+BP255_p3	C2	3	3	10	9	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+BP256_p3	C2	3	3	30	26	4	false	false	false	none<=4	-	false	false	false	ideal(y,x,z^2)
+BP257_p3	C2	3	3	70	59	11	false	false	false	none<=4	-	false	false	false	ideal(y,x,z^2)
+BP267_p3	C2	3	3	42	34	8	false	false	false	none<=4	-	false	false	false	ideal(x,z^2,y^2)
+BP277_p3	C2	3	3	14	11	3	false	false	false	none<=4	-	false	false	false	ideal(x,z^2,y^2)
+BP344_p3	C2	3	3	12	10	2	false	false	false	none<=4	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP345_p3	C2	3	3	60	47	13	false	false	false	none<=4	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP347_p3	C2	3	3	84	61	23	false	false	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)
+BP355_p3	C2	3	3	15	11	4	false	false	false	none<=4	-	false	false	false	ideal(y*z,x*z,x*y,x^2,z^3,y^3)
+BP357_p3	C2	3	3	105	71	34	false	false	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)
+BP377_p3	C2	3	3	21	13	8	false	false	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)
+BP444_p3	C2	3	3	4	3	1	false	false	false	none<=4	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP445_p3	C2	3	3	20	14	6	false	false	false	none<=4	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP446_p3	C2	3	3	12	8	4	false	false	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)
+BP447_p3	C2	3	3	28	18	10	false	false	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)
+BP455_p3	C2	3	3	20	13	7	false	false	false	none<=4	-	false	false	false	ideal(y*z,x*z,x*y,x^2,z^3,y^3)
+BP456_p3	C2	3	3	60	37	23	false	false	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)
+BP457_p3	C2	3	3	140	83	57	false	false	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)
+BP467_p3	C2	3	3	84	47	37	false	false	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)
+BP477_p3	C2	3	3	28	15	13	false	false	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)
+BP555_p3	C2	3	3	5	3	2	false	false	false	none<=4	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP556_p3	C2	3	3	30	17	13	false	false	false	none<=4	-	false	false	false	ideal(y*z^2,x*z^2,x*y*z,y^3,x*y^2,x^2*y,x^3,z^4)
+BP557_p3	C2	3	3	35	19	16	false	false	false	none<=4	-	false	false	false	ideal(x*y*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3,y^2*z^2,x^2*z^2)
+BP567_p3	C2	3	3	210	107	103	false	false	false	none<=4	-	false	false	false	ideal(x*y^2,x^3,z^4,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^4)
+BP577_p3	C2	3	3	35	17	18	false	false	false	none<=4	-	false	false	false	ideal(x^3,z^4,x*z^3,x*y*z^2,x^2*z^2,x*y^2*z,y^4,x*y^3,x^2*y^2,y^2*z^3,y^3*z^2)
+BP677_p3	C2	3	3	42	19	23	false	false	false	none<=4	-	false	false	false	ideal(z^4,x^2*z^2,y^4,x^2*y^2,x^4,y^2*z^3,y^3*z^2,x*y^2*z^2)
+BP777_p3	C2	3	3	7	3	4	false	false	false	none<=4	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x^2*z^3,y^3*z^2,x*y^2*z^2,x^2*y*z^2,x^3*z^2,y^4*z,x^2*y^2*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)
+BP222_p5	C2	5	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+BP223_p5	C2	5	3	6	8	-2	true	true	true	1	x	true	true	true	ideal 1
+BP224_p5	C2	5	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+BP225_p5	C2	5	3	10	12	-2	true	true	true	1	z	true	true	true	ideal 1
+BP226_p5	C2	5	3	6	7	-1	true	true	true	1	z	true	true	true	ideal 1
+BP227_p5	C2	5	3	14	16	-2	true	true	true	1	z	true	true	true	ideal 1
+BP233_p5	C2	5	3	6	7	-1	true	true	true	1	y	true	true	true	ideal 1
+BP234_p5	C2	5	3	12	13	-1	true	true	true	1	y	true	true	true	ideal 1
+BP235_p5	C2	5	3	30	31	-1	true	true	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP236_p5	C2	5	3	6	6	0	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP237_p5	C2	5	3	42	41	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP244_p5	C2	5	3	4	4	0	false	false	true	none<=3	-	false	false	true	ideal(z,y,x)
+BP245_p5	C2	5	3	20	19	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP246_p5	C2	5	3	12	11	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP247_p5	C2	5	3	28	25	3	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP256_p5	C2	5	3	30	26	4	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP257_p5	C2	5	3	70	59	11	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP266_p5	C2	5	3	6	5	1	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP267_p5	C2	5	3	42	34	8	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP277_p5	C2	5	3	14	11	3	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP333_p5	C2	5	3	3	3	0	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP334_p5	C2	5	3	12	11	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP335_p5	C2	5	3	15	13	2	false	false	false	none<=3	-	false	false	false	ideal(y,x,z^2)
+BP336_p5	C2	5	3	6	5	1	false	false	false	none<=3	-	false	false	false	ideal(y,x,z^2)
+BP337_p5	C2	5	3	21	17	4	false	false	false	none<=3	-	false	false	false	ideal(y,x,z^2)
+BP344_p5	C2	5	3	12	10	2	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+BP345_p5	C2	5	3	60	47	13	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP346_p5	C2	5	3	12	9	3	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP347_p5	C2	5	3	84	61	23	false	false	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP356_p5	C2	5	3	30	21	9	false	false	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)
+BP357_p5	C2	5	3	105	71	34	false	false	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,y^3,z^4)
+BP366_p5	C2	5	3	6	4	2	false	false	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)
+BP367_p5	C2	5	3	42	27	15	false	false	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,y^3,z^4)
+BP377_p5	C2	5	3	21	13	8	false	false	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,z^4,y^4)
+BP444_p5	C2	5	3	4	3	1	false	false	false	none<=3	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP445_p5	C2	5	3	20	14	6	false	false	false	none<=3	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP446_p5	C2	5	3	12	8	4	false	false	false	none<=3	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP447_p5	C2	5	3	28	18	10	false	false	false	none<=3	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP456_p5	C2	5	3	60	37	23	false	false	false	none<=3	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP457_p5	C2	5	3	140	83	57	false	false	false	none<=3	-	false	false	false	ideal(y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4)
+BP466_p5	C2	5	3	12	7	5	false	false	false	none<=3	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP467_p5	C2	5	3	84	47	37	false	false	false	none<=3	-	false	false	false	ideal(y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4)
+BP477_p5	C2	5	3	28	15	13	false	false	false	none<=3	-	false	false	false	ideal(x*z^2,x*y*z,x^2*z,x*y^2,x^2*y,x^3,z^4,y*z^3,y^2*z^2,y^3*z,y^4)
+BP566_p5	C2	5	3	30	16	14	false	false	false	none<=3	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)
+BP567_p5	C2	5	3	210	107	103	false	false	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4)
+BP577_p5	C2	5	3	35	17	18	false	false	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,x*y^2*z,x^2*y*z,x^3*z,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4,y^4*z,y^5,x*y^4)
+BP666_p5	C2	5	3	6	3	3	false	false	false	none<=3	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)
+BP667_p5	C2	5	3	42	20	22	false	false	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4)
+BP677_p5	C2	5	3	42	19	23	false	false	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,x*y^2*z,x^2*y*z,x^3*z,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4,y^4*z,y^5,x*y^4)
+BP777_p5	C2	5	3	7	3	4	false	false	false	none<=3	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x*y*z^3,x^2*z^3,y^3*z^2,x*y^2*z^2,x^2*y*z^2,x^3*z^2,y^4*z,x*y^3*z,x^2*y^2*z,x^3*y*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)
+BP222_p7	C2	7	3	2	3	-1	true	true	true	1	x	true	true	true	ideal 1
+BP223_p7	C2	7	3	6	8	-2	true	true	true	1	x	true	true	true	ideal 1
+BP224_p7	C2	7	3	4	5	-1	true	true	true	1	x	true	true	true	ideal 1
+BP225_p7	C2	7	3	10	12	-2	true	true	true	1	x	true	true	true	ideal 1
+BP226_p7	C2	7	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+BP227_p7	C2	7	3	14	16	-2	true	true	true	1	z	true	true	true	ideal 1
+BP233_p7	C2	7	3	6	7	-1	true	true	true	1	x	true	true	true	ideal 1
+BP234_p7	C2	7	3	12	13	-1	true	true	true	1	z	true	true	true	ideal 1
+BP235_p7	C2	7	3	30	31	-1	true	true	true	1	z	true	true	true	ideal 1
+BP236_p7	C2	7	3	6	6	0	false	false	true	none<=2	-	false	false	true	ideal(z,y,x)
+BP237_p7	C2	7	3	42	41	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP244_p7	C2	7	3	4	4	0	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP245_p7	C2	7	3	20	19	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP246_p7	C2	7	3	12	11	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP247_p7	C2	7	3	28	25	3	false	false	false	none<=2	-	false	false	false	ideal(y,x,z^2)
+BP255_p7	C2	7	3	10	9	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP256_p7	C2	7	3	30	26	4	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP257_p7	C2	7	3	70	59	11	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP266_p7	C2	7	3	6	5	1	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP267_p7	C2	7	3	42	34	8	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP333_p7	C2	7	3	3	3	0	false	false	true	none<=2	-	false	false	true	ideal(z,y,x)
+BP334_p7	C2	7	3	12	11	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP335_p7	C2	7	3	15	13	2	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP336_p7	C2	7	3	6	5	1	false	false	false	none<=2	-	false	false	false	ideal(y,x,z^2)
+BP337_p7	C2	7	3	21	17	4	false	false	false	none<=2	-	false	false	false	ideal(y,x,z^2)
+BP344_p7	C2	7	3	12	10	2	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+BP345_p7	C2	7	3	60	47	13	false	false	false	none<=2	-	false	false	false	ideal(y,x,z^2)
+BP346_p7	C2	7	3	12	9	3	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP347_p7	C2	7	3	84	61	23	false	false	false	none<=2	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP355_p7	C2	7	3	15	11	4	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP356_p7	C2	7	3	30	21	9	false	false	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)
+BP357_p7	C2	7	3	105	71	34	false	false	false	none<=2	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3,y*z^2)
+BP366_p7	C2	7	3	6	4	2	false	false	false	none<=2	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)
+BP367_p7	C2	7	3	42	27	15	false	false	false	none<=2	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)
+BP444_p7	C2	7	3	4	3	1	false	false	false	none<=2	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP445_p7	C2	7	3	20	14	6	false	false	false	none<=2	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)
+BP446_p7	C2	7	3	12	8	4	false	false	false	none<=2	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)
+BP447_p7	C2	7	3	28	18	10	false	false	false	none<=2	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)
+BP455_p7	C2	7	3	20	13	7	false	false	false	none<=2	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)
+BP456_p7	C2	7	3	60	37	23	false	false	false	none<=2	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3,y*z^2)
+BP457_p7	C2	7	3	140	83	57	false	false	false	none<=2	-	false	false	false	ideal(x^2,x*z^2,y^2*z,x*y*z,y^3,x*y^2,z^4,y*z^3)
+BP466_p7	C2	7	3	12	7	5	false	false	false	none<=2	-	false	false	false	ideal(x^2,z^3,y*z^2,x*z^2,y^2*z,x*y*z,y^3,x*y^2)
+BP467_p7	C2	7	3	84	47	37	false	false	false	none<=2	-	false	false	false	ideal(x^2,x*z^2,x*y*z,x*y^2,z^4,y*z^3,y^2*z^2,y^3*z,y^4)
+BP555_p7	C2	7	3	5	3	2	false	false	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP556_p7	C2	7	3	30	17	13	false	false	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP557_p7	C2	7	3	35	19	16	false	false	false	none<=2	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3,x*y*z^2)
+BP566_p7	C2	7	3	30	16	14	false	false	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)
+BP567_p7	C2	7	3	210	107	103	false	false	false	none<=2	-	false	false	false	ideal(x^2*z,x^2*y,x^3,z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,y^3*z,x*y^2*z,y^4,x*y^3)
+BP666_p7	C2	7	3	6	3	3	false	false	false	none<=2	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)
+BP667_p7	C2	7	3	42	20	22	false	false	false	none<=2	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)
+E12_p2	C3	2	3	42	41	1	false	false	false	none<=7	-	false	false	false	ideal(z,x,y^3)
+E13_p2	C3	2	3	30	29	1	false	false	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+Z11_p2	C3	2	3	30	29	1	false	false	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+Z12_p2	C3	2	3	22	21	1	false	false	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+Q10_p2	C3	2	3	24	23	1	false	false	false	none<=7	-	false	false	false	ideal(z,x,y^2)
+Q11_p2	C3	2	3	18	17	1	false	false	false	none<=7	-	false	false	false	ideal(z,y,x)
+S11_p2	C3	2	3	16	15	1	false	false	false	none<=7	-	false	false	false	ideal(z,y,x^2)
+S12_p2	C3	2	3	13	12	1	false	false	false	none<=7	-	false	false	false	ideal(z,y,x)
+U12_p2	C3	2	3	12	11	1	false	false	false	none<=7	-	false	false	false	ideal(y,x,z^2)
+E12_p3	C3	3	3	42	41	1	false	false	false	none<=4	-	false	false	false	ideal(z,x,y^2)
+E13_p3	C3	3	3	30	29	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+E14_p3	C3	3	3	24	23	1	false	false	false	none<=4	-	false	false	false	ideal(z,x,y^2)
+Z11_p3	C3	3	3	30	29	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Z12_p3	C3	3	3	22	21	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Z13_p3	C3	3	3	18	17	1	false	false	false	none<=4	-	false	false	false	ideal(z,x,y^2)
+W12_p3	C3	3	3	20	19	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+W13_p3	C3	3	3	16	15	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Q10_p3	C3	3	3	24	23	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Q11_p3	C3	3	3	18	17	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Q12_p3	C3	3	3	15	14	1	false	false	false	none<=4	-	false	false	false	ideal(z,x,y^2)
+S11_p3	C3	3	3	16	15	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+S12_p3	C3	3	3	13	12	1	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+E12_p5	C3	5	3	42	41	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+E13_p5	C3	5	3	30	29	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+E14_p5	C3	5	3	24	23	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Z11_p5	C3	5	3	30	29	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Z12_p5	C3	5	3	22	21	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Z13_p5	C3	5	3	18	17	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+W12_p5	C3	5	3	20	19	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+W13_p5	C3	5	3	16	15	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Q10_p5	C3	5	3	24	23	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Q11_p5	C3	5	3	18	17	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Q12_p5	C3	5	3	15	14	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+S11_p5	C3	5	3	16	15	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+S12_p5	C3	5	3	13	12	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+U12_p5	C3	5	3	12	11	1	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+E12_p7	C3	7	3	42	41	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+E13_p7	C3	7	3	30	29	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+E14_p7	C3	7	3	24	23	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Z11_p7	C3	7	3	30	29	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Z12_p7	C3	7	3	22	21	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Z13_p7	C3	7	3	18	17	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+W12_p7	C3	7	3	20	19	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+W13_p7	C3	7	3	16	15	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Q10_p7	C3	7	3	24	23	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Q11_p7	C3	7	3	18	17	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Q12_p7	C3	7	3	15	14	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+S11_p7	C3	7	3	16	15	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+S12_p7	C3	7	3	13	12	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+U12_p7	C3	7	3	12	11	1	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Et6_p2	C4	2	3	3	3	0	false	false	false	none<=7	-	false	false	false	ideal(z,y,x)
+Et7_p3	C4	3	3	4	4	0	false	false	false	none<=4	-	false	false	false	ideal(z,y,x)
+Et6_p5	C4	5	3	3	3	0	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Et7_p5	C4	5	3	4	4	0	false	false	true	none<=3	-	false	false	true	ideal(z,y,x)
+Et8_p5	C4	5	3	6	6	0	false	false	false	none<=3	-	false	false	false	ideal(z,y,x)
+Et6_p7	C4	7	3	3	3	0	false	false	true	none<=2	-	false	false	true	ideal(z,y,x)
+Et7_p7	C4	7	3	4	4	0	false	false	false	none<=2	-	false	false	false	ideal(z,y,x)
+Et8_p7	C4	7	3	6	6	0	false	false	true	none<=2	-	false	false	true	ideal(z,y,x)
+BP2333_p2	C5	2	4	6	9	-3	true	-	false	none<=5	-	false	false	false	ideal(u,z,y,x)
+BP3333_p2	C5	2	4	3	4	-1	true	-	false	none<=5	-	false	false	false	ideal(u,z,y,x)
+BP2222_p3	C5	3	4	2	4	-2	true	-	true	1	x	true	true	true	ideal 1
+BP2223_p3	C5	3	4	6	11	-5	true	-	true	1	x	true	true	true	ideal 1
+BP2224_p3	C5	3	4	4	7	-3	true	-	true	1	x	true	true	true	ideal 1
+BP2225_p3	C5	3	4	10	17	-7	true	-	true	1	x	true	true	true	ideal 1
+BP2226_p3	C5	3	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+BP2234_p3	C5	3	4	12	19	-7	true	-	true	1	z	true	true	true	ideal 1
+BP2235_p3	C5	3	4	30	46	-16	true	-	true	1	z	true	true	true	ideal 1
+BP2222_p5	C5	5	4	2	4	-2	true	-	true	1	x	true	true	true	ideal 1
+BP2223_p5	C5	5	4	6	11	-5	true	-	true	1	x	true	true	true	ideal 1
+BP2224_p5	C5	5	4	4	7	-3	true	-	true	1	x	true	true	true	ideal 1
+BP2225_p5	C5	5	4	10	17	-7	true	-	true	1	x	true	true	true	ideal 1
+BP2226_p5	C5	5	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+BP2233_p5	C5	5	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+BP2234_p5	C5	5	4	12	19	-7	true	-	true	1	x	true	true	true	ideal 1
+BP2235_p5	C5	5	4	30	46	-16	true	-	true	1	x	true	true	true	ideal 1
+BP2333_p5	C5	5	4	6	9	-3	true	-	true	1	x	true	true	true	ideal 1
+BP2334_p5	C5	5	4	12	17	-5	true	-	true	1	x	true	true	true	ideal 1
+BP3333_p5	C5	5	4	3	4	-1	true	-	true	1	x	true	true	true	ideal 1
+BP2222_p7	C5	7	4	2	4	-2	true	-	true	1	x	true	true	true	ideal 1
+BP2223_p7	C5	7	4	6	11	-5	true	-	true	1	x	true	true	true	ideal 1
+BP2224_p7	C5	7	4	4	7	-3	true	-	true	1	x	true	true	true	ideal 1
+BP2225_p7	C5	7	4	10	17	-7	true	-	true	1	x	true	true	true	ideal 1
+BP2226_p7	C5	7	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+BP2233_p7	C5	7	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+BP2234_p7	C5	7	4	12	19	-7	true	-	true	1	x	true	true	true	ideal 1
+BP2235_p7	C5	7	4	30	46	-16	true	-	true	1	x	true	true	true	ideal 1
+BP2333_p7	C5	7	4	6	9	-3	true	-	true	1	x	true	true	true	ideal 1
+BP2334_p7	C5	7	4	12	17	-5	true	-	true	1	x	true	true	true	ideal 1
+BP3333_p7	C5	7	4	3	4	-1	true	-	true	1	x	true	true	true	ideal 1
+dim3mixed_p3	C5	3	4	6	9	-3	true	-	true	1	z	true	true	true	ideal 1
+nwf2221_p2	C5	2	4	4	7	-3	true	-	true	1	z	true	true	true	ideal 1
+nwf2221_p3	C5	3	4	4	7	-3	true	-	true	1	x	true	true	true	ideal 1
+nwf2221_p5	C5	5	4	4	7	-3	true	-	true	1	x	true	true	true	ideal 1
+curvemu3_p3	C5	3	4	6	10	-4	true	-	true	1	x	true	true	true	ideal 1
+dim4mixed_p3	C6	3	5	6	12	-6	true	-	true	1	x	true	true	true	ideal 1
+BP22223_p3	C6	3	5	6	14	-8	true	-	true	1	x	true	true	true	ideal 1
+BP22224_p3	C6	3	5	4	9	-5	true	-	true	1	x	true	true	true	ideal 1
+BP22225_p3	C6	3	5	10	22	-12	true	-	true	1	x	true	true	true	ideal 1
+BP22226_p3	C6	3	5	6	13	-7	true	-	true	1	x	true	true	true	ideal 1
+BP22223_p5	C6	5	5	6	14	-8	true	-	true	1	x	true	true	true	ideal 1
+BP22224_p5	C6	5	5	4	9	-5	true	-	true	1	x	true	true	true	ideal 1
+BP22225_p5	C6	5	5	10	22	-12	true	-	true	1	x	true	true	true	ideal 1
+BP22226_p5	C6	5	5	6	13	-7	true	-	true	1	x	true	true	true	ideal 1
+BP22223_p7	C6	7	5	6	14	-8	true	-	true	1	x	true	true	true	ideal 1
+BP22224_p7	C6	7	5	4	9	-5	true	-	true	1	x	true	true	true	ideal 1
+BP22225_p7	C6	7	5	10	22	-12	true	-	true	1	x	true	true	true	ideal 1
+BP22226_p7	C6	7	5	6	13	-7	true	-	true	1	x	true	true	true	ideal 1
+surfmu3_p3	C6	3	5	6	13	-7	true	-	true	1	x	true	true	true	ideal 1
+BP222223_p3	C10	3	6	6	17	-11	true	-	true	1	x	true	true	true	ideal 1
+BP222224_p3	C10	3	6	4	11	-7	true	-	true	1	x	true	true	true	ideal 1
+BP222223_p5	C10	5	6	6	17	-11	true	-	true	1	x	true	true	true	ideal 1
+BP222224_p5	C10	5	6	4	11	-7	true	-	true	1	x	true	true	true	ideal 1
+BP222223_p7	C10	7	6	6	17	-11	true	-	true	1	x	true	true	true	ideal 1
+BP222224_p7	C10	7	6	4	11	-7	true	-	true	1	x	true	true	true	ideal 1
+dim5mu3_p3	C10	3	6	6	16	-10	true	-	true	1	x	true	true	true	ideal 1
+dim6_p5	C10	5	7	6	20	-14	true	-	true	1	x	true	true	true	ideal 1
+dim6mu2_p3	C10	3	7	4	13	-9	true	-	true	1	x	true	true	true	ideal 1

@@ -1,0 +1,31 @@
+SURF	i=1	candidate	f=x*z^18+x*y*z^13+x^10+x^2*y^3*z+y^4	w={2, 5, 1}
+A-NEWTON	i=1	degenerateFaces={x^10+y^4}
+A-CHECK	i=1	fan=srcWeighted{2, 5, 1} nrays=10	charts=15	chartsNonempty=15	smooth=true	transverseExc=true	transverseAll=false	meets(ray,(dim,degree))={({1, 0, 0},(1,4)), ({0, 1, 0},(1,9)), ({0, 0, 1},(1,8)), ({2, 5, 1},(1,26))}
+  not transverse to boundary strata involving a coordinate hyperplane (rays): {{{1, 0, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+A-CHECK	i=1	fan=newtonDual nrays=27 has w: true	charts=45	chartsNonempty=45	smooth=true	transverseExc=true	transverseAll=false	meets(ray,(dim,degree))={({0, 1, 0},(1,9)), ({4, 1, 0},(1,5)), ({0, 0, 1},(1,42)), ({2, 5, 1},(1,14))}
+  not transverse to boundary strata involving a coordinate hyperplane (rays): {{{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-SUMMARY	i=1	q=4	groupOrder=6912	not run (group larger than cap 200)
+B-ONE	i=1	q=2	change={x, y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, z^5+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, x*z^3+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, z^5+x*z^3+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, z^5+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, x*z^3+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{0, 1, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{0, 1, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={x, z^5+x*z^3+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}}, {{1, 0, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, z^5+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 1, 0}}, {{0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, x*z^3+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 1, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{0, 1, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, z^5+x*z^3+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{1, 0, 0}, {0, 1, 0}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, z^5+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, x*z^3+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 1, 0}}, {{1, 0, 0}, {0, 1, 0}}, {{0, 1, 0}, {2, 5, 1}}, {{1, 0, 0}, {0, 1, 0}, {2, 5, 1}}, {{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-ONE	i=1	q=2	change={z^2+x, z^5+x*z^3+x^2*z+y, z}	nondegenerate=false	smooth=true	transverseExc=true	transverseAll=false	badStrata={{{0, 0, 1}}, {{0, 0, 1}, {2, 5, 1}}}
+B-SUMMARY	i=1	q=2	groupOrder=16	nondegenerate=0	smooth=16	transverseExc=16	transverseAll=0
+C-IDEAL	i=1	face=x^10+y^4	q=x^5+y^2	I=ideal(x^5+y^2+u,x*z^18+x*y*z^13+x^2*y^3*z+u^2)	weights={2, 5, 1, 10}	eliminates to f: true
+C-FACE	i=1	v={2, 5, 1001, 10}	In_v(I)=ideal(x^5+y^2+u,u^2)	has torus points: false	singular on the torus: false
+C-FAN	i=1	fan=srcWeighted{2, 5, 1, 10}	nrays=18	ncones=54
+C-CHECK	i=1	fan=srcWeighted{2, 5, 1, 10}	charts=54	chartsNonempty=54	smooth=true	transverseExc=true	transverseAll=false	meets(ray,(dim,degree))={({1, 0, 0, 0},(1,4)), ({0, 1, 0, 0},(1,45)), ({0, 0, 1, 0},(1,8)), ({0, 0, 0, 1},(1,51)), ({2, 5, 1, 10},(1,46))}
+  not transverse to boundary strata involving a coordinate hyperplane (rays): {{{1, 0, 0, 0}}, {{1, 0, 0, 0}, {0, 1, 0, 0}}, {{0, 0, 0, 1}}, {{1, 0, 0, 0}, {0, 0, 0, 1}}, {{0, 1, 0, 0}, {0, 0, 0, 1}}, {{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 0, 1}}, {{1, 0, 0, 0}, {2, 5, 1, 10}}, {{1, 0, 0, 0}, {0, 1, 0, 0}, {2, 5, 1, 10}}, {{0, 0, 0, 1}, {2, 5, 1, 10}}, {{1, 0, 0, 0}, {0, 0, 0, 1}, {2, 5, 1, 10}}, {{0, 1, 0, 0}, {0, 0, 0, 1}, {2, 5, 1, 10}}, {{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 0, 1}, {2, 5, 1, 10}}, {{0, 0, 1, 0}}, {{0, 0, 1, 0}, {0, 0, 0, 1}}, {{0, 0, 1, 0}, {2, 5, 1, 10}}, {{0, 0, 1, 0}, {0, 0, 0, 1}, {2, 5, 1, 10}}}
+C-FAN	i=1	fan=newtonProduct	nrays=454	ncones=1512	has w4: true
+NOT-COMPUTED (the newtonProduct chartCheck was killed by the 1500 s limit; this line was added by hand because the runner shell had been stopped; see surf_1_newton.log for the separate run)

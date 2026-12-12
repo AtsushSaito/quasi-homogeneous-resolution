@@ -1,0 +1,36 @@
+T015 summary (from results/rat/T015_graphs.log)
+samples in log: 302   parsed: 302   problems: 0
+verdict (recomputed): {'CONFIRM': 302}
+agree (d<sum_w  ==  p_a(Z)=0): 302    disagree: 0
+cross table  (d<sum_w, rational by Artin): count
+   (False, False) 198
+   (True, True) 104
+by characteristic (p, d<sum_w, Artin rational): count
+   (2, False, False) 36
+   (2, True, True) 21
+   (3, False, False) 46
+   (3, True, True) 27
+   (5, False, False) 58
+   (5, True, True) 28
+   (7, False, False) 58
+   (7, True, True) 28
+central genus used (genusPred):  {0: 261, 1: 24, 2: 4, 3: 3, 4: 2, 6: 3, 10: 2, 15: 3}
+rows with d>=sum_w and genusPred = 0 (non-rationality seen by the graph alone): 157
+rows with d>=sum_w and genusPred > 0: 41
+rows with d<sum_w and genusPred = 0: 104 ; with genusPred > 0: 0
+p_a(Z) values: {0: 104, 1: 108, 2: 24, 3: 18, 4: 12, 5: 5, 6: 18, 8: 3, 10: 7, 15: 3}
+genusPred vs observed p_a of the plane closure of the central curve: {'same': 132, 'closure singular': 170}
+rows with flags: 0
+Baker bound for the central curve vs genusPred: {'equal': 302}
+central genus independently pinned (smooth plane closure with p_a = genusPred, or Baker bound 0 = genusPred): 285 of 302
+  the other 17 rows (central genus rests on genusPred; Baker gives only genus <= genusPred): d<sum_w in 0 of them; names: BP244_p3 BP446_p3 BP244_p5 BP266_p5 BP366_p5 BP446_p5 BP466_p5 BP244_p7 BP266_p7 BP366_p7 BP446_p7 BP466_p7 Et7_p3 Et7_p5 Et8_p5 Et7_p7 Et8_p7
+  for these, p_a(Z) recomputed with central genus 0 (the smallest possible value) is still > 0 in 5 of 17
+all rows: p_a(Z) with central genus forced to 0 is > 0 in 162 of the 198 rows with d >= sum_w
+rational rows (Artin): Z.Z values: {-2: 104}
+rows where some non-central genus was set to 0 by Baker's bound: 39
+rows with UNDETERMINED non-central genus: 0
+naive variant (printed plane p_a for every non-central curve): agree 298, disagree 4
+  NAIVE DISAGREE	E7_p2	p=2	d=18	sum_w=19	p_a(Z)_naive=8	p_a(Z)=0
+  NAIVE DISAGREE	E7_p3	p=3	d=18	sum_w=19	p_a(Z)_naive=8	p_a(Z)=0
+  NAIVE DISAGREE	E7_p5	p=5	d=18	sum_w=19	p_a(Z)_naive=8	p_a(Z)=0
+  NAIVE DISAGREE	E7_p7	p=7	d=18	sum_w=19	p_a(Z)_naive=8	p_a(Z)=0

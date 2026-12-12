@@ -1,0 +1,18 @@
+== A2w2_3_6  p=0  weights={2, 3, 6}  mode=prime/first
+start: F = 0   (r_max,|N|) = (6,1)
+step 1: r=2  P0 nonvanishing {z}  omega!=0: y:1 s:1  F'' = 0
+   (r_max,|N|) = (3,2)
+step 2: r=3  P0 nonvanishing {y,z}  omega!=0: x:1 s:1  F'' = 0
+   (r_max,|N|) = (3,1)
+step 3: r=3  P0 nonvanishing {z,s,t2}  omega!=0: x:1 y:2 t1:2  F'' = 0
+   (r_max,|N|) = (2,1)
+step 4: r=2  P0 nonvanishing {y,z,s,t2}  omega!=0: x:1 t3:1  F'' = 0
+   (r_max,|N|) = (1,0)
+final: 8 generators, rank 5, F = 0
+   U_chi strata: 38; G strata: 38 (U_chi = G)
+   charts (minimal realised semistable strata): 11
+   chart, vanishing {t1,t3,t4}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {y,t3,t4}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {x,t1,t4}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+   chart, vanishing {x,y,t4}: k[z_0..z_2, w^(+-1) x0]/(0)  singular=false
+RESULT A2w2_3_6 p=0 prime/first: steps=4 failures=0

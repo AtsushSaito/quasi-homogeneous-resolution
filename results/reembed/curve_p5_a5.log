@@ -1,0 +1,40 @@
+CURVE	p=5	a=5	f=x^6+x^5*y-2*x^3*y^2+y^4
+INV	p=5	a=5	order=4	I(f,x)=4	I(f,y)=6	I(f,y^2-x^3)=13	delta_at_origin=8 (length of O/conductor)	lengthSing_at_origin(Tjurina)=14	degSing_affine=14
+SEMIGROUP	p=5	a=5	generators={4, 6, 13}	gcd=1	gaps=8	conductor=16
+A-NEWTON	p=5	a=5	degenerateFaces={x^6-2*x^3*y^2+y^4}	normals={{2, 3}}
+
+==== L2: toric resolution of the ambient weighted blow-up ====
+fan: 5 rays, 4 maximal cones, smooth = true  (0 s)
+T -> A^n is an isomorphism away from the origin : true
+T -> A^n is proper (the fan refines the orthant) : true
+strict transform smooth in all 4 charts : true
+exceptional divisors meeting the strict transform: 1  rays {{2, 3}}
+A-SRC	p=5	a=5	toricResolve(f,{2,3}).allSmooth=true	charts=4
+A-CHECK	p=5	a=5	fan=newton2D rays={{1, 0}, {1, 1}, {2, 3}, {1, 2}, {0, 1}}	charts=4	chartsNonempty=4	smooth=true	transverseExc=false	transverseAll=false	meets(ray,(dim,degree))={({2, 3},(0,2))}
+  not transverse to exceptional strata (rays): {{{2, 3}}}
+A-CHECK	p=5	a=5	fan=srcWeighted(2,3) rays={{1, 0}, {0, 1}, {2, 3}, {1, 1}, {1, 2}}	charts=4	chartsNonempty=4	smooth=true	transverseExc=false	transverseAll=false	meets(ray,(dim,degree))={({2, 3},(0,2))}
+  not transverse to exceptional strata (rays): {{{2, 3}}}
+A-CHECK	p=5	a=5	fan=without(2,3) rays={{1, 0}, {1, 1}, {1, 2}, {0, 1}}	charts=3	chartsNonempty=3	smooth=false	transverseExc=false	transverseAll=false	meets(ray,(dim,degree))={({1, 1},(0,2)), ({1, 2},(0,2))}
+  singular in charts (rays of the cone): {{1, 2}}
+  not transverse to exceptional strata (rays): {{{1, 1}}, {{1, 2}}, {{1, 1}, {1, 2}}}
+A-CHECK	p=5	a=5	fan=finer rays={{1, 0}, {1, 1}, {4, 5}, {3, 4}, {5, 7}, {2, 3}, {5, 8}, {3, 5}, {1, 2}, {0, 1}}	charts=9	chartsNonempty=9	smooth=true	transverseExc=false	transverseAll=false	meets(ray,(dim,degree))={({2, 3},(0,2))}
+  not transverse to exceptional strata (rays): {{{2, 3}}}
+ -- setting random seed to 20261209
+B-FAMILY	p=5	a=5	F1 size=50000 (xy terms: true)	F2 size=480	cap=300	F1 sampled	F2 sampled
+ -- the behavior of random(List) will change soon; use shuffle(List) instead
+B-SUMMARY	p=5	a=5	tried=600	nondegenerate=0	strictTransformSmooth=121	smoothAndTransverseToExceptional=0
+C-IDEAL	p=5	a=5	I=ideal(x^3-y^2+u,x^5*y+u^2)	weights={4, 6, 13}	eliminates to f: true
+C-INITIAL	p=5	a=5	in_w(h1)=x^3-y^2	in_w(h2)=x^5*y+u^2	codim=2	singular on the torus: false
+
+==== L2 (ideal version): toric resolution of the ambient weighted blow-up ====
+dim X = 1,  Sing(X) dimension 0  ->  A4 : true
+fan: 20 rays, 35 maximal cones
+strict transform smooth in all charts : true
+exceptional divisors meeting the strict transform: 1  rays {{4, 6, 13}}
+C-SRC	p=5	a=5	toricResolveIdeal(I,{4, 6, 13}).allSmooth=true	charts=35
+C-CHECK	p=5	a=5	fan=srcWeighted{4, 6, 13} nrays=20	charts=35	chartsNonempty=35	smooth=true	transverseExc=true	transverseAll=true	meets(ray,(dim,degree))={({4, 6, 13},(0,1))}
+C-CHECK	p=5	a=5	fan=newtonProduct nrays=31 has w: true	charts=51	chartsNonempty=51	smooth=true	transverseExc=true	transverseAll=true	meets(ray,(dim,degree))={({4, 6, 13},(0,1))}
+C-CONTROL	p=5	a=5	fan=srcWeighted{2,3,6} nrays=7 has w: false	charts=9	chartsNonempty=9	smooth=true	transverseExc=false	transverseAll=false	meets(ray,(dim,degree))={({0, 0, 1},(0,1)), ({2, 3, 6},(0,2))}
+  not transverse to exceptional strata (rays): {{{2, 3, 6}}}
+  not transverse to boundary strata involving a coordinate hyperplane (rays): {{{0, 0, 1}, {2, 3, 6}}}
+DONE	p=5	a=5

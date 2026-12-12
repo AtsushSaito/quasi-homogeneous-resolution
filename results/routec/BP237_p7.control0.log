@@ -1,0 +1,10 @@
+START	BP237_p7	p=7	w={21, 14, 6}	gens={x^2 + y^3 + z^7}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	BP237_p7	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	BP237_p7	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=7	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.223329
+GOOD	BP237_p7	step=0	vars=x,y,z,s	degs={{21}, {14}, {6}, {-1}}	G=x y z
+IDEAL	BP237_p7	step=0	ideal(z^7+y^3+x^2)
+STOPAT	BP237_p7	stopped by stopat with rmax=7
+FINAL	BP237_p7	steps=0	free=false	measureAlwaysDropped=true	nCharts=3	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.257019
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+NOTCOMPUTED	BP237_p7	time limit 120 s

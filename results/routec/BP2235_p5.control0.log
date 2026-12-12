@@ -1,0 +1,10 @@
+START	BP2235_p5	p=5	w={15, 15, 10, 6}	gens={x^2 + y^2 + z^3 + u^5}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	BP2235_p5	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	BP2235_p5	step=0	N=5	rank=1	dim=4	dimPredicted=4	numgensI=1	goodStrataNonempty=22	rmax=15	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.472309
+GOOD	BP2235_p5	step=0	vars=x,y,z,u,s	degs={{15}, {15}, {10}, {6}, {-1}}	G=x y z u
+IDEAL	BP2235_p5	step=0	ideal(u^5+z^3+x^2+y^2)
+STOPAT	BP2235_p5	stopped by stopat with rmax=15
+FINAL	BP2235_p5	steps=0	free=false	measureAlwaysDropped=true	nCharts=4	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.558574
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+NOTCOMPUTED	BP2235_p5	time limit 120 s

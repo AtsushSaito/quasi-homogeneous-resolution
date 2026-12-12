@@ -1,0 +1,7 @@
+control 1 (expect true,true,false): (true,true,false)
+control 2 (expect measure (5,1) again): (5,1)
+control 3 (A' of E8 step 1, char 5; expect false,false): (false,false)
+== nonisolated x^2+y^2 (char 2, 3 variables)  p=2  weights={1, 1, 1}  mode=prime/first
+RESULT nonisolated x^2+y^2 (char 2, 3 variables) p=2: REJECTED, hypothesis not satisfied (singular point on G)
+control 4 (expect rejection): rejected
+control 5 (expect failures > 0): failures=1

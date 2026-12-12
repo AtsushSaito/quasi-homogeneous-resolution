@@ -1,0 +1,12 @@
+START	D6_p5	p=5	w={4, 2, 5}	gens={z^2 + x^2*y + y^5}	phase=charts	rchoice=max	umult=1	pick=first	stopat=0	prunecert=0
+A4	D6_p5	singular locus of R[s] meets D(x_i) for no generator x_i of R (isolated singularity): true
+STAGE	D6_p5	step=0	N=4	rank=1	dim=3	dimPredicted=3	numgensI=1	goodStrataNonempty=8	rmax=4	nTopLattices=1	measureDropped=-	singOnGood=none	I3maximalNonGood=1	I3withoutCertificate=0	chi={1}	nLambda=1	sec=.263414
+GOOD	D6_p5	step=0	vars=x,y,z,s	degs={{4}, {2}, {5}, {-1}}	G=x y z
+IDEAL	D6_p5	step=0	ideal(y^5+x^2*y+z^2)
+STOPAT	D6_p5	stopped by stopat with rmax=4
+FINAL	D6_p5	steps=0	free=false	measureAlwaysDropped=true	nCharts=3	Lemma1(I3 and lambda(chi)>0)=true	G in U_chi=true	directUchi=U_chi in G:true, monomial ideals equal:true, equal mod I:true	I4 units=true	trackedRelations==I_R:true	chi={1}	rList={}	anyP|r=false	sec=.325413
+scripts/routec_run.m2:192:12:(3):[6]: warning: local declaration of sm shields variable with same name
+scripts/routec_run.m2:197:13:(3):[6]: warning: local declaration of sm shields variable with same name
+CHART	D6_p5	{x}	index=4	no slice; Hilbert basis: hilbertBasis=7	generatorsKept=6	units=0	dim=2	numgensKernel=9	embDimAfterPruning=4	smooth=false	sec=.077478
+CHART	D6_p5	{y}	index=2	no slice; Hilbert basis: hilbertBasis=8	generatorsKept=4	units=0	dim=2	numgensKernel=2	embDimAfterPruning=3	smooth=false	sec=.039778
+NOTCOMPUTED	D6_p5	time limit 120 s

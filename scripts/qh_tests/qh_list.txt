@@ -1,0 +1,368 @@
+# qh_list.txt -- EX P TIMELIMIT_SEC [cone|-] [BMAX]   (cone = also run the second method qh_cone.m2; standard graded rings only)
+# --- surfaces: rational double points (a = -1) in every characteristic
+A1 2 300 cone
+A1 3 300 cone
+A1 5 300 cone
+A1 7 300 cone
+A1 0 300 cone
+A2 2 300
+A2 3 300
+A2 5 300
+A2 7 300
+A2 0 300
+A2b 2 300
+A2b 3 300
+A2b 5 300
+A2b 7 300
+A2b 0 300
+A3 2 300
+A3 3 300
+A3 5 300
+A3 7 300
+A3 0 300
+A4 2 300
+A4 3 300
+A4 5 300
+A4 7 300
+A4 0 300
+A4b 2 300
+A4b 3 300
+A4b 5 300
+A4b 7 300
+A4b 0 300
+A6 2 300
+A6 3 300
+A6 5 300
+A6 7 300
+A6 0 300
+D4 3 300
+D4 5 300
+D4 7 300
+D4 0 300
+D4 2 300
+D5 3 300
+D5 5 300
+D5 7 300
+D5 0 300
+D5 2 300
+D6 3 300
+D6 5 300
+D6 7 300
+D6 0 300
+D6 2 300
+D7 3 300
+D7 5 300
+D7 7 300
+D7 0 300
+D7 2 300
+D4c2 2 300
+D4c2 3 300
+D5c2 2 300
+D5c2 3 300
+D6c2 2 300
+D6c2 3 300
+D7c2 2 300
+D7c2 3 300
+E6 2 300
+E6 3 300
+E6 5 300
+E6 7 300
+E6 0 300
+E7 2 300
+E7 3 300
+E7 5 300
+E7 7 300
+E7 0 300
+E8 2 300
+E8 3 300
+E8 5 300
+E8 7 300
+E8 0 300
+E6c2 2 300
+E6c2 3 300
+# --- surfaces at and above the boundary d = sum w
+cubic 2 300 cone
+cubic 3 300 cone
+cubic 5 300 cone
+cubic 7 300 cone
+cubic 0 300 cone
+cubicW 3 300 cone
+cubicW 2 300 cone
+Et7 2 300
+Et7 3 300
+Et7 5 300
+Et7 7 300
+Et7 0 300
+Et8 2 300
+Et8 3 300
+Et8 5 300
+Et8 7 300
+Et8 0 300
+x2y3z7 2 300
+x2y3z7 3 300
+x2y3z7 5 300
+x2y3z7 7 300
+x2y3z7 0 300
+quartic 3 300 cone
+quartic 5 300 cone
+quartic 7 300 cone
+quartic 0 300 cone
+quartic 2 300 cone
+klein 2 300 cone
+klein 3 300 cone
+klein 7 300 cone
+quintic 2 300 cone
+quintic 3 300 cone
+quintic 5 300 cone
+quintic 0 300 cone
+x3y3z4 2 300
+x3y3z4 3 300
+x3y3z4 5 300
+x3y3z4 0 300
+x2y4z5 2 300
+x2y4z5 3 300
+x2y4z5 5 300
+x2y4z5 0 300
+x2y5z5 2 300
+x2y5z5 3 300
+x2y5z5 5 300
+x2y5z5 0 300
+x3y3z6 2 300
+x3y3z6 3 300
+x3y3z6 5 300
+x3y3z6 0 300
+x4y4z8 2 300
+x4y4z8 3 300
+x4y4z8 5 300
+x4y4z8 0 300
+alphaP2d 2 300
+alphaP2d 3 300
+alphaP2d 5 300
+x2y3z11 2 600
+x2y3z11 3 600
+x2y3z11 11 600
+w469 2 600
+w469 3 600
+w469 5 600
+x3y4z5 2 900
+x3y4z5 3 900
+x3y4z5 5 900
+x3y4z5 0 900
+# --- threefolds
+3A1 2 300 cone
+3A1 3 300 cone
+3A1 5 300 cone
+3A1 7 300 cone
+3A1 0 300 cone
+3cubic 2 300 cone
+3cubic 3 300 cone
+3cubic 5 300 cone
+3cubic 0 300 cone
+3quartic 2 300 cone
+3quartic 3 300 cone
+3quartic 5 300 cone
+3quartic 0 300 cone
+3quintic 2 300 cone
+3quintic 3 300 cone
+3quintic 5 300 cone
+3quintic 0 300 cone
+3cubicB 3 300 cone
+3quarticB 2 300 cone
+3quinticB 5 300 cone
+3fold223 2 600
+3fold223 3 600
+3fold223 5 600
+3fold223 0 600
+3f2223c2 2 600
+3f2223c2 3 600
+3f2223c2 5 600
+3f2223c2 0 600
+3f3_6 2 600
+3f3_6 3 600
+3f3_6 5 600
+3f3_6 0 600
+3f4_8 2 600
+3f4_8 3 600
+3f4_8 5 600
+3f4_8 0 600
+3f5_10 2 600
+3f5_10 3 600
+3f5_10 5 600
+3f5_10 0 600
+3f2336 2 600
+3f2336 3 600
+3f2336 5 600
+3f2336 0 600
+3f2366 2 600
+3f2366 3 600
+3f2366 5 600
+3f2366 0 600
+3f2666 2 600
+3f2666 3 600
+3f2666 5 600
+3f2666 0 600
+3f2777 2 600
+3f2777 3 600
+3f2777 5 600
+3f2777 0 600
+3f2555 2 600
+3f2555 3 600
+3f2555 5 600
+3f2555 0 600
+3f3444 2 600
+3f3444 3 600
+3f3444 5 600
+3f3444 0 600
+3f3334 2 600
+3f3334 3 600
+3f3334 5 600
+3f3334 0 600
+3f4445 2 600
+3f4445 3 600
+3f4445 5 600
+3f4445 0 600
+3f2377 2 900
+3f2377 3 900
+3f2377 7 900
+3f23742 2 900
+3f23742 3 900
+3f23742 7 900
+3f2345 2 900
+3f2345 3 900
+3f2345 7 900
+# --- fourfolds
+4A1 2 300 cone
+4A1 3 300 cone
+4A1 5 300 cone
+4A1 0 300 cone
+4cubic 2 300 cone
+4cubic 3 300 cone
+4cubic 5 300 cone
+4cubic 0 300 cone
+4quartic 2 300 cone
+4quartic 3 300 cone
+4quartic 5 300 cone
+4quartic 0 300 cone
+4quintic 2 300 cone
+4quintic 3 300 cone
+4quintic 5 300 cone
+4quintic 0 300 cone
+4sextic 2 300 cone
+4sextic 3 300 cone
+4sextic 5 300 cone
+4sextic 0 300 cone
+4cubicB 3 300 cone
+4quinticB 5 300 cone
+4sexticB 2 300 cone
+4sexticB 3 300 cone
+4f22223 2 900
+4f22223 3 900
+4f22223 5 900
+4f33336 2 900
+4f33336 3 900
+4f33336 5 900
+4f5_10 2 900
+4f5_10 3 900
+4f5_10 5 900
+4f22246 2 900
+4f22246 3 900
+4f22246 5 900
+# --- complete intersections
+ci22P3 3 600 cone
+ci22P3 5 600 cone
+ci22P3 0 600 cone
+ci23P3 3 600 cone
+ci23P3 5 600 cone
+ci23P3 0 600 cone
+ci22P4 3 600 cone
+ci22P4 5 600 cone
+ci22P4 0 600 cone
+ci23P4 3 600 -
+ci23P4 5 600 -
+ci23P4 0 600 -
+ci33P4 3 600 -
+ci33P4 5 600 -
+ci33P4 0 600 -
+ci22P5 3 600 -
+ci22P5 5 600 -
+ci22P5 0 600 -
+ci33P5 3 600 -
+ci33P5 5 600 -
+ci33P5 0 600 -
+ci22P3c2 2 600 cone
+ci22P4c2 2 600 -
+ci23P3 2 600 cone
+ci23P4 2 600 -
+ci33P4 2 600 -
+ci33P5 2 600 -
+ci22P5 2 600 -
+wci2345a 3 600
+wci2345a 5 600
+wci2345a 0 600
+wci2345b 2 600
+wci2345b 3 600
+wci1123 3 900
+wci1123 5 900
+wci1123 2 900
+wci1122 3 900
+wci1122 5 900
+wci1122 2 900
+# --- not Cohen-Macaulay cones, quotients, non-normal
+segP1P1 2 600 cone
+segP1P1 5 600 cone
+segP1P1 0 600 cone
+segExP1 2 600 cone
+segExP1 5 600 cone
+segExP1 0 600 cone
+segC3xP1 2 600 cone
+segC3xP1 5 600 cone
+segC3xP1 0 600 cone
+segEWxP1 3 600 cone
+segKlxP1 2 600 cone
+segKlxP1 3 600 cone
+segC3xP1 3 600 cone
+segP1P2 2 600 cone
+segP1P2 3 600 cone
+segExP2 2 900 -
+segExP2 5 900 -
+segExE 2 900 cone
+segExE 5 900 cone
+segEWxEW 3 900 cone
+ver2_3 2 600 cone
+ver2_3 3 600 cone
+ver2_3 5 600 cone
+ver2_4 2 600 cone
+ver2_4 3 600 cone
+ver2_4 5 600 cone
+ver3_2 2 600 cone
+ver3_2 3 600 cone
+ver3_2 5 600 cone
+ver3_3 2 900 -
+ver3_3 3 900 -
+ver4_2 2 900 -
+ver4_2 3 900 -
+ratquartic 2 300 cone
+ratquartic 3 300 cone
+ratquartic 5 300 cone
+projVer 3 600 cone
+projVer 5 600 cone
+nonnormal 2 600
+nonnormal 3 600
+nonnormal 5 600
+cyc3_111w 2 900
+cyc3_111w 3 900
+cyc5_12 3 900
+cyc5_12 5 900
+alphaP 2 1500 - 3
+alphaP 3 1500 - 3
+# --- added: complete intersections of Fermat type (smooth when the coefficients are distinct mod p)
+ci33P5f 7 900
+ci33P5f 0 900
+ci24P5f 7 900
+ci22P5f 7 600
+ci23P5f 5 900
+ci23P5f 7 900
+wci1122f 7 900
+wci1122f 0 900
+wci1112f 7 900
+wci1112f 5 900

@@ -1,0 +1,4 @@
+# Reviewed statement/definition files.  One line per file:  <sha256>  <path relative to lean/>
+# ONLY A HUMAN EDITS THIS FILE, after reading the file line by line.
+# A spec file not listed here is UNREVIEWED: its theorems count as "draft", never as "verified".
+e7543262256651101c8b869b1f36a5c7323af0f54ed68b9fc5a934375122d5f8  QHKernels/Spec.lean

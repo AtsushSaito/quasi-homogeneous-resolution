@@ -1,0 +1,4 @@
+CONE cubic p=3 dim Y = 1; omega_Y = cotangentSheaf(1, Y), rank 2
+CONE O     i=1 n=0..8: {1, 0, 0, 0, 0, 0, 0, 0, 0} total 1
+CONE omega i=1 n=1..8: {3, 0, 0, 0, 0, 0, 0, 0} total 3
+CONETOT cubic 3 O [1] W [3]

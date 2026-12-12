@@ -1,0 +1,131 @@
+# PROPOSAL (2026-12-10, drafted by AI).  This file does nothing where it is.
+# A human installs it with `sh lean/ci/install.sh`, which copies it to .github/workflows/lean.yml.
+#
+# What CI checks, and what it cannot check:
+#   checks  — agent PRs do not touch human-only files; clean build with warnings as errors; every
+#             target has exactly its Spec type and only the three standard axioms; dependencies are
+#             at the manifest revisions; the kernel replay (leanchecker) accepts every module;
+#             on main and weekly, also a replay of all imports (Mathlib included) and --strict.
+#   cannot  — decide whether a statement in a Spec file says what was intended.  That is the human
+#             review recorded in spec.lock; CI only checks that reviewed files did not change.
+name: lean
+on:
+  pull_request:
+    paths: ["lean/**", ".github/workflows/lean.yml"]
+  push:
+    branches: [main]
+    paths: ["lean/**", ".github/workflows/lean.yml"]
+  schedule:
+    - cron: "17 3 * * 1"   # Mondays 03:17 UTC: full replay on main, catches toolchain/cache drift
+  workflow_dispatch:
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+
+      # A file counts as human-only only if it already exists on the base branch: the first PR that
+      # introduces lean/ necessarily adds these files, and that PR is reviewed by a human as a whole.
+      # The list of reviewed spec files is read from the BASE branch's spec.lock, so a PR cannot
+      # unprotect a file by deleting its line.
+      - name: Human-only files must not change in agent PRs
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.labels.*.name, 'human-reviewed')
+        env:
+          BASE: origin/${{ github.base_ref }}
+        run: |
+          changed=$(git diff --name-only "$BASE"...HEAD)
+          protected=$(echo "$changed" | grep -E '^(lean/spec\.lock|lean/scripts/|lean/CLAUDE\.md|lean/lake-manifest\.json|lean/lean-toolchain|lean/lakefile\.toml|\.github/workflows/|\.claude/agents/)' || true)
+          if git cat-file -e "$BASE:lean/spec.lock" 2>/dev/null; then
+            for f in $(git show "$BASE:lean/spec.lock" | grep -vE '^#|^$' | awk '{print "lean/"$2}'); do
+              echo "$changed" | grep -qx "$f" && protected="$protected $f"
+            done
+          fi
+          bad=""
+          for f in $protected; do
+            if git cat-file -e "$BASE:$f" 2>/dev/null; then bad="$bad $f"; fi
+          done
+          if [ -n "$bad" ]; then
+            echo "Human-only files that exist on $BASE were changed:$bad"
+            echo "(a human adds the label 'human-reviewed' after reviewing such a change)"
+            exit 1
+          fi
+          if git cat-file -e "$BASE:lean/targets.txt" 2>/dev/null &&
+             git diff "$BASE"...HEAD -- lean/targets.txt | grep -E '^-[^-]'; then
+            echo "targets.txt: lines removed or changed"; exit 1
+          fi
+          if git cat-file -e "$BASE:lean/witnesses.txt" 2>/dev/null &&
+             git diff "$BASE"...HEAD -- lean/witnesses.txt | grep -E '^-[^-]'; then
+            echo "witnesses.txt: lines removed or changed"; exit 1
+          fi
+          new=$(for f in $protected; do git cat-file -e "$BASE:$f" 2>/dev/null || echo "$f"; done)
+          if [ -n "$new" ]; then
+            { echo "### Human-only files ADDED by this PR (not on the base branch yet)"; echo '```'; echo "$new"; echo '```'
+              echo "They are not protected until merged: review them in this PR."; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://github.com/leanprover/elan/releases/latest/download/elan-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          ./elan-init -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Cache Lean toolchain and packages
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan/toolchains
+            lean/.lake/packages
+          key: lean-${{ runner.os }}-${{ hashFiles('lean/lean-toolchain', 'lean/lake-manifest.json') }}
+
+      - name: Mathlib cache
+        working-directory: lean
+        run: lake exe cache get
+
+      - name: The manifest must not change during the build
+        working-directory: lean
+        run: git diff --exit-code -- lake-manifest.json lean-toolchain lakefile.toml
+
+      # Pull requests: draft mode + replay of the project's modules.
+      # main (push, weekly, manual): --strict + replay of all imports.
+      - name: Verify
+        working-directory: lean
+        run: |
+          set -o pipefail
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            REPLAY=1 sh scripts/verify.sh 2>&1 | tee verify.log
+          else
+            REPLAY=1 REPLAY_FRESH=1 sh scripts/verify.sh --strict 2>&1 | tee verify.log
+          fi
+
+      - name: Summary
+        if: always()
+        working-directory: lean
+        run: |
+          {
+            echo "### lean/scripts/verify.sh (${{ github.event_name }})"
+            echo '```'
+            if [ -f verify.log ]; then
+              grep -E '^(dependencies|coverage|replay|non-vacuity|NO WITNESS|SPEC IMPORTS|UNREVIEWED|DRAFT PASS|PASS|FAIL)' verify.log || tail -20 verify.log
+            else
+              echo "verify.sh did not run (an earlier step failed)"
+            fi
+            echo '```'
+            echo "Only a PASS of \`--strict\` on main counts as \"verified\" (lean/CLAUDE.md)."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Proposed CI files not yet installed (notice only)
+        if: always()
+        run: |
+          for pair in "lean/ci/lean.yml:.github/workflows/lean.yml" "lean/ci/verify.sh:lean/scripts/verify.sh" "lean/ci/Nonvacuous.lean:lean/scripts/Nonvacuous.lean"; do
+            src=${pair%%:*}; dst=${pair##*:}
+            if [ -f "$src" ] && ! diff -q <(grep -v '^# PROPOSAL\|^# A human installs' "$src") <(grep -v '^# PROPOSAL\|^# A human installs' "$dst") >/dev/null; then
+              echo "::notice file=$src::$src differs from $dst — a proposal is waiting for 'sh lean/ci/install.sh'"
+            fi
+          done

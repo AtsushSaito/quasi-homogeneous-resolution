@@ -1,0 +1,22 @@
+== E7c2  p=2  weights={6, 4, 9}  mode=max/first
+start: F = x^3 + x*y^3 + z^2   (r_max,|N|) = (4,1)
+step 1: r=4  P0 nonvanishing {y}  omega!=0: x:2 z:1 s:3  F'' = x^3*t1 + x*y^3 + z^2
+   (r_max,|N|) = (3,2)   [p | r]
+step 2: r=3  P0 nonvanishing {y,s}  omega!=0: x:1 z:2 t1:1  F'' = x^3*t1*t2 + x*y^3 + z^2*t2
+   (r_max,|N|) = (3,1)
+step 3: r=3  P0 nonvanishing {x,z,t1,t2}  omega!=0: y:1 s:2  F'' = x^3*t1*t2 + x*y^3*t3 + z^2*t2
+   (r_max,|N|) = (2,3)
+step 4: r=2  P0 nonvanishing {x,z,s,t1,t2}  omega!=0: y:1 t3:1  F'' = x^3*t1*t2 + x*y^3*t3*t4^2 + z^2*t2
+   (r_max,|N|) = (2,2)   [p | r]
+step 5: r=2  P0 nonvanishing {y,z,s,t3,t4}  omega!=0: x:1 t1:1 t2:1  F'' = x^3*t1*t2*t5^2 + x*y^3*t3*t4^2 + z^2*t2
+   (r_max,|N|) = (2,1)   [p | r]
+step 6: r=2  P0 nonvanishing {x,y,t1,t2,t3,t4,t5}  omega!=0: z:1 s:1  F'' = x^3*t1*t2*t5^2 + x*y^3*t3*t4^2 + z^2*t2*t6
+   (r_max,|N|) = (1,0)   [p | r]
+final: 10 generators, rank 7, F = x^3*t1*t2*t5^2 + x*y^3*t3*t4^2 + z^2*t2*t6
+   U_chi strata: 20; G strata: 20 (U_chi = G)
+   charts (minimal realised semistable strata): 9
+   chart, vanishing {s,t6}: k[z_0..z_1, w^(+-1) x1]/(zz_1*ww_0^4+ww_0+1)  singular=false
+   chart, vanishing {z,t6}: k[z_0..z_1, w^(+-1) x1]/(zz_0^2*zz_1*ww_0+ww_0+1)  singular=false
+   chart, vanishing {x,t2,t5}: k[z_0..z_2, w^(+-1) x0]/(zz_0^3*zz_1*zz_2^2+zz_0+zz_1)  singular=false
+   chart, vanishing {t1,t5}: k[z_0..z_1, w^(+-1) x1]/(zz_0*zz_1^2*ww_0+ww_0+1)  singular=false
+RESULT E7c2 p=2 max/first: steps=6 failures=0

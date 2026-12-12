@@ -1,0 +1,6 @@
+CONE 3A1 p=0 dim Y = 2; omega_Y = cotangentSheaf(2, Y), rank 1
+CONE O     i=1 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=2 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=2 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT 3A1 0 O [0,0] W [0,0]

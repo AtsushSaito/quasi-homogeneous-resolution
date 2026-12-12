@@ -1,0 +1,12 @@
+== D4c2  p=2  weights={2, 2, 3}  mode=max/last
+start: F = x^2*y + x*y^2 + z^2   (r_max,|N|) = (2,1)
+step 1: r=2  P0 nonvanishing {x,y}  omega!=0: z:1 s:1  F'' = x^2*y + x*y^2 + z^2*t1
+   (r_max,|N|) = (1,0)   [p | r]
+final: 5 generators, rank 2, F = x^2*y + x*y^2 + z^2*t1
+   U_chi strata: 14; G strata: 14 (U_chi = G)
+   charts (minimal realised semistable strata): 4
+   chart, vanishing {y,s,t1}: k[z_0..z_2, w^(+-1) x0]/(zz_0^2+zz_0+zz_2)  singular=false
+   chart, vanishing {x,s,t1}: k[z_0..z_2, w^(+-1) x0]/(zz_0^2+zz_0+zz_2)  singular=false
+   chart, vanishing {y,z,t1}: k[z_0..z_2, w^(+-1) x0]/(zz_1^2*zz_2+zz_0^2+zz_0)  singular=false
+   chart, vanishing {x,z,t1}: k[z_0..z_2, w^(+-1) x0]/(zz_1^2*zz_2+zz_0^2+zz_0)  singular=false
+RESULT D4c2 p=2 max/last: steps=1 failures=0

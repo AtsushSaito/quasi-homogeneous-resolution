@@ -1,0 +1,361 @@
+FTEST	A1_p2_w1n1	C1	2	3	2	3	-1	true	1	z	true	true	true	ideal 1	.393061	TestIdeals 1.01
+FTEST	A2_p2_w1n1	C1	2	3	3	4	-1	true	1	z	true	true	true	ideal 1	.422801	TestIdeals 1.01
+FTEST	A3_p2_w1n1	C1	2	3	4	5	-1	true	1	z	true	true	true	ideal 1	.461641	TestIdeals 1.01
+FTEST	A4_p2_w1n1	C1	2	3	5	6	-1	true	1	z	true	true	true	ideal 1	.429421	TestIdeals 1.01
+FTEST	A5_p2_w1n1	C1	2	3	6	7	-1	true	1	z	true	true	true	ideal 1	.418041	TestIdeals 1.01
+FTEST	A6_p2_w1n1	C1	2	3	7	8	-1	true	1	z	true	true	true	ideal 1	.3972	TestIdeals 1.01
+FTEST	A7_p2_w1n1	C1	2	3	8	9	-1	true	1	z	true	true	true	ideal 1	.487985	TestIdeals 1.01
+FTEST	A3_p2_whh1	C1	2	3	4	5	-1	true	1	z	true	true	true	ideal 1	.409704	TestIdeals 1.01
+FTEST	A5_p2_whh1	C1	2	3	6	7	-1	true	1	z	true	true	true	ideal 1	.377456	TestIdeals 1.01
+FTEST	A7_p2_whh1	C1	2	3	8	9	-1	true	1	z	true	true	true	ideal 1	.476353	TestIdeals 1.01
+FTEST	A9_p2_whh1	C1	2	3	10	11	-1	true	1	z	true	true	true	ideal 1	.481558	TestIdeals 1.01
+FTEST	D40_p2	C1	2	3	6	7	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.402044	TestIdeals 1.01
+FTEST	D60_p2	C1	2	3	10	11	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.465869	TestIdeals 1.01
+FTEST	D80_p2	C1	2	3	14	15	-1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.491058	TestIdeals 1.01
+FTEST	D50_p2	C1	2	3	8	9	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.398324	TestIdeals 1.01
+FTEST	D70_p2	C1	2	3	12	13	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.471592	TestIdeals 1.01
+FTEST	E60_p2	C1	2	3	12	13	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.3946	TestIdeals 1.01
+FTEST	E7_p2	C1	2	3	18	19	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.449552	TestIdeals 1.01
+FTEST	E8_p2	C1	2	3	30	31	-1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.479042	TestIdeals 1.01
+FTEST	A1_p3_w1n1	C1	3	3	2	3	-1	true	1	x	true	true	true	ideal 1	.258502	TestIdeals 1.01
+FTEST	A2_p3_w1n1	C1	3	3	3	4	-1	true	1	z	true	true	true	ideal 1	.370715	TestIdeals 1.01
+FTEST	A3_p3_w1n1	C1	3	3	4	5	-1	true	1	z	true	true	true	ideal 1	.343111	TestIdeals 1.01
+FTEST	A4_p3_w1n1	C1	3	3	5	6	-1	true	1	z	true	true	true	ideal 1	.321109	TestIdeals 1.01
+FTEST	A5_p3_w1n1	C1	3	3	6	7	-1	true	1	z	true	true	true	ideal 1	.326785	TestIdeals 1.01
+FTEST	A6_p3_w1n1	C1	3	3	7	8	-1	true	1	z	true	true	true	ideal 1	.36752	TestIdeals 1.01
+FTEST	A7_p3_w1n1	C1	3	3	8	9	-1	true	1	z	true	true	true	ideal 1	.360234	TestIdeals 1.01
+FTEST	A3_p3_whh1	C1	3	3	4	5	-1	true	1	z	true	true	true	ideal 1	.343047	TestIdeals 1.01
+FTEST	A5_p3_whh1	C1	3	3	6	7	-1	true	1	z	true	true	true	ideal 1	.391327	TestIdeals 1.01
+FTEST	A7_p3_whh1	C1	3	3	8	9	-1	true	1	z	true	true	true	ideal 1	.370694	TestIdeals 1.01
+FTEST	A9_p3_whh1	C1	3	3	10	11	-1	true	1	z	true	true	true	ideal 1	.418479	TestIdeals 1.01
+FTEST	D4_p3	C1	3	3	6	7	-1	true	1	y	true	true	true	ideal 1	.362952	TestIdeals 1.01
+FTEST	D5_p3	C1	3	3	8	9	-1	true	1	y	true	true	true	ideal 1	.361769	TestIdeals 1.01
+FTEST	D6_p3	C1	3	3	10	11	-1	true	1	y	true	true	true	ideal 1	.416692	TestIdeals 1.01
+FTEST	D7_p3	C1	3	3	12	13	-1	true	1	y	true	true	true	ideal 1	.402426	TestIdeals 1.01
+FTEST	D8_p3	C1	3	3	14	15	-1	true	1	y	true	true	true	ideal 1	.371162	TestIdeals 1.01
+FTEST	E6_p3	C1	3	3	12	13	-1	false	none<=4	-	false	false	false	ideal(z,y,x)	.344689	TestIdeals 1.01
+FTEST	E7_p3	C1	3	3	18	19	-1	false	none<=4	-	false	false	false	ideal(z,y,x)	.374621	TestIdeals 1.01
+FTEST	E8_p3	C1	3	3	30	31	-1	false	none<=4	-	false	false	false	ideal(z,y,x)	.373528	TestIdeals 1.01
+FTEST	A1_p5_w1n1	C1	5	3	2	3	-1	true	1	x	true	true	true	ideal 1	.258897	TestIdeals 1.01
+FTEST	A2_p5_w1n1	C1	5	3	3	4	-1	true	1	x	true	true	true	ideal 1	.254753	TestIdeals 1.01
+FTEST	A3_p5_w1n1	C1	5	3	4	5	-1	true	1	x	true	true	true	ideal 1	.252272	TestIdeals 1.01
+FTEST	A4_p5_w1n1	C1	5	3	5	6	-1	true	1	z	true	true	true	ideal 1	.342045	TestIdeals 1.01
+FTEST	A5_p5_w1n1	C1	5	3	6	7	-1	true	1	z	true	true	true	ideal 1	.306304	TestIdeals 1.01
+FTEST	A6_p5_w1n1	C1	5	3	7	8	-1	true	1	z	true	true	true	ideal 1	.298182	TestIdeals 1.01
+FTEST	A7_p5_w1n1	C1	5	3	8	9	-1	true	1	z	true	true	true	ideal 1	.291899	TestIdeals 1.01
+FTEST	A3_p5_whh1	C1	5	3	4	5	-1	true	1	x	true	true	true	ideal 1	.299117	TestIdeals 1.01
+FTEST	A5_p5_whh1	C1	5	3	6	7	-1	true	1	z	true	true	true	ideal 1	.330611	TestIdeals 1.01
+FTEST	A7_p5_whh1	C1	5	3	8	9	-1	true	1	z	true	true	true	ideal 1	.356782	TestIdeals 1.01
+FTEST	A9_p5_whh1	C1	5	3	10	11	-1	true	1	z	true	true	true	ideal 1	.374743	TestIdeals 1.01
+FTEST	D4_p5	C1	5	3	6	7	-1	true	1	x	true	true	true	ideal 1	.355018	TestIdeals 1.01
+FTEST	D5_p5	C1	5	3	8	9	-1	true	1	y	true	true	true	ideal 1	.386688	TestIdeals 1.01
+FTEST	D6_p5	C1	5	3	10	11	-1	true	1	y	true	true	true	ideal 1	.349619	TestIdeals 1.01
+FTEST	D7_p5	C1	5	3	12	13	-1	true	1	y	true	true	true	ideal 1	.350797	TestIdeals 1.01
+FTEST	D8_p5	C1	5	3	14	15	-1	true	1	y	true	true	true	ideal 1	.394467	TestIdeals 1.01
+FTEST	E6_p5	C1	5	3	12	13	-1	true	1	x	true	true	true	ideal 1	.370085	TestIdeals 1.01
+FTEST	E7_p5	C1	5	3	18	19	-1	true	1	y	true	true	true	ideal 1	.361533	TestIdeals 1.01
+FTEST	E8_p5	C1	5	3	30	31	-1	false	none<=3	-	false	false	false	ideal(z,y,x)	.372046	TestIdeals 1.01
+FTEST	A1_p7_w1n1	C1	7	3	2	3	-1	true	1	x	true	true	true	ideal 1	.264221	TestIdeals 1.01
+FTEST	A2_p7_w1n1	C1	7	3	3	4	-1	true	1	x	true	true	true	ideal 1	.28384	TestIdeals 1.01
+FTEST	A3_p7_w1n1	C1	7	3	4	5	-1	true	1	x	true	true	true	ideal 1	.309652	TestIdeals 1.01
+FTEST	A4_p7_w1n1	C1	7	3	5	6	-1	true	1	x	true	true	true	ideal 1	.280212	TestIdeals 1.01
+FTEST	A5_p7_w1n1	C1	7	3	6	7	-1	true	1	x	true	true	true	ideal 1	.297537	TestIdeals 1.01
+FTEST	A6_p7_w1n1	C1	7	3	7	8	-1	true	1	z	true	true	true	ideal 1	.393256	TestIdeals 1.01
+FTEST	A7_p7_w1n1	C1	7	3	8	9	-1	true	1	z	true	true	true	ideal 1	.372713	TestIdeals 1.01
+FTEST	A3_p7_whh1	C1	7	3	4	5	-1	true	1	x	true	true	true	ideal 1	.28128	TestIdeals 1.01
+FTEST	A5_p7_whh1	C1	7	3	6	7	-1	true	1	x	true	true	true	ideal 1	.275536	TestIdeals 1.01
+FTEST	A7_p7_whh1	C1	7	3	8	9	-1	true	1	z	true	true	true	ideal 1	.350216	TestIdeals 1.01
+FTEST	A9_p7_whh1	C1	7	3	10	11	-1	true	1	z	true	true	true	ideal 1	.382878	TestIdeals 1.01
+FTEST	D4_p7	C1	7	3	6	7	-1	true	1	x	true	true	true	ideal 1	.323361	TestIdeals 1.01
+FTEST	D5_p7	C1	7	3	8	9	-1	true	1	x	true	true	true	ideal 1	.30141	TestIdeals 1.01
+FTEST	D6_p7	C1	7	3	10	11	-1	true	1	y	true	true	true	ideal 1	.306659	TestIdeals 1.01
+FTEST	D7_p7	C1	7	3	12	13	-1	true	1	y	true	true	true	ideal 1	.344801	TestIdeals 1.01
+FTEST	D8_p7	C1	7	3	14	15	-1	true	1	y	true	true	true	ideal 1	.381207	TestIdeals 1.01
+FTEST	E6_p7	C1	7	3	12	13	-1	true	1	y	true	true	true	ideal 1	.389543	TestIdeals 1.01
+FTEST	E7_p7	C1	7	3	18	19	-1	true	1	x	true	true	true	ideal 1	.38965	TestIdeals 1.01
+FTEST	E8_p7	C1	7	3	30	31	-1	true	1	y	true	true	true	ideal 1	.331104	TestIdeals 1.01
+FTEST	BP233_p2	C2	2	3	6	7	-1	false	none<=7	-	false	false	false	ideal(z,y,x)	.426221	TestIdeals 1.01
+FTEST	BP235_p2	C2	2	3	30	31	-1	false	none<=7	-	false	false	false	ideal(y,x,z^2)	.459687	TestIdeals 1.01
+FTEST	BP237_p2	C2	2	3	42	41	1	false	none<=7	-	false	false	false	ideal(y,x,z^3)	.55808	TestIdeals 1.01
+FTEST	BP255_p2	C2	2	3	10	9	1	false	none<=7	-	false	false	false	ideal(x,z^2,y^2)	.60496	TestIdeals 1.01
+FTEST	BP257_p2	C2	2	3	70	59	11	false	none<=7	-	false	false	false	ideal(x,y^2,z^3)	.524411	TestIdeals 1.01
+FTEST	BP277_p2	C2	2	3	14	11	3	false	none<=7	-	false	false	false	ideal(x,z^3,y^3)	.593827	TestIdeals 1.01
+FTEST	BP333_p2	C2	2	3	3	3	0	false	none<=7	-	false	false	false	ideal(z,y,x)	.454567	TestIdeals 1.01
+FTEST	BP334_p2	C2	2	3	12	11	1	false	none<=7	-	false	false	false	ideal(y,x,z^2)	.600562	TestIdeals 1.01
+FTEST	BP335_p2	C2	2	3	15	13	2	false	none<=7	-	false	false	false	ideal(y,x,z^2)	.524508	TestIdeals 1.01
+FTEST	BP336_p2	C2	2	3	6	5	1	false	none<=7	-	false	false	false	ideal(y,x,z^3)	.543402	TestIdeals 1.01
+FTEST	BP337_p2	C2	2	3	21	17	4	false	none<=7	-	false	false	false	ideal(y,x,z^3)	.574819	TestIdeals 1.01
+FTEST	BP345_p2	C2	2	3	60	47	13	false	none<=7	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)	.661091	TestIdeals 1.01
+FTEST	BP347_p2	C2	2	3	84	61	23	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)	.712313	TestIdeals 1.01
+FTEST	BP355_p2	C2	2	3	15	11	4	false	none<=7	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)	.653618	TestIdeals 1.01
+FTEST	BP356_p2	C2	2	3	30	21	9	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)	.578642	TestIdeals 1.01
+FTEST	BP357_p2	C2	2	3	105	71	34	false	none<=7	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3)	.752939	TestIdeals 1.01
+FTEST	BP367_p2	C2	2	3	42	27	15	false	none<=7	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y^3)	.67563	TestIdeals 1.01
+FTEST	BP377_p2	C2	2	3	21	13	8	false	none<=7	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y^3)	.729268	TestIdeals 1.01
+FTEST	BP455_p2	C2	2	3	20	13	7	false	none<=7	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.849419	TestIdeals 1.01
+FTEST	BP457_p2	C2	2	3	140	83	57	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,y*z^3,x*z^3,z^5)	.827006	TestIdeals 1.01
+FTEST	BP477_p2	C2	2	3	28	15	13	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,x*y^3,z^5,y^5)	1.01116	TestIdeals 1.01
+FTEST	BP555_p2	C2	2	3	5	3	2	false	none<=7	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.930781	TestIdeals 1.01
+FTEST	BP556_p2	C2	2	3	30	17	13	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3)	.913745	TestIdeals 1.01
+FTEST	BP557_p2	C2	2	3	35	19	16	false	none<=7	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,y*z^3,x*z^3,z^5)	.870011	TestIdeals 1.01
+FTEST	BP567_p2	C2	2	3	210	107	103	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,y^4,x*y^3,z^5)	1.06268	TestIdeals 1.01
+FTEST	BP577_p2	C2	2	3	35	17	18	false	none<=7	-	false	false	false	ideal(x^2*z,x^2*y,x^3,y*z^3,x*z^3,y^3*z,x*y^3,z^5,y^5)	1.14865	TestIdeals 1.01
+FTEST	BP677_p2	C2	2	3	42	19	23	false	none<=7	-	false	false	false	ideal(y*z^3,x*z^3,y^3*z,x^3*z,x*y^3,x^3*y,x^4,z^5,y^5)	1.56255	TestIdeals 1.01
+FTEST	BP777_p2	C2	2	3	7	3	4	false	none<=7	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x*y*z^3,x^2*z^3,y^3*z^2,x^3*z^2,y^4*z,x*y^3*z,x^3*y*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)	1.04911	TestIdeals 1.01
+FTEST	BP222_p3	C2	3	3	2	3	-1	true	1	x	true	true	true	ideal 1	.230825	TestIdeals 1.01
+FTEST	BP223_p3	C2	3	3	6	8	-2	true	1	z	true	true	true	ideal 1	.3228	TestIdeals 1.01
+FTEST	BP224_p3	C2	3	3	4	5	-1	true	1	z	true	true	true	ideal 1	.271471	TestIdeals 1.01
+FTEST	BP225_p3	C2	3	3	10	12	-2	true	1	z	true	true	true	ideal 1	.302609	TestIdeals 1.01
+FTEST	BP226_p3	C2	3	3	6	7	-1	true	1	z	true	true	true	ideal 1	.3787	TestIdeals 1.01
+FTEST	BP227_p3	C2	3	3	14	16	-2	true	1	z	true	true	true	ideal 1	.296537	TestIdeals 1.01
+FTEST	BP234_p3	C2	3	3	12	13	-1	false	none<=4	-	false	false	false	ideal(z,y,x)	.319319	TestIdeals 1.01
+FTEST	BP235_p3	C2	3	3	30	31	-1	false	none<=4	-	false	false	false	ideal(z,y,x)	.379933	TestIdeals 1.01
+FTEST	BP237_p3	C2	3	3	42	41	1	false	none<=4	-	false	false	false	ideal(y,x,z^2)	.392337	TestIdeals 1.01
+FTEST	BP244_p3	C2	3	3	4	4	0	false	none<=4	-	false	false	false	ideal(z,y,x)	.364693	TestIdeals 1.01
+FTEST	BP245_p3	C2	3	3	20	19	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.420804	TestIdeals 1.01
+FTEST	BP246_p3	C2	3	3	12	11	1	false	none<=4	-	false	false	false	ideal(y,x,z^2)	.391105	TestIdeals 1.01
+FTEST	BP247_p3	C2	3	3	28	25	3	false	none<=4	-	false	false	false	ideal(y,x,z^2)	.426831	TestIdeals 1.01
+FTEST	BP255_p3	C2	3	3	10	9	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.481903	TestIdeals 1.01
+FTEST	BP256_p3	C2	3	3	30	26	4	false	none<=4	-	false	false	false	ideal(y,x,z^2)	.465061	TestIdeals 1.01
+FTEST	BP257_p3	C2	3	3	70	59	11	false	none<=4	-	false	false	false	ideal(y,x,z^2)	.542808	TestIdeals 1.01
+FTEST	BP267_p3	C2	3	3	42	34	8	false	none<=4	-	false	false	false	ideal(x,z^2,y^2)	.505027	TestIdeals 1.01
+FTEST	BP277_p3	C2	3	3	14	11	3	false	none<=4	-	false	false	false	ideal(x,z^2,y^2)	.524954	TestIdeals 1.01
+FTEST	BP344_p3	C2	3	3	12	10	2	false	none<=4	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.53489	TestIdeals 1.01
+FTEST	BP345_p3	C2	3	3	60	47	13	false	none<=4	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.542503	TestIdeals 1.01
+FTEST	BP347_p3	C2	3	3	84	61	23	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)	.540728	TestIdeals 1.01
+FTEST	BP355_p3	C2	3	3	15	11	4	false	none<=4	-	false	false	false	ideal(y*z,x*z,x*y,x^2,z^3,y^3)	.559259	TestIdeals 1.01
+FTEST	BP357_p3	C2	3	3	105	71	34	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)	.564238	TestIdeals 1.01
+FTEST	BP377_p3	C2	3	3	21	13	8	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)	.545155	TestIdeals 1.01
+FTEST	BP444_p3	C2	3	3	4	3	1	false	none<=4	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.515436	TestIdeals 1.01
+FTEST	BP445_p3	C2	3	3	20	14	6	false	none<=4	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.531249	TestIdeals 1.01
+FTEST	BP446_p3	C2	3	3	12	8	4	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)	.500416	TestIdeals 1.01
+FTEST	BP447_p3	C2	3	3	28	18	10	false	none<=4	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)	.488152	TestIdeals 1.01
+FTEST	BP455_p3	C2	3	3	20	13	7	false	none<=4	-	false	false	false	ideal(y*z,x*z,x*y,x^2,z^3,y^3)	.643075	TestIdeals 1.01
+FTEST	BP456_p3	C2	3	3	60	37	23	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)	.515148	TestIdeals 1.01
+FTEST	BP457_p3	C2	3	3	140	83	57	false	none<=4	-	false	false	false	ideal(x*y,x^2,y*z^2,x*z^2,y^3,z^4)	.729858	TestIdeals 1.01
+FTEST	BP467_p3	C2	3	3	84	47	37	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)	.649213	TestIdeals 1.01
+FTEST	BP477_p3	C2	3	3	28	15	13	false	none<=4	-	false	false	false	ideal(x^2,x*z^2,x*y^2,z^4,y^2*z^2,y^4)	1.01721	TestIdeals 1.01
+FTEST	BP555_p3	C2	3	3	5	3	2	false	none<=4	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.548246	TestIdeals 1.01
+FTEST	BP556_p3	C2	3	3	30	17	13	false	none<=4	-	false	false	false	ideal(y*z^2,x*z^2,x*y*z,y^3,x*y^2,x^2*y,x^3,z^4)	.644151	TestIdeals 1.01
+FTEST	BP557_p3	C2	3	3	35	19	16	false	none<=4	-	false	false	false	ideal(x*y*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3,y^2*z^2,x^2*z^2)	.717305	TestIdeals 1.01
+FTEST	BP567_p3	C2	3	3	210	107	103	false	none<=4	-	false	false	false	ideal(x*y^2,x^3,z^4,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^4)	.878652	TestIdeals 1.01
+FTEST	BP577_p3	C2	3	3	35	17	18	false	none<=4	-	false	false	false	ideal(x^3,z^4,x*z^3,x*y*z^2,x^2*z^2,x*y^2*z,y^4,x*y^3,x^2*y^2,y^2*z^3,y^3*z^2)	.783512	TestIdeals 1.01
+FTEST	BP677_p3	C2	3	3	42	19	23	false	none<=4	-	false	false	false	ideal(z^4,x^2*z^2,y^4,x^2*y^2,x^4,y^2*z^3,y^3*z^2,x*y^2*z^2)	1.12608	TestIdeals 1.01
+FTEST	BP777_p3	C2	3	3	7	3	4	false	none<=4	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x^2*z^3,y^3*z^2,x*y^2*z^2,x^2*y*z^2,x^3*z^2,y^4*z,x^2*y^2*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)	.65363	TestIdeals 1.01
+FTEST	BP222_p5	C2	5	3	2	3	-1	true	1	x	true	true	true	ideal 1	.241345	TestIdeals 1.01
+FTEST	BP223_p5	C2	5	3	6	8	-2	true	1	x	true	true	true	ideal 1	.28505	TestIdeals 1.01
+FTEST	BP224_p5	C2	5	3	4	5	-1	true	1	x	true	true	true	ideal 1	.285904	TestIdeals 1.01
+FTEST	BP225_p5	C2	5	3	10	12	-2	true	1	z	true	true	true	ideal 1	.353476	TestIdeals 1.01
+FTEST	BP226_p5	C2	5	3	6	7	-1	true	1	z	true	true	true	ideal 1	.27804	TestIdeals 1.01
+FTEST	BP227_p5	C2	5	3	14	16	-2	true	1	z	true	true	true	ideal 1	.293308	TestIdeals 1.01
+FTEST	BP233_p5	C2	5	3	6	7	-1	true	1	y	true	true	true	ideal 1	.307449	TestIdeals 1.01
+FTEST	BP234_p5	C2	5	3	12	13	-1	true	1	y	true	true	true	ideal 1	.320161	TestIdeals 1.01
+FTEST	BP235_p5	C2	5	3	30	31	-1	false	none<=3	-	false	false	false	ideal(z,y,x)	.379843	TestIdeals 1.01
+FTEST	BP236_p5	C2	5	3	6	6	0	false	none<=3	-	false	false	false	ideal(z,y,x)	.302093	TestIdeals 1.01
+FTEST	BP237_p5	C2	5	3	42	41	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.315889	TestIdeals 1.01
+FTEST	BP244_p5	C2	5	3	4	4	0	true	none<=3	-	false	false	true	ideal(z,y,x)	.265761	TestIdeals 1.01
+FTEST	BP245_p5	C2	5	3	20	19	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.315883	TestIdeals 1.01
+FTEST	BP246_p5	C2	5	3	12	11	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.320688	TestIdeals 1.01
+FTEST	BP247_p5	C2	5	3	28	25	3	false	none<=3	-	false	false	false	ideal(z,y,x)	.346334	TestIdeals 1.01
+FTEST	BP256_p5	C2	5	3	30	26	4	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.368063	TestIdeals 1.01
+FTEST	BP257_p5	C2	5	3	70	59	11	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.328688	TestIdeals 1.01
+FTEST	BP266_p5	C2	5	3	6	5	1	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.377729	TestIdeals 1.01
+FTEST	BP267_p5	C2	5	3	42	34	8	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.357627	TestIdeals 1.01
+FTEST	BP277_p5	C2	5	3	14	11	3	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.406064	TestIdeals 1.01
+FTEST	BP333_p5	C2	5	3	3	3	0	false	none<=3	-	false	false	false	ideal(z,y,x)	.268917	TestIdeals 1.01
+FTEST	BP334_p5	C2	5	3	12	11	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.378172	TestIdeals 1.01
+FTEST	BP335_p5	C2	5	3	15	13	2	false	none<=3	-	false	false	false	ideal(y,x,z^2)	.384422	TestIdeals 1.01
+FTEST	BP336_p5	C2	5	3	6	5	1	false	none<=3	-	false	false	false	ideal(y,x,z^2)	.334434	TestIdeals 1.01
+FTEST	BP337_p5	C2	5	3	21	17	4	false	none<=3	-	false	false	false	ideal(y,x,z^2)	.379987	TestIdeals 1.01
+FTEST	BP344_p5	C2	5	3	12	10	2	false	none<=3	-	false	false	false	ideal(z,y,x)	.384245	TestIdeals 1.01
+FTEST	BP345_p5	C2	5	3	60	47	13	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.399423	TestIdeals 1.01
+FTEST	BP346_p5	C2	5	3	12	9	3	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.401477	TestIdeals 1.01
+FTEST	BP347_p5	C2	5	3	84	61	23	false	none<=3	-	false	false	false	ideal(x,z^2,y*z,y^2)	.538163	TestIdeals 1.01
+FTEST	BP356_p5	C2	5	3	30	21	9	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)	.448973	TestIdeals 1.01
+FTEST	BP357_p5	C2	5	3	105	71	34	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,y^3,z^4)	.454914	TestIdeals 1.01
+FTEST	BP366_p5	C2	5	3	6	4	2	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)	.37002	TestIdeals 1.01
+FTEST	BP367_p5	C2	5	3	42	27	15	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,y^3,z^4)	.478796	TestIdeals 1.01
+FTEST	BP377_p5	C2	5	3	21	13	8	false	none<=3	-	false	false	false	ideal(x*z,x*y,x^2,y*z^2,y^2*z,z^4,y^4)	.565921	TestIdeals 1.01
+FTEST	BP444_p5	C2	5	3	4	3	1	false	none<=3	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.262098	TestIdeals 1.01
+FTEST	BP445_p5	C2	5	3	20	14	6	false	none<=3	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.533938	TestIdeals 1.01
+FTEST	BP446_p5	C2	5	3	12	8	4	false	none<=3	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.432932	TestIdeals 1.01
+FTEST	BP447_p5	C2	5	3	28	18	10	false	none<=3	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.426867	TestIdeals 1.01
+FTEST	BP456_p5	C2	5	3	60	37	23	false	none<=3	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.474731	TestIdeals 1.01
+FTEST	BP457_p5	C2	5	3	140	83	57	false	none<=3	-	false	false	false	ideal(y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4)	.765662	TestIdeals 1.01
+FTEST	BP466_p5	C2	5	3	12	7	5	false	none<=3	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.525975	TestIdeals 1.01
+FTEST	BP467_p5	C2	5	3	84	47	37	false	none<=3	-	false	false	false	ideal(y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4)	.691277	TestIdeals 1.01
+FTEST	BP477_p5	C2	5	3	28	15	13	false	none<=3	-	false	false	false	ideal(x*z^2,x*y*z,x^2*z,x*y^2,x^2*y,x^3,z^4,y*z^3,y^2*z^2,y^3*z,y^4)	.778229	TestIdeals 1.01
+FTEST	BP566_p5	C2	5	3	30	16	14	false	none<=3	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)	1.11121	TestIdeals 1.01
+FTEST	BP567_p5	C2	5	3	210	107	103	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4)	1.12348	TestIdeals 1.01
+FTEST	BP577_p5	C2	5	3	35	17	18	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,x*y^2*z,x^2*y*z,x^3*z,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4,y^4*z,y^5,x*y^4)	1.0171	TestIdeals 1.01
+FTEST	BP666_p5	C2	5	3	6	3	3	false	none<=3	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)	.998439	TestIdeals 1.01
+FTEST	BP667_p5	C2	5	3	42	20	22	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4)	1.06842	TestIdeals 1.01
+FTEST	BP677_p5	C2	5	3	42	19	23	false	none<=3	-	false	false	false	ideal(y^2*z^2,x*y*z^2,x^2*z^2,x*y^2*z,x^2*y*z,x^3*z,x^2*y^2,x^3*y,x^4,z^5,y*z^4,x*z^4,y^4*z,y^5,x*y^4)	1.51008	TestIdeals 1.01
+FTEST	BP777_p5	C2	5	3	7	3	4	false	none<=3	-	false	false	false	ideal(z^5,y*z^4,x*z^4,y^2*z^3,x*y*z^3,x^2*z^3,y^3*z^2,x*y^2*z^2,x^2*y*z^2,x^3*z^2,y^4*z,x*y^3*z,x^2*y^2*z,x^3*y*z,x^4*z,y^5,x*y^4,x^2*y^3,x^3*y^2,x^4*y,x^5)	1.24264	TestIdeals 1.01
+FTEST	BP222_p7	C2	7	3	2	3	-1	true	1	x	true	true	true	ideal 1	.244712	TestIdeals 1.01
+FTEST	BP223_p7	C2	7	3	6	8	-2	true	1	x	true	true	true	ideal 1	.250346	TestIdeals 1.01
+FTEST	BP224_p7	C2	7	3	4	5	-1	true	1	x	true	true	true	ideal 1	.305947	TestIdeals 1.01
+FTEST	BP225_p7	C2	7	3	10	12	-2	true	1	x	true	true	true	ideal 1	.286201	TestIdeals 1.01
+FTEST	BP226_p7	C2	7	3	6	7	-1	true	1	x	true	true	true	ideal 1	.263807	TestIdeals 1.01
+FTEST	BP227_p7	C2	7	3	14	16	-2	true	1	z	true	true	true	ideal 1	.375255	TestIdeals 1.01
+FTEST	BP233_p7	C2	7	3	6	7	-1	true	1	x	true	true	true	ideal 1	.266961	TestIdeals 1.01
+FTEST	BP234_p7	C2	7	3	12	13	-1	true	1	z	true	true	true	ideal 1	.331812	TestIdeals 1.01
+FTEST	BP235_p7	C2	7	3	30	31	-1	true	1	z	true	true	true	ideal 1	.297208	TestIdeals 1.01
+FTEST	BP236_p7	C2	7	3	6	6	0	true	none<=2	-	false	false	true	ideal(z,y,x)	.25332	TestIdeals 1.01
+FTEST	BP237_p7	C2	7	3	42	41	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.338928	TestIdeals 1.01
+FTEST	BP244_p7	C2	7	3	4	4	0	false	none<=2	-	false	false	false	ideal(z,y,x)	.306258	TestIdeals 1.01
+FTEST	BP245_p7	C2	7	3	20	19	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.385321	TestIdeals 1.01
+FTEST	BP246_p7	C2	7	3	12	11	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.367355	TestIdeals 1.01
+FTEST	BP247_p7	C2	7	3	28	25	3	false	none<=2	-	false	false	false	ideal(y,x,z^2)	.376426	TestIdeals 1.01
+FTEST	BP255_p7	C2	7	3	10	9	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.36304	TestIdeals 1.01
+FTEST	BP256_p7	C2	7	3	30	26	4	false	none<=2	-	false	false	false	ideal(z,y,x)	.373591	TestIdeals 1.01
+FTEST	BP257_p7	C2	7	3	70	59	11	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.385202	TestIdeals 1.01
+FTEST	BP266_p7	C2	7	3	6	5	1	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.261183	TestIdeals 1.01
+FTEST	BP267_p7	C2	7	3	42	34	8	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.380559	TestIdeals 1.01
+FTEST	BP333_p7	C2	7	3	3	3	0	true	none<=2	-	false	false	true	ideal(z,y,x)	.269616	TestIdeals 1.01
+FTEST	BP334_p7	C2	7	3	12	11	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.324353	TestIdeals 1.01
+FTEST	BP335_p7	C2	7	3	15	13	2	false	none<=2	-	false	false	false	ideal(z,y,x)	.372839	TestIdeals 1.01
+FTEST	BP336_p7	C2	7	3	6	5	1	false	none<=2	-	false	false	false	ideal(y,x,z^2)	.293593	TestIdeals 1.01
+FTEST	BP337_p7	C2	7	3	21	17	4	false	none<=2	-	false	false	false	ideal(y,x,z^2)	.399257	TestIdeals 1.01
+FTEST	BP344_p7	C2	7	3	12	10	2	false	none<=2	-	false	false	false	ideal(z,y,x)	.33676	TestIdeals 1.01
+FTEST	BP345_p7	C2	7	3	60	47	13	false	none<=2	-	false	false	false	ideal(y,x,z^2)	.330349	TestIdeals 1.01
+FTEST	BP346_p7	C2	7	3	12	9	3	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.40281	TestIdeals 1.01
+FTEST	BP347_p7	C2	7	3	84	61	23	false	none<=2	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.471651	TestIdeals 1.01
+FTEST	BP355_p7	C2	7	3	15	11	4	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.410921	TestIdeals 1.01
+FTEST	BP356_p7	C2	7	3	30	21	9	false	none<=2	-	false	false	false	ideal(x,z^2,y*z,y^2)	.397406	TestIdeals 1.01
+FTEST	BP357_p7	C2	7	3	105	71	34	false	none<=2	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3,y*z^2)	.505942	TestIdeals 1.01
+FTEST	BP366_p7	C2	7	3	6	4	2	false	none<=2	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)	.384726	TestIdeals 1.01
+FTEST	BP367_p7	C2	7	3	42	27	15	false	none<=2	-	false	false	false	ideal(x*z,x*y,x^2,z^3,y*z^2,y^2*z,y^3)	.510932	TestIdeals 1.01
+FTEST	BP444_p7	C2	7	3	4	3	1	false	none<=2	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.285677	TestIdeals 1.01
+FTEST	BP445_p7	C2	7	3	20	14	6	false	none<=2	-	false	false	false	ideal(z^2,y*z,x*z,y^2,x*y,x^2)	.431665	TestIdeals 1.01
+FTEST	BP446_p7	C2	7	3	12	8	4	false	none<=2	-	false	false	false	ideal(y*z,x*z,y^2,x*y,x^2,z^3)	.38757	TestIdeals 1.01
+FTEST	BP447_p7	C2	7	3	28	18	10	false	none<=2	-	false	false	false	ideal(y^2,x*y,x^2,y*z^2,x*z^2,z^4)	.434875	TestIdeals 1.01
+FTEST	BP455_p7	C2	7	3	20	13	7	false	none<=2	-	false	false	false	ideal(z^2,x*z,y^2,x*y,x^2)	.411223	TestIdeals 1.01
+FTEST	BP456_p7	C2	7	3	60	37	23	false	none<=2	-	false	false	false	ideal(x*z,y^2,x*y,x^2,z^3,y*z^2)	.436328	TestIdeals 1.01
+FTEST	BP457_p7	C2	7	3	140	83	57	false	none<=2	-	false	false	false	ideal(x^2,x*z^2,y^2*z,x*y*z,y^3,x*y^2,z^4,y*z^3)	.636675	TestIdeals 1.01
+FTEST	BP466_p7	C2	7	3	12	7	5	false	none<=2	-	false	false	false	ideal(x^2,z^3,y*z^2,x*z^2,y^2*z,x*y*z,y^3,x*y^2)	.531112	TestIdeals 1.01
+FTEST	BP467_p7	C2	7	3	84	47	37	false	none<=2	-	false	false	false	ideal(x^2,x*z^2,x*y*z,x*y^2,z^4,y*z^3,y^2*z^2,y^3*z,y^4)	.59315	TestIdeals 1.01
+FTEST	BP555_p7	C2	7	3	5	3	2	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.39526	TestIdeals 1.01
+FTEST	BP556_p7	C2	7	3	30	17	13	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.548173	TestIdeals 1.01
+FTEST	BP557_p7	C2	7	3	35	19	16	false	none<=2	-	false	false	false	ideal(y^2*z,x^2*z,y^3,x*y^2,x^2*y,x^3,z^4,y*z^3,x*z^3,x*y*z^2)	.710457	TestIdeals 1.01
+FTEST	BP566_p7	C2	7	3	30	16	14	false	none<=2	-	false	false	false	ideal(z^3,y*z^2,x*z^2,y^2*z,x*y*z,x^2*z,y^3,x*y^2,x^2*y,x^3)	.611032	TestIdeals 1.01
+FTEST	BP567_p7	C2	7	3	210	107	103	false	none<=2	-	false	false	false	ideal(x^2*z,x^2*y,x^3,z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,y^3*z,x*y^2*z,y^4,x*y^3)	.670281	TestIdeals 1.01
+FTEST	BP666_p7	C2	7	3	6	3	3	false	none<=2	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)	.334799	TestIdeals 1.01
+FTEST	BP667_p7	C2	7	3	42	20	22	false	none<=2	-	false	false	false	ideal(z^4,y*z^3,x*z^3,y^2*z^2,x*y*z^2,x^2*z^2,y^3*z,x*y^2*z,x^2*y*z,x^3*z,y^4,x*y^3,x^2*y^2,x^3*y,x^4)	.884495	TestIdeals 1.01
+FTEST	E12_p2	C3	2	3	42	41	1	false	none<=7	-	false	false	false	ideal(z,x,y^3)	.439651	TestIdeals 1.01
+FTEST	E13_p2	C3	2	3	30	29	1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.436061	TestIdeals 1.01
+FTEST	Z11_p2	C3	2	3	30	29	1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.455022	TestIdeals 1.01
+FTEST	Z12_p2	C3	2	3	22	21	1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.433706	TestIdeals 1.01
+FTEST	Q10_p2	C3	2	3	24	23	1	false	none<=7	-	false	false	false	ideal(z,x,y^2)	.375415	TestIdeals 1.01
+FTEST	Q11_p2	C3	2	3	18	17	1	false	none<=7	-	false	false	false	ideal(z,y,x)	.429899	TestIdeals 1.01
+FTEST	S11_p2	C3	2	3	16	15	1	false	none<=7	-	false	false	false	ideal(z,y,x^2)	.519472	TestIdeals 1.01
+FTEST	S12_p2	C3	2	3	13	12	1	false	none<=7	-	false	false	false	ideal(z,y,x)	.578654	TestIdeals 1.01
+FTEST	U12_p2	C3	2	3	12	11	1	false	none<=7	-	false	false	false	ideal(y,x,z^2)	.526792	TestIdeals 1.01
+FTEST	E12_p3	C3	3	3	42	41	1	false	none<=4	-	false	false	false	ideal(z,x,y^2)	.359679	TestIdeals 1.01
+FTEST	E13_p3	C3	3	3	30	29	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.409662	TestIdeals 1.01
+FTEST	E14_p3	C3	3	3	24	23	1	false	none<=4	-	false	false	false	ideal(z,x,y^2)	.348386	TestIdeals 1.01
+FTEST	Z11_p3	C3	3	3	30	29	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.339604	TestIdeals 1.01
+FTEST	Z12_p3	C3	3	3	22	21	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.345564	TestIdeals 1.01
+FTEST	Z13_p3	C3	3	3	18	17	1	false	none<=4	-	false	false	false	ideal(z,x,y^2)	.338381	TestIdeals 1.01
+FTEST	W12_p3	C3	3	3	20	19	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.324184	TestIdeals 1.01
+FTEST	W13_p3	C3	3	3	16	15	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.338177	TestIdeals 1.01
+FTEST	Q10_p3	C3	3	3	24	23	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.381557	TestIdeals 1.01
+FTEST	Q11_p3	C3	3	3	18	17	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.413912	TestIdeals 1.01
+FTEST	Q12_p3	C3	3	3	15	14	1	false	none<=4	-	false	false	false	ideal(z,x,y^2)	.378883	TestIdeals 1.01
+FTEST	S11_p3	C3	3	3	16	15	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.376164	TestIdeals 1.01
+FTEST	S12_p3	C3	3	3	13	12	1	false	none<=4	-	false	false	false	ideal(z,y,x)	.381802	TestIdeals 1.01
+FTEST	E12_p5	C3	5	3	42	41	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.370827	TestIdeals 1.01
+FTEST	E13_p5	C3	5	3	30	29	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.335049	TestIdeals 1.01
+FTEST	E14_p5	C3	5	3	24	23	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.333748	TestIdeals 1.01
+FTEST	Z11_p5	C3	5	3	30	29	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.375126	TestIdeals 1.01
+FTEST	Z12_p5	C3	5	3	22	21	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.339268	TestIdeals 1.01
+FTEST	Z13_p5	C3	5	3	18	17	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.306897	TestIdeals 1.01
+FTEST	W12_p5	C3	5	3	20	19	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.327136	TestIdeals 1.01
+FTEST	W13_p5	C3	5	3	16	15	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.375114	TestIdeals 1.01
+FTEST	Q10_p5	C3	5	3	24	23	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.334697	TestIdeals 1.01
+FTEST	Q11_p5	C3	5	3	18	17	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.31532	TestIdeals 1.01
+FTEST	Q12_p5	C3	5	3	15	14	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.346558	TestIdeals 1.01
+FTEST	S11_p5	C3	5	3	16	15	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.267114	TestIdeals 1.01
+FTEST	S12_p5	C3	5	3	13	12	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.384805	TestIdeals 1.01
+FTEST	U12_p5	C3	5	3	12	11	1	false	none<=3	-	false	false	false	ideal(z,y,x)	.379653	TestIdeals 1.01
+FTEST	E12_p7	C3	7	3	42	41	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.351013	TestIdeals 1.01
+FTEST	E13_p7	C3	7	3	30	29	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.376129	TestIdeals 1.01
+FTEST	E14_p7	C3	7	3	24	23	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.33295	TestIdeals 1.01
+FTEST	Z11_p7	C3	7	3	30	29	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.296464	TestIdeals 1.01
+FTEST	Z12_p7	C3	7	3	22	21	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.302847	TestIdeals 1.01
+FTEST	Z13_p7	C3	7	3	18	17	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.346245	TestIdeals 1.01
+FTEST	W12_p7	C3	7	3	20	19	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.362945	TestIdeals 1.01
+FTEST	W13_p7	C3	7	3	16	15	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.365606	TestIdeals 1.01
+FTEST	Q10_p7	C3	7	3	24	23	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.267227	TestIdeals 1.01
+FTEST	Q11_p7	C3	7	3	18	17	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.290178	TestIdeals 1.01
+FTEST	Q12_p7	C3	7	3	15	14	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.29736	TestIdeals 1.01
+FTEST	S11_p7	C3	7	3	16	15	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.262848	TestIdeals 1.01
+FTEST	S12_p7	C3	7	3	13	12	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.393262	TestIdeals 1.01
+FTEST	U12_p7	C3	7	3	12	11	1	false	none<=2	-	false	false	false	ideal(z,y,x)	.258996	TestIdeals 1.01
+FTEST	Et6_p2	C4	2	3	3	3	0	false	none<=7	-	false	false	false	ideal(z,y,x)	.336876	TestIdeals 1.01
+FTEST	Et7_p3	C4	3	3	4	4	0	false	none<=4	-	false	false	false	ideal(z,y,x)	.356277	TestIdeals 1.01
+FTEST	Et6_p5	C4	5	3	3	3	0	false	none<=3	-	false	false	false	ideal(z,y,x)	.257385	TestIdeals 1.01
+FTEST	Et7_p5	C4	5	3	4	4	0	true	none<=3	-	false	false	true	ideal(z,y,x)	.24468	TestIdeals 1.01
+FTEST	Et8_p5	C4	5	3	6	6	0	false	none<=3	-	false	false	false	ideal(z,y,x)	.372949	TestIdeals 1.01
+FTEST	Et6_p7	C4	7	3	3	3	0	true	none<=2	-	false	false	true	ideal(z,y,x)	.25285	TestIdeals 1.01
+FTEST	Et7_p7	C4	7	3	4	4	0	false	none<=2	-	false	false	false	ideal(z,y,x)	.325421	TestIdeals 1.01
+FTEST	Et8_p7	C4	7	3	6	6	0	true	none<=2	-	false	false	true	ideal(z,y,x)	.329245	TestIdeals 1.01
+FTEST	BP2333_p2	C5	2	4	6	9	-3	false	none<=5	-	false	false	false	ideal(u,z,y,x)	.542219	TestIdeals 1.01
+FTEST	BP3333_p2	C5	2	4	3	4	-1	false	none<=5	-	false	false	false	ideal(u,z,y,x)	.45864	TestIdeals 1.01
+FTEST	BP2222_p3	C5	3	4	2	4	-2	true	1	x	true	true	true	ideal 1	.274079	TestIdeals 1.01
+FTEST	BP2223_p3	C5	3	4	6	11	-5	true	1	x	true	true	true	ideal 1	.278361	TestIdeals 1.01
+FTEST	BP2224_p3	C5	3	4	4	7	-3	true	1	x	true	true	true	ideal 1	.286927	TestIdeals 1.01
+FTEST	BP2225_p3	C5	3	4	10	17	-7	true	1	x	true	true	true	ideal 1	.279807	TestIdeals 1.01
+FTEST	BP2226_p3	C5	3	4	6	10	-4	true	1	x	true	true	true	ideal 1	.31052	TestIdeals 1.01
+FTEST	BP2234_p3	C5	3	4	12	19	-7	true	1	z	true	true	true	ideal 1	.32604	TestIdeals 1.01
+FTEST	BP2235_p3	C5	3	4	30	46	-16	true	1	z	true	true	true	ideal 1	.305802	TestIdeals 1.01
+FTEST	BP2222_p5	C5	5	4	2	4	-2	true	1	x	true	true	true	ideal 1	.237213	TestIdeals 1.01
+FTEST	BP2223_p5	C5	5	4	6	11	-5	true	1	x	true	true	true	ideal 1	.225751	TestIdeals 1.01
+FTEST	BP2224_p5	C5	5	4	4	7	-3	true	1	x	true	true	true	ideal 1	.250791	TestIdeals 1.01
+FTEST	BP2225_p5	C5	5	4	10	17	-7	true	1	x	true	true	true	ideal 1	.245272	TestIdeals 1.01
+FTEST	BP2226_p5	C5	5	4	6	10	-4	true	1	x	true	true	true	ideal 1	.24518	TestIdeals 1.01
+FTEST	BP2233_p5	C5	5	4	6	10	-4	true	1	x	true	true	true	ideal 1	.255832	TestIdeals 1.01
+FTEST	BP2234_p5	C5	5	4	12	19	-7	true	1	x	true	true	true	ideal 1	.25885	TestIdeals 1.01
+FTEST	BP2235_p5	C5	5	4	30	46	-16	true	1	x	true	true	true	ideal 1	.264689	TestIdeals 1.01
+FTEST	BP2333_p5	C5	5	4	6	9	-3	true	1	x	true	true	true	ideal 1	.254177	TestIdeals 1.01
+FTEST	BP2334_p5	C5	5	4	12	17	-5	true	1	x	true	true	true	ideal 1	.221192	TestIdeals 1.01
+FTEST	BP3333_p5	C5	5	4	3	4	-1	true	1	x	true	true	true	ideal 1	.290183	TestIdeals 1.01
+FTEST	BP2222_p7	C5	7	4	2	4	-2	true	1	x	true	true	true	ideal 1	.233605	TestIdeals 1.01
+FTEST	BP2223_p7	C5	7	4	6	11	-5	true	1	x	true	true	true	ideal 1	.240479	TestIdeals 1.01
+FTEST	BP2224_p7	C5	7	4	4	7	-3	true	1	x	true	true	true	ideal 1	.276977	TestIdeals 1.01
+FTEST	BP2225_p7	C5	7	4	10	17	-7	true	1	x	true	true	true	ideal 1	.247415	TestIdeals 1.01
+FTEST	BP2226_p7	C5	7	4	6	10	-4	true	1	x	true	true	true	ideal 1	.244072	TestIdeals 1.01
+FTEST	BP2233_p7	C5	7	4	6	10	-4	true	1	x	true	true	true	ideal 1	.30313	TestIdeals 1.01
+FTEST	BP2234_p7	C5	7	4	12	19	-7	true	1	x	true	true	true	ideal 1	.280012	TestIdeals 1.01
+FTEST	BP2235_p7	C5	7	4	30	46	-16	true	1	x	true	true	true	ideal 1	.250435	TestIdeals 1.01
+FTEST	BP2333_p7	C5	7	4	6	9	-3	true	1	x	true	true	true	ideal 1	.284131	TestIdeals 1.01
+FTEST	BP2334_p7	C5	7	4	12	17	-5	true	1	x	true	true	true	ideal 1	.256661	TestIdeals 1.01
+FTEST	BP3333_p7	C5	7	4	3	4	-1	true	1	x	true	true	true	ideal 1	.23408	TestIdeals 1.01
+FTEST	dim3mixed_p3	C5	3	4	6	9	-3	true	1	z	true	true	true	ideal 1	.33133	TestIdeals 1.01
+FTEST	nwf2221_p2	C5	2	4	4	7	-3	true	1	z	true	true	true	ideal 1	.382505	TestIdeals 1.01
+FTEST	nwf2221_p3	C5	3	4	4	7	-3	true	1	x	true	true	true	ideal 1	.261785	TestIdeals 1.01
+FTEST	nwf2221_p5	C5	5	4	4	7	-3	true	1	x	true	true	true	ideal 1	.294798	TestIdeals 1.01
+FTEST	curvemu3_p3	C5	3	4	6	10	-4	true	1	x	true	true	true	ideal 1	.281522	TestIdeals 1.01
+FTEST	dim4mixed_p3	C6	3	5	6	12	-6	true	1	x	true	true	true	ideal 1	.274479	TestIdeals 1.01
+FTEST	BP22223_p3	C6	3	5	6	14	-8	true	1	x	true	true	true	ideal 1	.296272	TestIdeals 1.01
+FTEST	BP22224_p3	C6	3	5	4	9	-5	true	1	x	true	true	true	ideal 1	.348671	TestIdeals 1.01
+FTEST	BP22225_p3	C6	3	5	10	22	-12	true	1	x	true	true	true	ideal 1	.304606	TestIdeals 1.01
+FTEST	BP22226_p3	C6	3	5	6	13	-7	true	1	x	true	true	true	ideal 1	.30205	TestIdeals 1.01
+FTEST	BP22223_p5	C6	5	5	6	14	-8	true	1	x	true	true	true	ideal 1	.302628	TestIdeals 1.01
+FTEST	BP22224_p5	C6	5	5	4	9	-5	true	1	x	true	true	true	ideal 1	.321737	TestIdeals 1.01
+FTEST	BP22225_p5	C6	5	5	10	22	-12	true	1	x	true	true	true	ideal 1	.298191	TestIdeals 1.01
+FTEST	BP22226_p5	C6	5	5	6	13	-7	true	1	x	true	true	true	ideal 1	.294689	TestIdeals 1.01
+FTEST	BP22223_p7	C6	7	5	6	14	-8	true	1	x	true	true	true	ideal 1	.325897	TestIdeals 1.01
+FTEST	BP22224_p7	C6	7	5	4	9	-5	true	1	x	true	true	true	ideal 1	.27935	TestIdeals 1.01
+FTEST	BP22225_p7	C6	7	5	10	22	-12	true	1	x	true	true	true	ideal 1	.288568	TestIdeals 1.01
+FTEST	BP22226_p7	C6	7	5	6	13	-7	true	1	x	true	true	true	ideal 1	.329621	TestIdeals 1.01
+FTEST	surfmu3_p3	C6	3	5	6	13	-7	true	1	x	true	true	true	ideal 1	.245518	TestIdeals 1.01
+FTEST	BP222223_p3	C10	3	6	6	17	-11	true	1	x	true	true	true	ideal 1	.291552	TestIdeals 1.01
+FTEST	BP222224_p3	C10	3	6	4	11	-7	true	1	x	true	true	true	ideal 1	.274596	TestIdeals 1.01
+FTEST	BP222223_p5	C10	5	6	6	17	-11	true	1	x	true	true	true	ideal 1	.247301	TestIdeals 1.01
+FTEST	BP222224_p5	C10	5	6	4	11	-7	true	1	x	true	true	true	ideal 1	.278717	TestIdeals 1.01
+FTEST	BP222223_p7	C10	7	6	6	17	-11	true	1	x	true	true	true	ideal 1	.36965	TestIdeals 1.01
+FTEST	BP222224_p7	C10	7	6	4	11	-7	true	1	x	true	true	true	ideal 1	.29013	TestIdeals 1.01
+FTEST	dim5mu3_p3	C10	3	6	6	16	-10	true	1	x	true	true	true	ideal 1	.230623	TestIdeals 1.01
+FTEST	dim6_p5	C10	5	7	6	20	-14	true	1	x	true	true	true	ideal 1	.291136	TestIdeals 1.01
+FTEST	dim6mu2_p3	C10	3	7	4	13	-9	true	1	x	true	true	true	ideal 1	.2556	TestIdeals 1.01

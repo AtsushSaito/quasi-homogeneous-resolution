@@ -1,0 +1,245 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{aov08}
+Dan Abramovich, Martin Olsson, and Angelo Vistoli, \emph{Tame stacks in
+  positive characteristic}, Ann. Inst. Fourier (Grenoble) \textbf{58} (2008),
+  no.~4, 1057--1091.
+
+\bibitem{atw24}
+Dan Abramovich, Michael Temkin, and Jaros{\l}aw W{\l}odarczyk, \emph{Functorial
+  embedded resolution via weighted blowings up}, Algebra Number Theory
+  \textbf{18} (2024), no.~8, 1557--1587.
+
+\bibitem{artin77}
+M.~Artin, \emph{Coverings of the rational double points in characteristic
+  {$p$}}, Complex analysis and algebraic geometry, Iwanami Shoten, Tokyo, 1977,
+  pp.~11--22.
+
+\bibitem{artin66}
+Michael Artin, \emph{On isolated rational singularities of surfaces}, Amer. J.
+  Math. \textbf{88} (1966), 129--136.
+
+\bibitem{bkr25}
+Jefferson Baudin, Tatsuro Kawakami, and Linus R{\"o}sler, \emph{On
+  {G}rauert--{R}iemenschneider vanishing for {C}ohen--{M}acaulay schemes of klt
+  type}, 2025, Preprint, arXiv:2506.21381.
+
+\bibitem{bergh17}
+Daniel Bergh, \emph{Functorial destackification of tame stacks with abelian
+  stabilisers}, Compos. Math. \textbf{153} (2017), no.~6, 1257--1315.
+
+\bibitem{berghrydh19}
+Daniel Bergh and David Rydh, \emph{Functorial destackification and weak
+  factorization of orbifolds}, 2019, Preprint, arXiv:1905.00872.
+
+\bibitem{bernasconikollar23}
+Fabio Bernasconi and J{\'a}nos Koll{\'a}r, \emph{Vanishing theorems for
+  three-folds in characteristic {$p>5$}}, Int. Math. Res. Not. IMRN (2023),
+  no.~4, 2846--2866.
+
+\bibitem{bordg22}
+Anthony Bordg, Lawrence Paulson, and Wenda Li, \emph{Simple type theory is not
+  too simple: {G}rothendieck's schemes without dependent types}, Exp. Math.
+  \textbf{31} (2022), no.~2, 364--382.
+
+\bibitem{brodmannsharp}
+M.~P. Brodmann and R.~Y. Sharp, \emph{Local cohomology: an algebraic
+  introduction with geometric applications}, second ed., Cambridge Studies in
+  Advanced Mathematics, vol. 136, Cambridge University Press, Cambridge, 2012.
+
+\bibitem{schemeslean}
+Kevin Buzzard, Chris Hughes, Kenny Lau, Amelia Livingston, Ramon
+  Fern{\'a}ndez~Mir, and Scott Morrison, \emph{Schemes in {L}ean}, Exp. Math.
+  \textbf{31} (2022), no.~2, 355--363.
+
+\bibitem{cr11}
+Andre Chatzistamatiou and Kay R{\"u}lling, \emph{Higher direct images of the
+  structure sheaf in positive characteristic}, Algebra Number Theory \textbf{5}
+  (2011), no.~6, 693--775.
+
+\bibitem{crwitt12}
+\bysame, \emph{Hodge--{W}itt cohomology and {W}itt-rational singularities},
+  Doc. Math. \textbf{17} (2012), 663--781.
+
+\bibitem{cr15}
+\bysame, \emph{Vanishing of the higher direct images of the structure sheaf},
+  Compos. Math. \textbf{151} (2015), no.~11, 2131--2144.
+
+\bibitem{cossartpiltant19}
+Vincent Cossart and Olivier Piltant, \emph{Resolution of singularities of
+  arithmetical threefolds}, J. Algebra \textbf{529} (2019), 268--535.
+
+\bibitem{lean4}
+Leonardo de~Moura and Sebastian Ullrich, \emph{The {L}ean 4 theorem prover and
+  programming language}, Automated Deduction -- CADE 28, Lecture Notes in
+  Comput. Sci., vol. 12699, Springer, Cham, 2021, pp.~625--635.
+
+\bibitem{demazure88}
+Michel Demazure, \emph{Anneaux gradu{\'e}s normaux}, Introduction {\`a} la
+  th{\'e}orie des singularit{\'e}s, {II}, Travaux en Cours, vol.~37, Hermann,
+  Paris, 1988, pp.~35--68.
+
+\bibitem{fw89}
+Richard Fedder and Kei-ichi Watanabe, \emph{A characterization of
+  {$F$}-regularity in terms of {$F$}-purity}, Commutative algebra ({B}erkeley,
+  {CA}, 1987), Math. Sci. Res. Inst. Publ., vol.~15, Springer, New York, 1989,
+  pp.~227--245.
+
+\bibitem{flenner81}
+Hubert Flenner, \emph{Rationale quasihomogene {S}ingularit{\"a}ten}, Arch.
+  Math. (Basel) \textbf{36} (1981), 35--44.
+
+\bibitem{gotowatanabe78}
+Shiro Goto and Keiichi Watanabe, \emph{On graded rings. {I}}, J. Math. Soc.
+  Japan \textbf{30} (1978), no.~2, 179--213.
+
+\bibitem{gr70}
+Hans Grauert and Oswald Riemenschneider, \emph{Verschwindungss{\"a}tze f{\"u}r
+  analytische {K}ohomologiegruppen auf komplexen {R}{\"a}umen}, Invent. Math.
+  \textbf{11} (1970), 263--292.
+
+\bibitem{M2}
+Daniel~R. Grayson and Michael~E. Stillman, \emph{Macaulay2, a software system
+  for research in algebraic geometry}, Available at
+  \url{http://www2.macaulay2.com}.
+
+\bibitem{haconkovacs15}
+Christopher~D. Hacon and S{\'a}ndor~J. Kov{\'a}cs, \emph{Generic vanishing
+  fails for singular varieties and in characteristic {$p>0$}}, Recent advances
+  in algebraic geometry, London Math. Soc. Lecture Note Ser., vol. 417,
+  Cambridge Univ. Press, Cambridge, 2015, pp.~240--253.
+
+\bibitem{hara98}
+Nobuo Hara, \emph{A characterization of rational singularities in terms of
+  injectivity of {F}robenius maps}, Amer. J. Math. \textbf{120} (1998), no.~5,
+  981--996.
+
+\bibitem{hara98adv}
+\bysame, \emph{Classification of two-dimensional {F}-regular and {F}-pure
+  singularities}, Adv. Math. \textbf{133} (1998), no.~1, 33--53.
+
+\bibitem{harawatanabe02}
+Nobuo Hara and Kei-ichi Watanabe, \emph{F-regular and {F}-pure rings vs. log
+  terminal and log canonical singularities}, J. Algebraic Geom. \textbf{11}
+  (2002), no.~2, 363--392.
+
+\bibitem{hironaka64}
+Heisuke Hironaka, \emph{Resolution of singularities of an algebraic variety
+  over a field of characteristic zero. {I}, {II}}, Ann. of Math. (2)
+  \textbf{79} (1964), 109--203, 205--326.
+
+\bibitem{hh90}
+Melvin Hochster and Craig Huneke, \emph{Tight closure, invariant theory, and
+  the {B}rian{\c{c}}on--{S}koda theorem}, J. Amer. Math. Soc. \textbf{3}
+  (1990), no.~1, 31--116.
+
+\bibitem{kkms73}
+G.~Kempf, F.~Knudsen, D.~Mumford, and B.~Saint-Donat, \emph{Toroidal
+  embeddings. {I}}, Lecture Notes in Mathematics, vol. 339, Springer-Verlag,
+  Berlin--New York, 1973.
+
+\bibitem{kovacs17}
+S{\'a}ndor~J. Kov{\'a}cs, \emph{Rational singularities}, 2017, Preprint,
+  arXiv:1703.02269; withdrawn by the author (v14, 2024).
+
+\bibitem{kssw09}
+Kazuhiko Kurano, Ei-ichi Sato, Anurag~K. Singh, and Kei-ichi Watanabe,
+  \emph{Multigraded rings, diagonal subalgebras, and rational singularities},
+  J. Algebra \textbf{322} (2009), no.~9, 3248--3267.
+
+\bibitem{lauritzenrao97}
+N.~Lauritzen and A.~P. Rao, \emph{Elementary counterexamples to {K}odaira
+  vanishing in prime characteristic}, Proc. Indian Acad. Sci. Math. Sci.
+  \textbf{107} (1997), no.~1, 21--25.
+
+\bibitem{lipman69}
+Joseph Lipman, \emph{Rational singularities, with applications to algebraic
+  surfaces and unique factorization}, Inst. Hautes {\'E}tudes Sci. Publ. Math.
+  \textbf{36} (1969), 195--279.
+
+\bibitem{lipman78}
+\bysame, \emph{Desingularization of two-dimensional schemes}, Ann. of Math. (2)
+  \textbf{107} (1978), 151--207.
+
+\bibitem{matsumura89}
+Hideyuki Matsumura, \emph{Commutative ring theory}, Cambridge Studies in
+  Advanced Mathematics, vol.~8, Cambridge University Press, Cambridge, 1989.
+
+\bibitem{mcquillan20}
+Michael McQuillan, \emph{Very functorial, very fast, and very easy resolution
+  of singularities}, Geom. Funct. Anal. \textbf{30} (2020), no.~3, 858--909.
+
+\bibitem{ms97}
+V.~B. Mehta and V.~Srinivas, \emph{A characterization of rational
+  singularities}, Asian J. Math. \textbf{1} (1997), no.~2, 249--271.
+
+\bibitem{orlikwagreich71}
+Peter Orlik and Philip Wagreich, \emph{Isolated singularities of algebraic
+  surfaces with {$\mathbf{C}^*$} action}, Ann. of Math. (2) \textbf{93} (1971),
+  205--228.
+
+\bibitem{pinkham77}
+H.~Pinkham, \emph{Normal surface singularities with {$\mathbf{C}^*$} action},
+  Math. Ann. \textbf{227} (1977), 183--193.
+
+\bibitem{raynaud78}
+M.~Raynaud, \emph{Contre-exemple au ``vanishing theorem'' en
+  caract{\'e}ristique {$p>0$}}, C. P. Ramanujam---a tribute, Tata Inst. Fund.
+  Res. Studies in Math., vol.~8, Springer, Berlin--New York, 1978,
+  pp.~273--278.
+
+\bibitem{riou25}
+Jo{\"e}l Riou, \emph{Formalization of derived categories in {L}ean/mathlib},
+  Ann. Formaliz. Math. \textbf{1} (2025), 1--42.
+
+\bibitem{singhwatanabe23}
+Anurag~K. Singh and Kei-ichi Watanabe, \emph{On {S}egre products,
+  {$F$}-regularity, and finite {F}robenius representation type}, Acta Math.
+  Vietnam. \textbf{49} (2024), no.~1, 129--138.
+
+\bibitem{smith97}
+Karen~E. Smith, \emph{{$F$}-rational rings have rational singularities}, Amer.
+  J. Math. \textbf{119} (1997), no.~1, 159--180.
+
+\bibitem{tanaka15}
+Yuki Tanaka, \emph{On tautness of two-dimensional {$F$}-regular and {$F$}-pure
+  rational singularities}, 2015, Master's thesis, Graduate School of
+  Mathematical Sciences, University of Tokyo; arXiv:1502.07236.
+
+\bibitem{mathlib20}
+{The mathlib Community}, \emph{The {L}ean mathematical library}, Proceedings of
+  the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs
+  (CPP 2020), ACM, New York, 2020, pp.~367--381.
+
+\bibitem{watanabe83}
+Kei-ichi Watanabe, \emph{Rational singularities with $k^*$-action}, Commutative
+  algebra ({T}rento, 1981), Lecture Notes in Pure and Appl. Math., vol.~84,
+  Dekker, New York, 1983, pp.~339--351.
+
+\bibitem{watanabe81}
+Keiichi Watanabe, \emph{Some remarks concerning {D}emazure's construction of
+  normal graded rings}, Nagoya Math. J. \textbf{83} (1981), 203--211.
+
+\bibitem{wieserzhang22}
+Eric Wieser and Jujian Zhang, \emph{Graded rings in {L}ean's dependent type
+  theory}, Intelligent Computer Mathematics (CICM 2022), Lecture Notes in
+  Comput. Sci., vol. 13467, Springer, Cham, 2022, pp.~122--137.
+
+\bibitem{wlodarczyk22}
+Jaros{\l}aw W{\l}odarczyk, \emph{Functorial resolution by torus actions}, Pure
+  Appl. Math. Q. \textbf{22} (2026), no.~2, 717--787.
+
+\bibitem{zhangproj}
+Jujian Zhang, \emph{Formalising the {P}roj construction in {L}ean}, 14th
+  International Conference on Interactive Theorem Proving (ITP 2023), LIPIcs,
+  vol. 268, Schloss Dagstuhl -- Leibniz-Zentrum f{\"u}r Informatik, 2023,
+  pp.~35:1--35:17.
+
+\end{thebibliography}

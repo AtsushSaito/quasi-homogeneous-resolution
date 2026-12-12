@@ -18,6 +18,16 @@ a new theorem: the statement behind the code (statement M below) is known in sub
 says what is cited, what I derived myself and what is not claimed.  The code was written with the help of an AI
 assistant (see [Provenance](#provenance-use-of-ai)).
 
+## Lean formalisation (draft)
+
+`lean/` contains a Lean 4 + Mathlib formalisation that goes beyond the computations described
+below: existence of a resolution `X′ → Spec R` as a *scheme*, an isomorphism off the vertex, in any
+characteristic; a criterion for the vanishing of `H^i(X′, O)`; and, for hypersurfaces,
+`H^i(X′, O) = 0 (i > 0) ⇔ d < Σw` together with `H^i(X′, ω) = 0 (i > 0)`.
+Its statements are kernel-checked but not yet reviewed by a human; see [`lean/README.md`](lean/README.md)
+for the exact statements, what is not claimed, and how to check it. Where the sections below say
+"algebraic space" or "expected", they describe the Macaulay2 side and the state before the Lean work.
+
 ## Statement M and terms
 
 Let `k` be a field of characteristic `p >= 0`, `R` a finitely generated N-graded integral `k`-algebra with `R_0 = k`,
