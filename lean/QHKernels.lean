@@ -353,3 +353,6 @@ import QHKernels.Examples.Independent.Ray
 import QHKernels.Witness.TestsInd
 import QHKernels.Spec.OmegaDefs
 import QHKernels.Spec.Main
+import QHKernels.Spec.Rationality
+import QHKernels.Rationality.Basic
+import QHKernels.Witness.Rationality
