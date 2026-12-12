@@ -103,11 +103,23 @@ if [ "${REPLAY:-1}" != 0 ]; then
     echo "NOT IMPORTED by QHKernels.lean (not built, not checked): $(echo $stray)"
     [ "$STRICT" -eq 1 ] && { echo "FAIL: files outside the root module in strict mode"; exit 1; }
   fi
-  nmods=0
-  for m in $mods; do
-    lake env leanchecker "$m" || { echo "FAIL: leanchecker rejected $m"; exit 1; }
-    nmods=$((nmods + 1))
+  # `leanchecker X` replays X and every module named X.*; several arguments are replayed in parallel,
+  # each loading its own environment (measured: about 3 GB per module, 12 GB for 4 at once).
+  # So `leanchecker QHKernels` replays everything at once (19.3 GB, more than a hosted runner has),
+  # and calling it once per module replays QHKernels.Spec.* and QHKernels.StackyFan.* twice.
+  # Here every module is replayed exactly once: a module with children is replayed together with
+  # them, the other modules REPLAY_BATCH at a time (default 2).  The root module QHKernels has no
+  # declarations of its own (imports only), so it is not replayed.
+  sub=$(printf '%s\n' $mods | grep '^QHKernels\.')
+  nmods=$(printf '%s\n' $sub | wc -l | tr -d ' ')
+  parents=$(for m in $sub; do printf '%s\n' $sub | grep -q "^$m\." && echo "$m"; done)
+  leaves=$sub
+  for p in $parents; do leaves=$(printf '%s\n' $leaves | grep -v -e "^$p\$" -e "^$p\."); done
+  for p in $parents; do
+    lake env leanchecker "$p" || { echo "FAIL: leanchecker rejected $p or a module under it"; exit 1; }
   done
+  printf '%s\n' $leaves | xargs -n "${REPLAY_BATCH:-2}" lake env leanchecker \
+    || { echo "FAIL: leanchecker rejected a module (see the message above)"; exit 1; }
   echo "replay: leanchecker accepted $nmods modules"
   if [ "${REPLAY_FRESH:-0}" = 1 ]; then
     lake env leanchecker --fresh QHKernels || { echo "FAIL: leanchecker --fresh rejected QHKernels"; exit 1; }
