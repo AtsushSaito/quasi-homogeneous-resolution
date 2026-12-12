@@ -18,11 +18,11 @@ WHAT HAS A PROOF DRAFT AND WHAT HAS NOT (2026-12-10; "proof draft" = compiles lo
 With a proof draft in QHKernels/RationalOmega3/Step*.lean:
   `EtaleKaehlerBasis`, `ReesEtaleTopFormEquiv`, `ReesOmegaCechLocalModel`,
   `ReesOmegaLocalDegreeZero`, `KaehlerTopAwayEquiv`, `KaehlerTopAwayPiece`.
-WITHOUT a proof (stated only; the hypotheses have not been tested by a proof and may need
-adjustment):
+Stated without a proof draft when this file was written; a proof draft registered since then is
+listed in `lean/targets.txt`:
   `ReesOmegaCechDegreeZero`, `ReesOmegaPsiDegreeZero` (Lemma K-ω for a smooth graded domain),
   `ReesRootTopForm` (Lemma 5.4).
-`RouteCStepOmegaCechIff` itself has NO proof draft.  No counterexample to it was found and no
+`RouteCStepOmegaCechIff` itself had no proof draft then.  No counterexample to it was found and no
 hypothesis was found to be missing: for `d = dim A` it is the argument of the note, and for
 `d > dim A` both sides hold trivially (all terms of the complexes in positions `≥ 1` are `0`).
 
@@ -207,7 +207,7 @@ def KaehlerTopAwayPiece : Prop :=
           x ^ j • z = LocalizedModule.mkLinearMap (Submonoid.powers x) (⋀[A]^d Ω[A⁄k]) η} ↔
         e z ∈ kaehlerTopPiece k (awayGradedPiece 𝒜 x ε) d m
 
-/-! ### Remaining pieces of Proposition 5.5 (STATED ONLY, no proof draft) -/
+/-! ### Remaining pieces of Proposition 5.5 (statements only; see `lean/targets.txt`) -/
 
 /-- (Lemma K-ω, exactness; the ω analogue of `ReesCechDegreeZero`.  STATED ONLY.)  `k` a field,
 `r ≥ 2`, `A` a smooth `ZMod r`-graded `k`-algebra which is a domain, `fixedIdeal 𝒜 ≠ 0`,

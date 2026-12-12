@@ -14,7 +14,7 @@ docs/notes-ja/rationality-route-c-2026-12-10.md:
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as checked
 until `verify.sh --strict` passes in CI on main.
 -/
-public import QHKernels.RationalOmega5.HIffAway
+public import QHKernels.RationalOmega5.Away
 public import QHKernels.RationalOmega5.FineRootMain
 
 @[expose] public section

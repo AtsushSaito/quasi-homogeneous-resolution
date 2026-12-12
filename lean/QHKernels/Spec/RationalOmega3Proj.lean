@@ -186,7 +186,7 @@ def AwayKaehlerTopPiece : Prop :=
             f ^ N • w = LocalizedModule.mkLinearMap (Submonoid.powers f) (⋀[A]^d Ω[A⁄k]) y})
 
 /-- (The isomorphism `Ω^D_{X′} ≅ ((Ω^d_A)^~)_0` on the cover `D₊(F_j)`, elementary form.
-STATED ONLY, no proof draft.)  In the setting of `RayProjOmegaCechIff`, without the hypothesis
+Statement only.)  In the setting of `RayProjOmegaCechIff`, without the hypothesis
 on the irrelevant ideal: there are additive maps
 `e σ : ⋀^D Ω_{Γ(X′, D₊(F_σ))/k} → (⋀^d Ω_{A/k})[1/φ(F_σ)]` (`F_σ = ∏_{i ∈ σ} F i`) such that for
 every non-empty `σ`: `e σ` is injective, its image is the multidegree-`0` piece

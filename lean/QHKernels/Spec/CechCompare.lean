@@ -8,12 +8,13 @@ statement that exactness in a given degree is the same for both.
 
 STATUS: drafted by AI, unreviewed.  Compiles.
 
-Why this file exists (FINDING).  Spec/SchemeCoh.lean and Spec/CechRees.lean both declare
-`QHKernels.Spec.locCechD` (with different meanings); no file can import both.  The statements of
-package P1 need `CohomologyVanishesOn` of the first and `LocCechExactAt` of the second.  Until one
-of the two declarations is renamed (human decision; both files are unreviewed) the comparison is
-split: this file imports only Mathlib and is imported by Spec/ProjCoh.lean (sheaf side, with
-Spec/SchemeCoh.lean) and by Spec/ProjCohAlg.lean (algebra side, with Spec/CechRees.lean).
+Why this file exists.  When it was written, Spec/SchemeCoh.lean and Spec/CechRees.lean both
+declared `QHKernels.Spec.locCechD` (with different meanings), so no file could import both, while
+the statements of package P1 need `CohomologyVanishesOn` of the first and `LocCechExactAt` of the
+second.  The declaration of Spec/SchemeCoh.lean is now `locTupleCechD` and the obstruction is
+gone, but the comparison is still split as it was then: this file imports only Mathlib and is
+imported by Spec/ProjCoh.lean (sheaf side, with Spec/SchemeCoh.lean) and by Spec/ProjCohAlg.lean
+(algebra side, with Spec/CechRees.lean).
 
 The system.  `J` a linearly ordered type, `F σ` an abelian group for every finite subset `σ ⊆ J`,
 `res σ τ : F σ → F τ` an additive map for EVERY pair `σ, τ` (only the maps with `σ ⊆ τ` are used;

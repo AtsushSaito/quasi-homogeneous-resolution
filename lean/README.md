@@ -5,7 +5,7 @@ statements themselves (the files under `QHKernels/Spec/`) have not yet been revi
 except `QHKernels/Spec.lean`. By the rules of this project (`CLAUDE.md`) nothing here is called
 "verified" until that review is done and `scripts/verify.sh --strict` passes in CI on `main`.
 
-The Lean code (about 55,000 lines, 300 modules) was written by AI agents (Claude). Goals, rules and
+The Lean code (about 69,000 lines, 353 modules) was written by AI agents (Claude). Goals, rules and
 the acceptance gate were set by a human. See "How AI was used" below.
 
 ## What is stated and proved
@@ -28,7 +28,26 @@ which is a domain, with `R₀ = k`, and whose punctured spectrum `Spec R ∖ {ve
    - `H^i(X′, O) = 0` for all `i > 0` if and only if `d < Σ wᵢ`, and
    - `H^i(X′, ω) = 0` for all `i > 0`, where `ω = ⋀^{N−1} Ω_{X′/k}`
      (vanishing of Grauert–Riemenschneider type, in every characteristic).
-4. **Examples** (`QHKernels/Spec/Examples.lean`, `QHKernels/Spec/ExamplesRational.lean`).
+4. **General rings, `ω` side** (`Spec.RouteCTheoremOmega`, `Spec.GeneralRationalBoth`,
+   `QHKernels/Spec/GeneralOmega.lean`). For the same `X′` and every `i ≥ 0`:
+   `H^{i+1}(X′, ω) = 0` if and only if the graded Čech complex of `⋀^D Ω_{R/k}` is exact at
+   position `i+2` in all degrees `n > 0`. (`D` enters only through the hypothesis that
+   `⋀^{D+1} Ω` is supported at the vertex, `Spec.PuncturedTopTorsion`.)
+5. **Bridge to `R`** (`Spec.OmegaCechDuality`, `Spec.GorensteinTypeRationalBoth`,
+   `Spec.CMGorensteinTypeRational`, `QHKernels/Spec/OmegaDuality.lean`). If a homogeneous
+   `ρ : ⋀^D Ω_{R/k} → R` shifts degrees by `a` and becomes an isomorphism after inverting each
+   generator, then at Čech positions `p ≥ 2` the `ω`-complex in degree `n` is exact iff the
+   `R`-complex in degree `n + a` is. Hence: `H^{i+1}(X′, ω) = 0` iff the `R`-complex is exact at
+   `i+2` in degrees `n > a`; and under four explicit Cohen–Macaulay-type exactness hypotheses,
+   all `H^i(X′, ω)`, `i > 0`, vanish and all `H^i(X′, O)`, `i > 0`, vanish iff `a < 0`.
+6. **Complete intersections** (`Spec.CompleteIntersectionRationalBoth`,
+   `QHKernels/Spec/CompleteIntersection.lean`, `QHKernels/Spec/OmegaDualityCI.lean`).
+   `R = k[x₁,…,x_N]/(f₁,…,f_c)`, `f` a weakly regular sequence of degrees `dⱼ`: there is one `X′`
+   with `H^i(X′, O) = 0` for all `i > 0` iff `Σ dⱼ < Σ wᵢ`, and `H^i(X′, ω) = 0` for all `i > 0`.
+   `ρ` is built from bordered Jacobian minors; a Jacobian criterion is part of the development.
+7. **Examples** (`QHKernels/Spec/Examples.lean`, `QHKernels/Spec/ExamplesRational.lean`,
+   `QHKernels/Spec/Tests.lean`; e.g. `Spec.E8AnyFieldBoth`: `x² + y³ + z⁵` over *every* field,
+   including characteristic 2, 3, 5, both sides vanish).
 
    | singularity | condition on `k` | `H^i(X′, O)`, `i > 0` |
    |---|---|---|
@@ -44,13 +63,18 @@ whole of `X′`. `ω` is the sheafification of `U ↦ ⋀^D Ω_{Γ(U)/k}` (`QHKe
 
 - "`R` has rational singularities". Statements 2 and 3 are about the one resolution `X′` that is
   constructed. Independence of the resolution, `π_*O = O`, and the identification with
-  `R^iπ_*` are standard facts that are not formalised here.
-- The `ω` side for rings that are not hypersurfaces (work in progress).
+  `R^iπ_*` are standard facts that are not formalised here. Over a *perfect* field,
+  Chatzistamatiou–Rülling (arXiv:0911.3599, Theorem 1) show that `R^iπ_*O` and `R^iπ_*ω` do not
+  depend on the resolution; over an imperfect field this is open (their 4.4.1).
+- A version of statement 5 without `ρ` (graded duality for non-Gorenstein rings).
+- A closed example with `c ≥ 2` in statement 6: `Spec/OmegaDualityExample.lean` (two quadrics)
+  is only partly proved (`TwoQuadricsRegular`, `TwoQuadricsPuncturedOmegaCech`,
+  `TwoQuadricsRationalBoth` have no proof).
 - Comparison of the Čech complexes used on the `R` side with Mathlib's `localCohomology`.
 - Projectivity of `π`, the structure of the exceptional locus, minimality, equivariance.
-- Two propositions in the statement files have no proof: `ReesStartCechDegreeZero` is **false**
-  for infinite index sets (a corrected version `ReesStartCechDegreeZeroFinite` is proved), and
-  `RouteCReachOmegaCechIff` is not yet proved under that name.
+- Three propositions in the statement files have no proof: `ReesStartCechDegreeZero` is **false**
+  for infinite index sets (a corrected version `ReesStartCechDegreeZeroFinite` has a proof draft),
+  and two parts of the two-quadrics example (see above).
 
 ## How to check it yourself
 
@@ -87,6 +111,12 @@ A reader who wants to check *what* is claimed needs about 300 lines:
 3. `QHKernels/Omega/Defs.lean` — `Omega.canonicalModule`.
 4. `QHKernels/Spec/RationalO.lean` — `RouteCTheoremO`, `HypersurfaceRationalO`.
 5. `QHKernels/Spec/RationalOmega.lean` — `HypersurfaceRationalOmega`, `HypersurfaceRationalBoth`.
+6. `QHKernels/Spec/GeneralOmega.lean`, `QHKernels/Spec/OmegaDuality.lean`,
+   `QHKernels/Spec/CompleteIntersection.lean`, `QHKernels/Spec/OmegaDualityCI.lean` — the general
+   statements 4–6.
+
+A mathematical account, with references and the relation to known results, is in
+`../paper/main.pdf` (draft).
 
 `Smooth`, `IsProper`, `BirationalOver`, `Proj`, `Spec` are Mathlib's.
 
@@ -106,7 +136,10 @@ multigraded rings until the torus action is free, then take `Proj` of a ray subr
 | `RationalO/` | statement 2 and the structure-sheaf half of statement 3 |
 | `Omega/` | Kähler differentials and the canonical sheaf |
 | `RationalOmega/`, `RationalOmega2/` … `RationalOmega5/` | the `ω` half of statement 3 |
+| `GeneralOmega/`, `OmegaDuality/`, `CompleteIntersection/` | statements 4–6 |
 | `Examples/`, `ExamplesRational/` | the examples |
+| `Tests/` | general theorems applied to concrete rings (E₈ in every characteristic, cones, one example traced through every step) |
+| `TestsIndependent/` | the same cohomology computed a second way from Mathlib only (Mayer–Vietoris): cubic cone `H¹ ≠ 0`, `A₁` cone `H¹ = 0` |
 | `Witness/` | non-vacuity witnesses |
 | `StackyFan/`, `SemiQH.lean`, `Rees.lean`, `Solution.lean` | earlier, independent results |
 

@@ -229,7 +229,10 @@ the punctured cone) such that
 
 Any field `k`, any characteristic.  `X′` is the `Proj` of the ray subring of a final stage of
 route C (in the proof); the statement is existential and does NOT say that the equivalence holds
-for every resolution. -/
+for every resolution.
+
+The statement is about the particular X′ produced by the construction (∃ X′ …); independence
+of the resolution is not formalised. -/
 def HypersurfaceRationalO : Prop :=
   ∀ (k : Type u) [Field k] (N : ℕ) (w : Fin N → ℕ) (d : ℕ) (f : MvPolynomial (Fin N) k),
     MvPolynomial.IsWeightedHomogeneous w f d → f ≠ 0 → 0 < d → 3 ≤ N → (∀ i, 0 < w i) →

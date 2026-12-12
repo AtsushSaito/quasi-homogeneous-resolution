@@ -763,3 +763,39 @@ lost communication with the server" (no log; consistent with memory or CPU starv
 the replay step of scripts/verify.sh replays 309 modules one by one; a cheaper replay is to be proposed
 in lean/ci/.
 Also in this commit: lean/README.md (new), a Lean section in the top-level README.md.
+
+## 2026-12-12 — general ω side, complete intersections, ω-duality bridge, tests, cleanup, paper (draft)
+New packages (statement file, proofs, witnesses; lines added to targets.txt / witnesses.txt only):
+GeneralOmega/ (Spec/GeneralOmega.lean, 8 targets, Witness/GenOmega.lean); CompleteIntersection/
+(Spec/CompleteIntersection.lean, 4 targets, Witness/CIA1.lean); OmegaDuality/ (Spec/OmegaDuality.lean,
+Spec/OmegaDualityCI.lean, Spec/OmegaDualityExample.lean, 12 modules, 13 targets, Witness/{DualA1,DualQuadrics});
+Tests/ (Spec/Tests.lean, 17 targets, Witness/Tests.lean; no witness for E8AnyFieldBoth, which has no
+hypotheses beyond the field); TestsIndependent/ (Spec/TestsIndependent.lean, 7 modules, 17 targets,
+14 witnesses).
+Not proved (stated only): TwoQuadricsRegular, TwoQuadricsPuncturedOmegaCech, TwoQuadricsRationalBoth (T067).
+ReesStartCechDegreeZero is false for infinite index sets (docstring says so; no target; the finite
+version is proved).
+Cleanup: RationalOmega5/KOverAway.lean and HIffAway.lean deleted (copies of Away.lean; importers re-pointed).
+Comment-only edits in 23 statement files (stale "not proved" headers; a disclaimer "about the particular
+X′ constructed here; independence of the resolution is not formalised" on 10 Props). No statement changed.
+Inventory: 13 hypotheses that the proofs do not use (e.g. `2 ≤ r` and `∀ j, c j ≠ 0` in
+ReesCechDegreeZero; the characteristic condition of E8BadCharBoth; `(3:k) ≠ 0` in
+CubicStartAgreesWithTheoremO). Removing them needs new statements, not edits (T069).
+Macaulay2 (scripts/qh_tests/, results/qh_tests/summary.md): 357 cases, characteristics 0,2,3,5,7,
+dimensions 2–3. PASS 261, REJECTED (input not isolated / not quasi-homogeneous in that characteristic) 83,
+ERROR 5 (int32 exponent overflow), TIMEOUT 8, NOTCOMPUTED 1, PASS(ω unverified) 1, UNSTABLE 1, FAIL 0.
+Among PASS: 103 with non-zero H^i(X′,O) (non-rational, as predicted by the graded side); the ω side
+vanished in every PASS row.
+Paper: paper/main.tex (30 pages), refs.bib (59 entries, each checked against its source; see paper/README.md).
+Gate (current verify.sh; isolated copy ~/Developer/qh-gatecopy, synced with the tree of this commit; nothing
+else running; read from the output file), draft, exit 0:
+`coverage: 297 targets proved / 300 propositions stated`, `replay: leanchecker accepted 354 modules`,
+`non-vacuity: 261 witnesses / 261 target propositions with hypotheses`,
+`DRAFT PASS: 297 targets (not yet 'verified': spec review pending)`.
+Axiom audit: every target depends only on propext, Classical.choice, Quot.sound.
+Cost: 77 minutes wall clock (4598 s), peak resident memory of the gate process 12.8 GB. Replaying the root
+module QHKernels alone, measured separately, peaks at 19.3 GB (967 s). Two earlier runs (gate-14, gate-17)
+printed "FAIL: leanchecker rejected QHKernels" with no message while Macaulay2 and agents ran concurrently;
+the same replay passes when run alone. These were resource failures, not rejections.
+CI: run 48666092347 on 068ba96 FAILED (runner shutdown signal during the replay step). GitHub's standard
+runner has 16 GB, less than the 19.3 GB the root replay needs: see T071.

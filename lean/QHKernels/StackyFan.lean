@@ -5,9 +5,9 @@ StackyFan.lean — proofs of some propositions in Spec/StackyFan.lean (task T008
 
 STATUS 2026-12-09: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as
 verified until `verify.sh --strict` passes in CI on main.
-Proved here: StackyFan1, StackyFan2, StackyFan3.  StackyFan4 is in StackyFan/Step.lean and
-StackyFanAlgB in StackyFan/AlgB.lean (2026-12-10, compile locally, draft).  NOT proved:
-StackyFanAlgA.
+Proof drafts here: StackyFan1, StackyFan2, StackyFan3.  StackyFan4 is in StackyFan/Step.lean and
+StackyFanAlgB in StackyFan/AlgB.lean (2026-12-10, compile locally, draft).  The theorem registered
+for StackyFanAlgA in `lean/targets.txt` is `QHKernels.stackyFanAlgA`.
 -/
 public import QHKernels.Spec.StackyFan
 public import Mathlib.Data.Rat.Lemmas

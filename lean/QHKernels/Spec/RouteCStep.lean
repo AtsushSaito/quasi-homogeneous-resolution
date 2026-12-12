@@ -4,7 +4,9 @@ module
 Spec/RouteCStep.lean — statement drafts for task T055 (= milestone M4 of lean/PLAN-scheme-M.md):
 one step `A ↦ A″` of "route C", after docs/notes-ja/route-c-proof-2026-12-10.md §4–§5.
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Setting (all statements).  `k` a commutative ring, `A` a commutative `k`-algebra graded by a
 commutative group `ι` (`M` in the note), `r` a non-zero natural number and `ω : ι →+ ZMod r`

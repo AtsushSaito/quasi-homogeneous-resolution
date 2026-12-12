@@ -6,7 +6,9 @@ Spec/ProjProper.lean — statement drafts for task T006 (phase P2):
 the extended Rees algebra of docs/MATH.md §3 (step 4), i.e. the Rees algebra of the filtration
 `R_{≥ n}` of an ℕ-graded ring `R`.
 
-STATUS 2026-12-09: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-09: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Design notes (for the reviewer):
 * Only `def … : Prop` and the two auxiliary predicates they need.  No proofs, no instances.

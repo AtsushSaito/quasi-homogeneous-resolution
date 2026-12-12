@@ -4,7 +4,9 @@ module
 Spec/RouteCRay.lean — statement drafts for task T051 (= C07 of lean/PLAN-scheme-M.md, lemma L6,
 definition D3): the ray subring `⊕_{j ≥ 0} A_{jχ}` of a graded algebra and its finite generation.
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Design notes (for the reviewer):
 * Only `def … : Prop`.  No proofs, no instances.

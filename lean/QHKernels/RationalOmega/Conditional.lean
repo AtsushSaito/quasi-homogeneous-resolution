@@ -3,9 +3,9 @@ module
 /-
 RationalOmega/Conditional.lean — CONDITIONAL assembly of the goal:
 `Spec.RouteCTheoremOmegaHypersurface → Spec.HypersurfaceRationalBoth` (and
-`→ Spec.HypersurfaceRationalOmega`).  The hypothesis (Theorem ω-a of the note for a hypersurface)
-has NO proof in this repository; these theorems are not proofs of the goal and have no line in
-targets.txt.
+`→ Spec.HypersurfaceRationalOmega`).  The theorems of this file take Theorem ω-a of the note
+for a hypersurface as a hypothesis; they are not proofs of the goal and have no line in
+targets.txt.  The hypothesis is supplied in RationalOmega5/Final.lean.
 
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as checked
 until `verify.sh --strict` passes in CI on main.

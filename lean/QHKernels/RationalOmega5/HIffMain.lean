@@ -26,7 +26,7 @@ namespace QHKernels.RationalOmega5
 
 open LaurentPolynomial KaehlerDifferential
 open QHKernels.Spec QHKernels.RouteC QHKernels.CechRees QHKernels.RationalO
-  QHKernels.RationalOmega4 QHKernels.RationalOmega5.HIffAway
+  QHKernels.RationalOmega4
 
 universe u
 

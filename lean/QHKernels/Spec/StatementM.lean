@@ -4,15 +4,17 @@ module
 Spec/StatementM.lean — statement drafts for task T007 (phase P3): Statement M of docs/MATH.md §2
 in a version that uses schemes only.
 
-STATUS 2026-12-09: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-09: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 READ THIS BEFORE USING THE FILE.
 * docs/MATH.md states M with `X~` a smooth **algebraic space**.  Mathlib has no algebraic
   spaces, so M itself cannot be stated yet.  The propositions below ask for `X~` to be a
   **scheme**.  That is a STRONGER claim than M: the argument of docs/MATH.md §3 (coarse space of
   a destackification) produces an algebraic space, and that it is a scheme is not shown there.
-  So `StatementMScheme` is a conjecture-level variant, not a formal version of M, and a proof of
-  M on paper is not a proof of it.  Whether to target it is the human decision of ROADMAP P3.
+  So `StatementMScheme` is a variant of M, not a formal version of it, and a proof of M on paper
+  is not a proof of it.
 * The hypotheses are those of docs/MATH.md §1 for a general graded ring (not only hypersurfaces).
 * Missing notions are listed in lean/SURVEY.md.
 -/
@@ -69,8 +71,9 @@ def StatementMScheme : Prop :=
 
 /-- As `StatementMScheme`, and moreover `π` restricts to an isomorphism over `X ∖ {v}`.
 docs/MATH.md §2 calls this clause "expected" and does not claim it (open point: tasks T009,
-T032), and the scheme-instead-of-algebraic-space strengthening applies here too.  So this is a
-target to investigate, not a formal version of a claimed result. -/
+T032), and the scheme-instead-of-algebraic-space strengthening applies here too.  So this is
+not a formal version of a result claimed there.  Statement only; a proof draft, if one exists, is
+registered in `lean/targets.txt`. -/
 def StatementMSchemeIsoOffVertex : Prop :=
   ∀ (k : Type u) [Field k] (R : Type u) [CommRing R] [IsDomain R] [Algebra k R]
     (𝒜 : ℕ → Submodule k R) [GradedAlgebra 𝒜],

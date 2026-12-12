@@ -20,15 +20,16 @@ With a proof draft in QHKernels/RationalOmega2/*.lean:
   `LocCechExactOfLinearEquiv`, `PolyTopFormEquiv`, `KOmegaMonoExact`, `KOmegaMonoPsi`,
   `KOmegaMonoDegreeZero`, `RouteCReachIffIn`, `HypersurfaceKaehlerTopTorsion`,
   `RouteCReachInRank`.
-WITHOUT a proof (stated only; the hypotheses have not been tested by a proof and may need
-adjustment):
+Stated without a proof draft when this file was written (2026-12-10); a proof draft registered
+since then is listed in `lean/targets.txt`:
   `ReesStartOmegaCech` (Proposition 5.2), `RouteCStepOmegaCechIff` (Proposition 5.5 = Lemma K-ω
   + Lemma 5.4 + (T3)), `RayOmegaRadicalIff` ((T1-b) for top differentials),
   `RayProjOmegaCechIff` (Proposition 5.1).
 `RouteCReachOmegaCechIff` has a CONDITIONAL proof draft (from `RouteCStepOmegaCechIff` and
 `RayOmegaRadicalIff`).  QHKernels/RationalOmega2/Assemble.lean derives
-`RouteCTheoremOmegaHypersurface` from the four statements without a proof; that is a reduction,
-not a proof of it.  No counterexample to `RouteCTheoremOmegaHypersurface` was found.
+`RouteCTheoremOmegaHypersurface` from the four statements above, taken as hypotheses; that file
+is a reduction, not a proof of it.  No counterexample to `RouteCTheoremOmegaHypersurface` was
+found.
 
 Statements.
 * `kaehlerTopPiece k 𝒜 d m` — the degree-`m` part of `⋀^d Ω_{A/k}` for a ring `A` with a family
@@ -245,7 +246,7 @@ def HypersurfaceKaehlerTopTorsion : Prop :=
     KaehlerTopTorsion k (M + 1)
       (fun i : Fin (M + 1) => Ideal.Quotient.mk (Ideal.span {f}) (MvPolynomial.X i))
 
-/-- (Proposition 5.2 of the note, vanishing form.  STATED ONLY, no proof draft.)
+/-- (Proposition 5.2 of the note, vanishing form.  Statement only.)
 `(R, 𝒜)` an ℕ-graded `k`-algebra, `B = R[s]` graded by `ℬ` with the pieces `reesPiece 𝒜 n`
 (`deg s = -1`), `f j ∈ 𝒜 (deg j)` a finite family, `D` such that `⋀^{D+1} Ω_{R/k}` is killed by
 powers of the `f j`.  Then `⋀^{D+2} Ω_{B/k}` is killed by powers of the `f j`, and for every
@@ -285,7 +286,7 @@ def RouteCStepOmegaCechIff : Prop :=
         ∀ p : ℕ, 2 ≤ p → (RayOmegaCechExactAt k s.𝒜 s.χ d F m p ↔
           RayOmegaCechExactAt k D.next.𝒜 D.next.χ (d + 1) F' m' p)
 
-/-- ((T1-b) on a ray, for top differentials.  STATED ONLY, no proof draft.)  `(A, 𝒜)` a domain
+/-- ((T1-b) on a ray, for top differentials.  Statement only.)  `(A, 𝒜)` a domain
 graded by a commutative group, `F`, `F'` two finite families of homogeneous elements of degrees
 on the ray `ℕ • χ` generating ideals with the same radical.  Then for every `d`: if
 `⋀^d Ω_{A/k}` is killed by powers of the `F j`, it is killed by powers of the `F' j`; and the
@@ -323,7 +324,7 @@ def RouteCReachInRank : Prop :=
     s.IsStart 𝒜 → RouteCReachIn s t e →
     Module.Free ℤ t.ι ∧ Module.finrank ℤ t.ι = e + 1
 
-/-- (Proposition 5.1 of the note, vanishing form.  STATED ONLY, no proof draft.)
+/-- (Proposition 5.1 of the note, vanishing form.  Statement only.)
 `t` a valid stage, free on its good set, whose grading group is free of finite rank;
 `(S, ℬ, φ)` a ray subring, `ψ : R → ℬ_0` with `φ ∘ ψ = θ`, `X′ = Proj ℬ` over `k` via `R`;
 `F j ∈ ℬ (m j)` a finite family of positive degrees generating the irrelevant ideal up to

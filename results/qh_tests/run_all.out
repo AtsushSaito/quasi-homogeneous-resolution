@@ -1,0 +1,526 @@
+ROW	A1	2	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT A1 2 O [0] W [0]
+ROW	A1	3	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT A1 3 O [0] W [0]
+ROW	A1	5	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT A1 5 O [0] W [0]
+ROW	A1	7	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT A1 7 O [0] W [0]
+ROW	A1	0	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT A1 0 O [0] W [0]
+ROW	A2	2	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2	3	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2	5	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2	7	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2	0	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2b	2	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2b	3	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2b	5	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2b	7	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A2b	0	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A3	2	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A3	3	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A3	5	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A3	7	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A3	0	2	{3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4	2	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4	3	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4	5	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4	7	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4	0	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4b	2	2	{5, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4b	3	2	{5, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4b	5	2	{5, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4b	7	2	{5, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A4b	0	2	{5, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A6	2	2	{7, 2, 3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A6	3	2	{7, 2, 3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A6	5	2	{7, 2, 3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A6	7	2	{7, 2, 3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	A6	0	2	{7, 2, 3, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4	3	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4	5	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4	7	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4	0	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	D5	3	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5	5	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5	7	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5	0	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	D6	3	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6	5	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6	7	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6	0	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	D7	3	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7	5	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7	7	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7	0	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	D4c2	2	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D4c2	3	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5c2	2	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D5c2	3	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6c2	2	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D6c2	3	2	{2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7c2	2	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	D7c2	3	2	{5, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	E6	3	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6	5	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6	7	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6	0	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E7	2	2	{2, 3, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E7	3	2	{2, 3, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E7	5	2	{2, 3, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E7	7	2	{2, 3, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E7	0	2	{2, 3, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E8	2	2	{5, 2, 3, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E8	3	2	{5, 2, 3, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E8	5	2	{5, 2, 3, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E8	7	2	{5, 2, 3, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E8	0	2	{5, 2, 3, 2, 2, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6c2	2	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	E6c2	3	2	{3, 2, 2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	cubic	2	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT cubic 2 O [1] W [0]
+ROW	cubic	3							REJECTED	REJECTED R is not a domain
+CONETOT cubic 3 O [1] W [3]
+ROW	cubic	5	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT cubic 5 O [1] W [0]
+ROW	cubic	7	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT cubic 7 O [1] W [0]
+ROW	cubic	0	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT cubic 0 O [1] W [0]
+ROW	cubicW	3	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT cubicW 3 O [1] W [0]
+ROW	cubicW	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT cubicW 2 O [1] W [1]
+ROW	Et7	2							REJECTED	REJECTED R is not a domain
+ROW	Et7	3	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	Et7	5	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	Et7	7	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	Et7	0	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	Et8	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	Et8	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	Et8	5	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	Et8	7	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	Et8	0	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	x2y3z7	2	2	{7, 2, 3, 3, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y3z7	3	2	{7, 2, 3, 3, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y3z7	5	2	{7, 2, 3, 3, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y3z7	7	2	{7, 2, 3, 3, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y3z7	0	2	{7, 2, 3, 3, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	quartic	3	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT quartic 3 O [4] W [0]
+ROW	quartic	5	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT quartic 5 O [4] W [0]
+ROW	quartic	7	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT quartic 7 O [4] W [0]
+ROW	quartic	0	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT quartic 0 O [4] W [0]
+ROW	quartic	2							REJECTED	REJECTED R is not a domain
+CONETOT quartic 2 O [4] W [11]
+ROW	klein	2	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT klein 2 O [4] W [0]
+ROW	klein	3	2	{}	[4, 0]	[4, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT klein 3 O [4] W [0]
+ROW	klein	7							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT klein 7 O [4] W [1]
+ROW	quintic	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT quintic 2 O [10] W [0]
+ROW	quintic	3	2	{}	[10, 0]	[10, 0]	[0, 0]	[0, 0] K[1, 0]?	PASS	a=2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT quintic 3 O [10] W [0]
+ROW	quintic	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT quintic 5 O [10] W [4]
+ROW	quintic	0	2	{}	[10, 0]	[10, 0]	[0, 0]	[0, 0] K[0, 0]?	PASS	a=2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT quintic 0 O [10] W [0]
+ROW	x3y3z4	2	2	{2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x3y3z4	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	x3y3z4	5	2	{2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x3y3z4	0	2	{2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y4z5	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	x2y4z5	3	2	{5, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y4z5	5	2	{5, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y4z5	0	2	{5, 2, 2, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y5z5	2	2	{2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y5z5	3	2	{2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x2y5z5	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	x2y5z5	0	2	{2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x3y3z6	2	2	{2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x3y3z6	3							REJECTED	REJECTED R is not a domain
+ROW	x3y3z6	5	2	{2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x3y3z6	0	2	{2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	x4y4z8	2							REJECTED	REJECTED R is not a domain
+ROW	x4y4z8	3	2	{2}	[8, 0]	[8, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	x4y4z8	5	2	{2}	[8, 0]	[8, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	x4y4z8	0	2	{2}	[8, 0]	[8, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	alphaP2d	2	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	alphaP2d	3	2	{3, 2}	[1, 0]	[1, 0]	[0, 0]	[0, 0]	PASS	a=2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	alphaP2d	5	2	{5, 2, 2, 2}	[10, 0]	[10, 0]	[0, 0]	[0, 0]	PASS	a=14; b=6/-/6; W=17; KC=true; RHS2 ok
+ROW	x2y3z11	2	2	{11, 2, 5, 3, 3, 3, 2, 2, 2}	[1, 0]		[0, 0]		ERROR	M2: /usr/local/Cellar/macaulay2/1.26.06_1/share/Macaulay2/Core/gb.m2:346:23:(1):[33]: error: monomial exponent overflow: int32_t + int32_t
+ROW	x2y3z11	3	2	{11, 2, 5, 3, 3, 3, 2, 2, 2}	[1, 0]		[0, 0]		ERROR	M2: /usr/local/Cellar/macaulay2/1.26.06_1/share/Macaulay2/Core/gb.m2:346:23:(1):[33]: error: monomial exponent overflow: int32_t + int32_t
+ROW	x2y3z11	11	2	{11, 2, 5, 3, 3, 3, 2, 2, 2}	[1, 0]		[0, 0]		ERROR	M2: /usr/local/Cellar/macaulay2/1.26.06_1/share/Macaulay2/Core/gb.m2:346:23:(1):[33]: error: monomial exponent overflow: int32_t + int32_t
+ROW	w469	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	w469	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	w469	5	2	{3, 2, 2}	[14, 0]	[14, 0]	[0, 0]	[0, 0]	PASS	a=17; b=6/-/6; W=20; KC=true; RHS2 NOT confirmed: 20..20: b up to 9, stable=false, equals local duality: false
+ROW	x3y4z5	2	2	{5, 2, 2, 3, 2, 2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=13; b=6/-/6; W=16; KC=true; RHS2 ok
+ROW	x3y4z5	3	2	{5, 2, 2, 3, 2, 2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=13; b=6/-/6; W=16; KC=true; RHS2 ok
+ROW	x3y4z5	5	2	{5, 2, 2, 3, 2, 2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=13; b=6/-/6; W=16; KC=true; RHS2 ok
+ROW	x3y4z5	0	2	{5, 2, 2, 3, 2, 2}	[2, 0]	[2, 0]	[0, 0]	[0, 0]	PASS	a=13; b=6/-/6; W=16; KC=true; RHS2 ok
+ROW	3A1	2	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3A1 2 O [0,0] W [0,0]
+ROW	3A1	3	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3A1 3 O [0,0] W [0,0]
+ROW	3A1	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3A1 5 O [0,0] W [0,0]
+ROW	3A1	7	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3A1 7 O [0,0] W [0,0]
+ROW	3A1	0	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3A1 0 O [0,0] W [0,0]
+ROW	3cubic	2	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3cubic 2 O [0,0] W [0,0]
+ROW	3cubic	3							REJECTED	REJECTED R is not a domain
+CONETOT 3cubic 3 O [0,0] W [1,6]
+ROW	3cubic	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3cubic 5 O [0,0] W [0,0]
+ROW	3cubic	0	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3cubic 0 O [0,0] W [0,0]
+ROW	3quartic	2							REJECTED	REJECTED R is not a domain
+CONETOT 3quartic 2 O [0,1] W [1,26]
+ROW	3quartic	3	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[26, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quartic 3 O [0,1] W [0,0]
+ROW	3quartic	5	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[26, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quartic 5 O [0,1] W [0,0]
+ROW	3quartic	0	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[26, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quartic 0 O [0,1] W [0,0]
+ROW	3quintic	2	3	{}	[0, 5, 0]	[0, 5, 0]	[0, 0, 0]	[0, 0, 0] K[870, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quintic 2 O [0,5] W [0,0]
+ROW	3quintic	3	3	{}	[0, 5, 0]	[0, 5, 0]	[0, 0, 0]	[0, 0, 0] K[870, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quintic 3 O [0,5] W [0,0]
+ROW	3quintic	5							REJECTED	REJECTED R is not a domain
+CONETOT 3quintic 5 O [0,5] W [1,71]
+ROW	3quintic	0	3	{}	[0, 5, 0]	[0, 5, 0]	[0, 0, 0]	[0, 0, 0] K[870, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quintic 0 O [0,5] W [0,0]
+ROW	3cubicB	3	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT 3cubicB 3 O [0,0] W [0,0]
+ROW	3quarticB	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT 3quarticB 2 O [0,1] W [31,0]
+ROW	3quinticB	5	3	{}	[0, 5, 0]	[0, 5, 0]	[0, 0, 0]	[0, 0, 0] K[476, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 3quinticB 5 O [0,5] W [0,0]
+ROW	3fold223	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3fold223	3	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3fold223	5	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3fold223	0	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2223c2	2	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2223c2	3	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2223c2	5	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2223c2	0	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f3_6	2	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3_6	3							REJECTED	REJECTED R is not a domain
+ROW	3f3_6	5	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3_6	0	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f4_8	2							REJECTED	REJECTED R is not a domain
+ROW	3f4_8	3	3	{2}	[0, 2, 0]	[0, 2, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f4_8	5	3	{2}	[0, 2, 0]	[0, 2, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f4_8	0	3	{2}	[0, 2, 0]	[0, 2, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f5_10	2	3	{2}	[0, 10, 0]	[0, 10, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	3f5_10	3	3	{2}	[0, 10, 0]	[0, 10, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	3f5_10	5							REJECTED	REJECTED R is not a domain
+ROW	3f5_10	0	3	{2}	[0, 10, 0]	[0, 10, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 NOT confirmed:  -6..6: b up to 9, stable=false, equals local duality: false
+ROW	3f2336	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2336	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2336	5	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2336	0	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2366	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2366	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2366	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[92, 0, 0]?	PASS	a=-1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	3f2366	0	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[92, 0, 0]?	PASS	a=-1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	3f2666	2							REJECTED	REJECTED R is not a domain
+ROW	3f2666	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2666	5	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[525, 1, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	3f2666	0	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[525, 1, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	3f2777	2	3	{2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2777	3	3	{2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2777	5	3	{2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2777	0	3	{2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2555	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2555	3	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2555	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2555	0	3	{2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3444	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f3444	3	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3444	5	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3444	0	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f3334	2	3	{2, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	3f3334	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f3334	5	3	{2, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	3f3334	0	3	{2, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	3f4445	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f4445	3	3	{5, 2, 2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f4445	5	3	{5, 2, 2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f4445	0	3	{5, 2, 2}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	3f2377	2	3	{7, 2, 2, 3, 3, 3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2377	3	3	{7, 2, 2, 3, 3, 3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-5; b=6/-/6; W=8; KC=true; RHS2 ok
+ROW	3f2377	7							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f23742	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f23742	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f23742	7							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	3f2345	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+scripts/qh_tests/run_one.sh: line 18: 20213 Terminated: 15          QH_EX=$EX QH_P=$P QH_BMAX=$BM M2 --script scripts/qh_tests/qh_run.m2 > "$LOG" 2>&1
+ROW	3f2345	3	3	{3, 2, 2, 5, 5, 5, 2, 2, 3, 3, 2, 2, 2, 2, 2}	[0, 0, 0]		[0, 0, 0]		TIMEOUT	before the left side was computed; 
+scripts/qh_tests/run_one.sh: line 18: 65098 Terminated: 15          QH_EX=$EX QH_P=$P QH_BMAX=$BM M2 --script scripts/qh_tests/qh_run.m2 > "$LOG" 2>&1
+ROW	3f2345	7	3	{3, 2, 2, 5, 5, 5, 2, 2, 3, 3, 2, 2, 2, 2, 2}	[0, 0, 0]		[0, 0, 0]		TIMEOUT	before the left side was computed; 
+ROW	4A1	2	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[0, 0, 0, 0]	PASS	a=-3; b=6/6/6; W=6; KC=true; RHS2 ok
+CONETOT 4A1 2 O [0,0,0] W [0,0,0]
+ROW	4A1	3	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[0, 0, 0, 0]	PASS	a=-3; b=6/6/6; W=6; KC=true; RHS2 ok
+CONETOT 4A1 3 O [0,0,0] W [0,0,0]
+ROW	4A1	5	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[0, 0, 0, 0]	PASS	a=-3; b=6/6/6; W=6; KC=true; RHS2 ok
+CONETOT 4A1 5 O [0,0,0] W [0,0,0]
+ROW	4A1	0	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[0, 0, 0, 0]	PASS	a=-3; b=6/6/6; W=6; KC=true; RHS2 ok
+CONETOT 4A1 0 O [0,0,0] W [0,0,0]
+ROW	4cubic	2	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[5, 0, 0, 0]?	PASS	a=-2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4cubic 2 O [0,0,0] W [0,0,0]
+ROW	4cubic	3							REJECTED	REJECTED R is not a domain
+CONETOT 4cubic 3 O [0,0,0] W [0,1,10]
+ROW	4cubic	5	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[5, 0, 0, 0]?	PASS	a=-2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4cubic 5 O [0,0,0] W [0,0,0]
+ROW	4cubic	0	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[5, 0, 0, 0]?	PASS	a=-2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4cubic 0 O [0,0,0] W [0,0,0]
+ROW	4quartic	2							REJECTED	REJECTED R is not a domain
+CONETOT 4quartic 2 O [0,0,0] W [0,1,50]
+ROW	4quartic	3	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[1200, 0, 0, 0]?	PASS	a=-1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quartic 3 O [0,0,0] W [0,0,0]
+ROW	4quartic	5	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[1200, 0, 0, 0]?	PASS	a=-1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quartic 5 O [0,0,0] W [0,0,0]
+ROW	4quartic	0	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[1200, 0, 0, 0]?	PASS	a=-1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quartic 0 O [0,0,0] W [0,0,0]
+ROW	4quintic	2	4	{}	[0, 0, 1, 0]	[0, 0, 1, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[14425, 480, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quintic 2 O [0,0,1] W [0,0,0]
+ROW	4quintic	3	4	{}	[0, 0, 1, 0]	[0, 0, 1, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[14425, 480, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quintic 3 O [0,0,1] W [0,0,0]
+ROW	4quintic	5							REJECTED	REJECTED R is not a domain
+CONETOT 4quintic 5 O [0,0,1] W [0,1,155]
+ROW	4quintic	0	4	{}	[0, 0, 1, 0]	[0, 0, 1, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[14425, 480, 0, 0]?	PASS	a=0; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4quintic 0 O [0,0,1] W [0,0,0]
+ROW	4sextic	2							REJECTED	REJECTED R is not a domain
+CONETOT 4sextic 2 O [0,0,6] W [0,1,379]
+ROW	4sextic	3							REJECTED	REJECTED R is not a domain
+CONETOT 4sextic 3 O [0,0,6] W [0,1,379]
+ROW	4sextic	5	4	{}	[0, 0, 6, 0]	[0, 0, 6, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[46325, 15330, 45, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4sextic 5 O [0,0,6] W [0,0,0]
+ROW	4sextic	0	4	{}	[0, 0, 6, 0]	[0, 0, 6, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[46325, 15330, 45, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+CONETOT 4sextic 0 O [0,0,6] W [0,0,0]
+ROW	4cubicB	3	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[5, 0, 0, 0]?	PASS	a=-2; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	4quinticB	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+scripts/qh_tests/limit.sh: line 13: 62564 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for 4quinticB p=5
+ROW	4sexticB	2	4	{}	[0, 0, 6, 0]	[0, 0, 6, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[30463, 3876, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+scripts/qh_tests/limit.sh: line 13: 80137 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for 4sexticB p=2
+ROW	4sexticB	3	4	{}	[0, 0, 6, 0]	[0, 0, 6, 0]	[0, 0, 0, 0]	[0, 0, 0, 0] K[30462, 3875, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+scripts/qh_tests/limit.sh: line 13: 98021 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for 4sexticB p=3
+ROW	4f22223	2	4	{3, 2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-8; b=6/-/6; W=11; KC=true; RHS2 ok
+ROW	4f22223	3	4	{3, 2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-8; b=6/-/6; W=11; KC=true; RHS2 ok
+ROW	4f22223	5	4	{3, 2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-8; b=6/-/6; W=11; KC=true; RHS2 ok
+ROW	4f33336	2	4	{2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	4f33336	3							REJECTED	REJECTED R is not a domain
+ROW	4f33336	5	4	{2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	4f5_10	2	4	{2}	[0, 0, 2, 0]	[0, 0, 2, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	4f5_10	3	4	{2}	[0, 0, 2, 0]	[0, 0, 2, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	4f5_10	5							REJECTED	REJECTED R is not a domain
+ROW	4f22246	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	4f22246	3	4	{2, 3, 3, 2, 2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-11; b=6/-/6; W=14; KC=true; RHS2 ok
+ROW	4f22246	5	4	{2, 3, 3, 2, 2}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-11; b=6/-/6; W=14; KC=true; RHS2 ok
+ROW	ci22P3	3							REJECTED	REJECTED R is not a domain
+CONETOT ci22P3 3 O [1] W [0]
+ROW	ci22P3	5	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci22P3 5 O [1] W [0]
+ROW	ci22P3	0	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci22P3 0 O [1] W [0]
+ROW	ci23P3	3							REJECTED	REJECTED R is not a domain
+CONETOT ci23P3 3 O [5] W [3]
+ROW	ci23P3	5	2	{}	[5, 0]	[5, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci23P3 5 O [5] W [0]
+ROW	ci23P3	0	2	{}	[5, 0]	[5, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci23P3 0 O [5] W [0]
+ROW	ci22P4	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+CONETOT ci22P4 3 O [0,0] W [3,0]
+ROW	ci22P4	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci22P4 5 O [0,0] W [0,0]
+ROW	ci22P4	0	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci22P4 0 O [0,0] W [0,0]
+ROW	ci23P4	3							REJECTED	REJECTED R is not a domain
+CONETOT ci23P4 3 O [0,1] W [2,10]
+ROW	ci23P4	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+scripts/qh_tests/limit.sh: line 13: 35194 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for ci23P4 p=5
+ROW	ci23P4	0	3	{}	[0, 1, 0]	[0, 1, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	ci33P4	3							REJECTED	REJECTED R is not a domain
+ROW	ci33P4	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci33P4	0							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci22P5	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+scripts/qh_tests/limit.sh: line 13: 65050 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	ci22P5	5	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-2; b=4/-/4; W=5; KC=true; limit reached during the b-loop or RHS2 (TIME LIMIT 600 s reached: the M2 run was)
+ROW	ci22P5	0	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-2; b=4/-/4; W=5; KC=true; RHS2 NOT confirmed: w -5..5: b up to 4, stable=false, equals local duality: true
+ROW	ci33P5	3							REJECTED	REJECTED R is not a domain
+scripts/qh_tests/limit.sh: line 13: 91334 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	ci33P5	5							TIMEOUT	before the left side was computed; 
+scripts/qh_tests/limit.sh: line 13: 47279 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	ci33P5	0							TIMEOUT	before the left side was computed; 
+ROW	ci22P3c2	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT ci22P3c2 2 O [1] W [0]
+ROW	ci22P4c2	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	ci23P3	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT ci23P3 2 O [5] W [0]
+ROW	ci23P4	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci33P4	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci33P5	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci22P5	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci2345a	3							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	wci2345a	5							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	wci2345a	0							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	wci2345b	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	wci2345b	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci1123	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci1123	5							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	wci1123	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci1122	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci1122	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	wci1122	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	segP1P1	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segP1P1 2 O [0,0] W [0,0]
+ROW	segP1P1	5							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segP1P1 5 O [0,0] W [0,0]
+ROW	segP1P1	0							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segP1P1 0 O [0,0] W [0,0]
+ROW	segExP1	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segExP1 2 O [1,0] W [0,0]
+ROW	segExP1	5							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segExP1 5 O [1,0] W [0,0]
+ROW	segExP1	0							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segExP1 0 O [1,0] W [0,0]
+ROW	segC3xP1	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	segC3xP1	5							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segC3xP1 5 O [5,0] W [0,0]
+ROW	segC3xP1	0							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segC3xP1 0 O [5,0] W [0,0]
+ROW	segEWxP1	3							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segEWxP1 3 O [1,0] W [0,0]
+ROW	segKlxP1	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segKlxP1 2 O [5,0] W [0,0]
+ROW	segKlxP1	3							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segKlxP1 3 O [5,0] W [0,0]
+ROW	segC3xP1	3							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+CONETOT segC3xP1 3 O [5,0] W [0,0]
+ROW	segP1P2	2							ERROR	M2: scripts/qh_tests/qh_run.m2:28:4:(3):[6]: error: syntax error at 'else'; M2: /private/tmp/macaulay2-20260809-94160-ehyu8l/M2-release-1.26.06/M2/Macaulay2/m2/startup.m2.in:80:23:(0):[6]: --backtrace: parse error--
+ROW	ci33P5	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci33P5	0							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, full minors)
+ROW	ci22P3c2	2	2	{}	[1, 0]	[1, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=0; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci22P3c2 2 O [1] W [0]
+ROW	ci22P4c2	2	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+ROW	ci23P3	2	2	{}	[5, 0]	[5, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ci23P3 2 O [5] W [0]
+ROW	wci2345a	3	2	{5, 2, 2, 2}	[3, 0]	[3, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	wci2345a	5	2	{5, 2, 2, 2}	[3, 0]	[3, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	wci2345a	0	2	{5, 2, 2, 2}	[3, 0]	[3, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	wci2345b	2	2	{5, 2, 2, 2}	[3, 0]	[3, 0]	[0, 0]	[0, 0]	PASS	a=3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	wci1123	5	3	{}	[0, 11, 0]	[0, 11, 0]	[0, 0, 0]	[0, 0, 0] K[2631, 147, 0]?	PASS	a=2; b=4/4/4; W=5; KC=true; omega-K not stable at b=4 (ignored); RHS2 ok
+ROW	segP1P1	2	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT segP1P1 2 O [0,0] W [0,0]
+ROW	segP1P1	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT segP1P1 5 O [0,0] W [0,0]
+ROW	segP1P1	0	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[0, 0, 0]	PASS	a=-2; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT segP1P1 0 O [0,0] W [0,0]
+ROW	segExP1	2	3	{}	[1, 0, 0]	[1, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segExP1 2 O [1,0] W [0,0]
+ROW	segExP1	5	3	{}	[1, 0, 0]	[1, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segExP1 5 O [1,0] W [0,0]
+ROW	segExP1	0	3	{}	[1, 0, 0]	[1, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segExP1 0 O [1,0] W [0,0]
+ROW	segC3xP1	5	3	{}	[5, 0, 0]	[5, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segC3xP1 5 O [5,0] W [0,0]
+ROW	segC3xP1	0	3	{}	[5, 0, 0]	[5, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segC3xP1 0 O [5,0] W [0,0]
+ROW	segEWxP1	3	3	{}	[1, 0, 0]	[1, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segEWxP1 3 O [1,0] W [0,0]
+ROW	segKlxP1	2	3	{}	[5, 0, 0]	[5, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segKlxP1 2 O [5,0] W [0,0]
+ROW	segKlxP1	3	3	{}	[5, 0, 0]	[5, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segKlxP1 3 O [5,0] W [0,0]
+ROW	segC3xP1	3	3	{}	[5, 0, 0]	[5, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT segC3xP1 3 O [5,0] W [0,0]
+ROW	segP1P2	2	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+CONETOT segP1P2 2 O [0,0,0] W [0,0,0]
+ROW	segP1P2	3	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+CONETOT segP1P2 3 O [0,0,0] W [0,0,0]
+ROW	segExP2	2							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, partial minors)
+ROW	segExP2	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, partial minors)
+ROW	segExE	2							NOTCOMPUTED	NOTCOMPUTED good set not shown smooth at step 0 (partial minors)
+CONETOT segExE 2 O [2,1] W [0,0]
+scripts/qh_tests/limit.sh: line 13: 28724 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	segExE	5							TIMEOUT	before the left side was computed; 
+scripts/qh_tests/limit.sh: line 13: 53021 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for segExE p=5
+scripts/qh_tests/limit.sh: line 13: 60650 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	segEWxEW	3							TIMEOUT	before the left side was computed; 
+scripts/qh_tests/limit.sh: line 13: 84914 Terminated: 15          "$@" > "$LOG" 2>&1
+cone check: no result for segEWxEW p=3
+ROW	ver2_3	2	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_3 2 O [0] W [0]
+ROW	ver2_3	3	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_3 3 O [0] W [0]
+ROW	ver2_3	5	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_3 5 O [0] W [0]
+ROW	ver2_4	2	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_4 2 O [0] W [0]
+ROW	ver2_4	3	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_4 3 O [0] W [0]
+ROW	ver2_4	5	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver2_4 5 O [0] W [0]
+ROW	ver3_2	2	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver3_2 2 O [0,0] W [0,0]
+ROW	ver3_2	3	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver3_2 3 O [0,0] W [0,0]
+ROW	ver3_2	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+CONETOT ver3_2 5 O [0,0] W [0,0]
+scripts/qh_tests/limit.sh: line 13: 94335 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	ver3_3	2							TIMEOUT	before the left side was computed; 
+ROW	ver3_3	3	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS(omega unverified)	a=-1; b=2/-/2; W=5; KC=not; K~=C~ on D(B): not; RHS2 ok
+scripts/qh_tests/limit.sh: line 13: 25698 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	ver4_2	2	4	{}	[0, 0, 0, 0]		[0, 0, 0, 0]		TIMEOUT	before the left side was computed; 
+ROW	ver4_2	3	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-2; b=5/-/5; W=5; KC=true; RHS2 ok
+ROW	ratquartic	2	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ratquartic 2 O [0] W [0]
+ROW	ratquartic	3	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ratquartic 3 O [0] W [0]
+ROW	ratquartic	5	2	{}	[0, 0]	[0, 0]	[0, 0]	[0, 0] K[0, 0]	PASS	a=-1; b=6/6/6; W=5; KC=true; RHS2 ok
+CONETOT ratquartic 5 O [0] W [0]
+ROW	projVer	3							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, all minors)
+scripts/qh_tests/limit.sh: line 13: 67760 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	projVer	5	3	{}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0] K[385, 344, 65]?	UNSTABLE	a=-2; b=2/1/1; W=5; KC=true; O: equal at b=2 but not stable; omega-C: equal at b=1 but not stable; omega-K not stable at b=1 (ignored); limit reached during the b-loop or RHS2 (TIME LIMIT 600 s reached: the M2 run was)
+CONETOT projVer 5 O [0,0] W [0,0]
+ROW	nonnormal	2	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	nonnormal	3	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	nonnormal	5	2	{2}	[0, 0]	[0, 0]	[0, 0]	[0, 0]	PASS	a=-3; b=6/-/6; W=6; KC=true; RHS2 ok
+ROW	cyc3_111w	2	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-4; b=6/-/6; W=7; KC=true; RHS2 ok
+ROW	cyc3_111w	3	3	{3, 2}	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	[0, 0, 0]	PASS	a=-4; b=6/-/6; W=7; KC=true; RHS2 ok
+ROW	cyc5_12	3	2	{3, 2, 5, 5, 5, 2, 2, 3, 2, 2, 2, 2}	[0, 0]		[0, 0]		ERROR	M2: /usr/local/Cellar/macaulay2/1.26.06_1/share/Macaulay2/Core/gb.m2:346:23:(1):[33]: error: monomial exponent overflow: int32_t + int32_t
+ROW	cyc5_12	5	2	{3, 2, 5, 5, 5, 2, 2, 3, 2, 2, 2, 2}	[0, 0]		[0, 0]		ERROR	M2: /usr/local/Cellar/macaulay2/1.26.06_1/share/Macaulay2/Core/gb.m2:346:23:(1):[33]: error: monomial exponent overflow: int32_t + int32_t
+scripts/qh_tests/limit.sh: line 13:  2970 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	alphaP	2	3		[0, 0, 0]		[1, 0, 0]		TIMEOUT	before the left side was computed; 
+scripts/qh_tests/limit.sh: line 13: 35072 Terminated: 15          "$@" > "$LOG" 2>&1
+ROW	alphaP	3							TIMEOUT	before the left side was computed; 
+ROW	ci33P5f	7	4	{}	[0, 0, 1, 0]	[0, 0, 1, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=0; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	ci33P5f	0	4	{}	[0, 0, 1, 0]	[0, 0, 1, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=0; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	ci24P5f	7							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, all minors)
+ROW	ci22P5f	7	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-2; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	ci23P5f	5	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	ci23P5f	7	4	{}	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	[0, 0, 0, 0]	PASS	a=-1; b=6/-/6; W=5; KC=true; RHS2 ok
+ROW	wci1122f	7	3	{}	[0, 4, 0]	[0, 4, 0]	[0, 0, 0]	[0, 0, 0] K[153, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	wci1122f	0	3	{}	[0, 4, 0]	[0, 4, 0]	[0, 0, 0]	[0, 0, 0] K[153, 0, 0]?	PASS	a=1; b=6/6/6; W=5; KC=true; omega-K not stable at b=6 (ignored); RHS2 ok
+ROW	wci1112f	7							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, all minors)
+ROW	wci1112f	5							REJECTED	REJECTED not an isolated singularity (Jacobian criterion, all minors)
+verdict counts: {'PASS': 261, 'REJECTED': 83, 'ERROR': 5, 'TIMEOUT': 8, 'NOTCOMPUTED': 1, 'PASS(omega': 1, 'UNSTABLE': 1}  total 360

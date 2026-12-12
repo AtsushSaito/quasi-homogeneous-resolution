@@ -5,7 +5,9 @@ Spec/RouteCM2.lean — statement drafts for task T053 (= C08, C09 of lean/PLAN-s
 milestone M2 of "route C"): the lemmas L7, L9, L10, the graded localisation, the `A_f` form of
 L4, and the first end-to-end statement `StatementMSchemeFree` (T1 of the plan).
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Content (in the order of the dependency graph).
 * C08: `ReesGradedAlgebraExists` (`R[s]` is a ℤ-graded algebra with the pieces `reesPiece`),

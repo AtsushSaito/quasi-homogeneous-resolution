@@ -10,7 +10,8 @@ STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts for `LocCechDSq`,
 `PolyCechExactBelowTop`, `PolyCechExactTop`, `KMonoExact`, `KMonoDegreeZero`,
 `PolyCechTopNotExact`, `LocCechExactOfLocal` and `ReesCechExactOfLocal` are in
 QHKernels/CechRees/*.lean (they compile locally; draft).
-`ReesCechLocalModel` and `ReesCechDegreeZero` are stated only; nothing proves them.
+`ReesCechLocalModel` and `ReesCechDegreeZero` had no proof draft when this file was written; a
+proof draft registered since then is listed in `lean/targets.txt`.
 
 The complex.  `R` a commutative ring, `x : J → R` a family of elements indexed by a linearly
 ordered type, `M` an `R`-module.  For a finite subset `σ ⊆ J`:
@@ -60,8 +61,8 @@ Statements.
 * `ReesCechExactOfLocal` — the same for a weighted Rees algebra `A′` and the primes of `A`:
   exactness in a `t`-degree follows from the local statements around the primes of `A`.
 * `ReesCechLocalModel` — (S-Kloc) for an étale algebra over the monomial model, in the format
-  of `WeightedReesEtaleOverMonomial`.  NOT proved.
-* `ReesCechDegreeZero` — (S-K).  NOT proved.
+  of `WeightedReesEtaleOverMonomial`.
+* `ReesCechDegreeZero` — (S-K).
 
 Not stated: the open complex, cohomology groups, the basis of the top cohomology of the
 polynomial ring (see `PolyTopLocalCohBasis` in Spec/GradedDuality.lean for a field and no extra
@@ -265,7 +266,7 @@ def ReesCechExactOfLocal : Prop :=
           (∀ σ, σ.card + 1 ≠ p → b σ = 0) ∧ locCechD y _ b = u' ^ m • c) →
     LocCechExactAt y (weightedReesAdjoin 𝒜 1) (locCechPiece y _ (reesTPiece 𝒜 1) e n) p
 
-/-- ((S-Kloc), NOT proved.)  The local model of lemma K, in the format of
+/-- ((S-Kloc); statement only.)  The local model of lemma K, in the format of
 `WeightedReesEtaleOverMonomial`: `k` a commutative ring, `B` a `ZMod r`-graded `k`-algebra, étale
 over `k[X_1..X_N]`, the images `f_i` of the `X_i` homogeneous of degree `w i`, and the `f_i`
 with `w i ≠ 0` generate the ideal of the fixed locus of `B`.  Let `B′ = weightedReesAdjoin ℬ 1`
@@ -290,7 +291,7 @@ def ReesCechLocalModel : Prop :=
       LocCechExactAt y (weightedReesAdjoin ℬ 1)
         (locCechPiece y _ (reesTPiece ℬ 1) (fun i => ((w i.1).val : ℤ)) n) p
 
-/-- ((S-K), lemma K (K-O) of the note; NOT proved.)  `k` a field, `r ≥ 2`, `A` a smooth
+/-- ((S-K), lemma K (K-O) of the note; statement only.)  `k` a field, `r ≥ 2`, `A` a smooth
 `ZMod r`-graded `k`-algebra which is a domain, with `I = fixedIdeal 𝒜 ≠ 0`.  Let
 `a_j ∈ A_{c j}` (`j ∈ J`, finitely many, `c j ≠ 0`) be homogeneous generators of the ideal `I`,
 `A′ = weightedReesAdjoin 𝒜 1` and `y_j = a_j · T^{ω(c j)} ∈ A′`.  Then the augmented Čech

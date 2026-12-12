@@ -21,7 +21,7 @@ public import QHKernels.RationalOmega5.HIffFine
 namespace QHKernels.RationalOmega5
 
 open LaurentPolynomial KaehlerDifferential
-open QHKernels.Spec QHKernels.RouteC QHKernels.RationalOmega4 QHKernels.RationalOmega5.HIffAway
+open QHKernels.Spec QHKernels.RouteC QHKernels.RationalOmega4
 
 universe u
 

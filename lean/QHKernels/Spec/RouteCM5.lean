@@ -5,7 +5,9 @@ Spec/RouteCM5.lean — statement drafts for task T057 (= milestones M5 and M6 of
 lean/PLAN-scheme-M.md): the invariants (I1)–(I4) of "route C", the bridge between M3 and M4, the
 loop and the end, after docs/notes-ja/route-c-proof-2026-12-10.md §1–§3, §5.6–§5.7, §6.
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Content (in the order of the dependency graph).
 * Lattices: `StepLatticeFree` (`M″` has a finite ℤ-basis), `CyclicQuotientExists` (the choice of

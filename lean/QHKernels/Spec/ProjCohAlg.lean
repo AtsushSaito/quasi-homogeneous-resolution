@@ -9,12 +9,13 @@ the start `B = R[s]`.
 
 STATUS: drafted by AI, unreviewed.  Compiles.
 
-This file cannot import Spec/ProjCoh.lean or Spec/SchemeCoh.lean (FINDING: both Spec/SchemeCoh.lean
-and Spec/CechRees.lean declare `QHKernels.Spec.locCechD`).  It meets the sheaf side in
-`AwayCechExactAt` of Spec/CechCompare.lean:
+This file does not import Spec/ProjCoh.lean or Spec/SchemeCoh.lean.  (When it was written both
+Spec/SchemeCoh.lean and Spec/CechRees.lean declared `QHKernels.Spec.locCechD`; the declaration of
+Spec/SchemeCoh.lean is now `locTupleCechD`, so that obstruction is gone.)  It meets the sheaf
+side in `AwayCechExactAt` of Spec/CechCompare.lean:
 `ProjCohVanishingIffAway` (Spec/ProjCoh.lean): `H^{n+1}(Proj S, O) = 0 ↔ AwayCechExactAt … (n + 2)`;
 `AwayCechIffLocCech` (here): `AwayCechExactAt … p ↔ LocCechExactAt …  p`.
-The composite is NOT stated anywhere (it needs both files).
+The composite is not stated in this file (it needs both files).
 
 Only `def`s.  The only definition that is not a `Prop` is `natPieceInt` (no proof inside).
 
@@ -117,7 +118,11 @@ every position `p`: the degree-0 part of the Čech complex of `B` on the constan
 at `p` iff for every `n ≥ 0` the degree-`n` part of the Čech complex of `R` on the `f j` is exact
 at `p`.  (The degree-0 part of `B[1/f_σ]` is `⊕_{n ≥ 0} [R[1/f_σ]]_n s^n`.)
 
-NOT proved in this run.  `reesPiece 𝒜 n` is a set; `AddSubgroup.closure` of it is used (it is
+THIS STATEMENT IS FALSE when the index set `J` is infinite (counterexample: header of
+Spec/RationalO.lean), and it has no line in `lean/targets.txt`.  The version for a finite index
+set is `ReesStartCechDegreeZeroFinite` of Spec/RationalO.lean.
+
+`reesPiece 𝒜 n` is a set; `AddSubgroup.closure` of it is used (it is
 closed under addition when the `𝒜 i` are subgroups; not stated). -/
 def ReesStartCechDegreeZero : Prop :=
   ∀ (R : Type u) [CommRing R] (τ : Type v) [SetLike τ R] [AddSubgroupClass τ R]

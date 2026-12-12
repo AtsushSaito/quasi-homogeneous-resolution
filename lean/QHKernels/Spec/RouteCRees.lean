@@ -6,7 +6,9 @@ lean/PLAN-scheme-M.md): lemma F1 of "route C", the weighted extended Rees algebr
 `ℤ/r`-graded algebra is smooth.  Paper argument: docs/notes-ja/route-c-proof-2026-12-10.md §7
 (and §4, S1; §5.6), reviewed in docs/notes-ja/route-c-review-2026-12-10.md (GAP-2).
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Design notes (for the reviewer).
 * Only `def`s: three auxiliary definitions (`fixedIdeal`, `reesGenerators`, `weightedReesAdjoin`)

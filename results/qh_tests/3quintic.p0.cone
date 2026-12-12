@@ -1,0 +1,6 @@
+CONE 3quintic p=0 dim Y = 2; omega_Y = cotangentSheaf(2, Y), rank 1
+CONE O     i=1 n=0..8: {0, 0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE O     i=2 n=0..8: {4, 1, 0, 0, 0, 0, 0, 0, 0} total 5
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONE omega i=2 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT 3quintic 0 O [0,5] W [0,0]

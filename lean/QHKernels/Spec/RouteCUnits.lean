@@ -4,7 +4,9 @@ module
 Spec/RouteCUnits.lean — statement drafts for task T050 (= C03 of lean/PLAN-scheme-M.md,
 milestone M1): lemmas L1 and L2 of the plan ("route C").
 
-STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Content.
 * L1: a retract of a formally smooth / smooth algebra is formally smooth / smooth

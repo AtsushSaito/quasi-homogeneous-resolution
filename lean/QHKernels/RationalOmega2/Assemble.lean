@@ -2,11 +2,13 @@ module
 
 /-
 RationalOmega2/Assemble.lean — REDUCTION of `Spec.RouteCTheoremOmegaHypersurface` (Theorem ω-a,
-hypersurface, named `X′`) to the four statements of Spec/RationalOmega2.lean that have no proof
-draft: `Spec.RayProjOmegaCechIff` (Proposition 5.1), `Spec.RouteCStepOmegaCechIff`
+hypersurface, named `X′`) to four statements of Spec/RationalOmega2.lean, taken as
+hypotheses: `Spec.RayProjOmegaCechIff` (Proposition 5.1), `Spec.RouteCStepOmegaCechIff`
 (Proposition 5.5), `Spec.RayOmegaRadicalIff` ((T1-b) for top differentials),
-`Spec.ReesStartOmegaCech` (Proposition 5.2).  This is NOT a proof of `Spec.RouteCTheoremOmegaHypersurface`; it checks that the four
-statements, as written, give it.
+`Spec.ReesStartOmegaCech` (Proposition 5.2).  This is NOT a proof of
+`Spec.RouteCTheoremOmegaHypersurface`; it checks that the four statements, as written, give it.
+No line of `lean/targets.txt` names a theorem of this file.  The four hypotheses are supplied in
+RationalOmega5/Final.lean.
 
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as checked
 until `verify.sh --strict` passes in CI on main.
@@ -22,7 +24,7 @@ open QHKernels.Spec AlgebraicGeometry CategoryTheory Polynomial
 
 universe u
 
-/-- `Spec.RouteCTheoremOmegaHypersurface`, assuming the four statements without a proof draft. -/
+/-- `Spec.RouteCTheoremOmegaHypersurface`, assuming the four statements of the file header. -/
 theorem routeCTheoremOmegaHypersurface_assuming (hfinal : RayProjOmegaCechIff.{u})
     (hstep : RouteCStepOmegaCechIff.{u}) (hrad : RayOmegaRadicalIff.{u})
     (hstart : ReesStartOmegaCech.{u}) :

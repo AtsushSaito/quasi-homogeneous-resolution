@@ -20,17 +20,19 @@ With a proof draft in QHKernels/RationalOmega/*.lean:
   `ProjOmegaCechVanishingIff`; also `AffineVanishing` of Spec/SchemeCoh.lean.
 * (W-d, ring level) `LocCechTwistIff`, `HypersurfaceResidueMap`, `HypersurfaceJacobianOfSmooth`,
   `HypersurfaceOmegaCechIff`, `HypersurfacePuncturedOmegaCech`.
-WITHOUT a proof (stated only; these are the remaining pieces of the goal):
+Stated without a proof draft when this file was written (2026-12-10); a proof draft registered
+since then is listed in `lean/targets.txt`:
 * `RouteCTheoremOmegaHypersurface` — Theorem ω-a of the note in vanishing form, for a hypersurface
   and the named `X′`.  Its proof in the note is the chain (W-b), (W-c): Proposition 5.1 (ω of the
   quotient by a free torus action is the degree-`0` part of the top differentials of the cone),
   Lemma K-ω, Lemma 5.4, Proposition 5.5 (one step), Proposition 5.2 (the start).  None of these
   five statements is stated in this file: each needs the graded module of top Kähler
   differentials of the stage algebras (`⋀^{dim} Ω_{A/k}` with `deg (a·db_1∧…) = Σ deg`), which is
-  not defined in the repository.
+  `kaehlerTopPiece` of Spec/RationalOmega2.lean; they are stated there and in
+  Spec/RationalOmega3Step.lean.
 * `HypersurfaceRationalOmega`, `HypersurfaceRationalBoth` — the goal.  A CONDITIONAL proof draft
   (hypothesis: `RouteCTheoremOmegaHypersurface`) is in QHKernels/RationalOmega/Conditional.lean;
-  it is not a proof of them.
+  that file is not a proof of them.
 
 Statements.
 * `QuasicoherentSectionsExtend` — a quasi-coherent module (Mathlib's `IsQuasicoherent`) satisfies
@@ -282,9 +284,9 @@ def HypersurfacePuncturedOmegaCech : Prop :=
           (locCechPiece (fun i => Ideal.Quotient.mk (Ideal.span {f}) (MvPolynomial.X i)) _
             (hypOmegaPiece 𝒜 w) (fun i => (w i : ℤ)) n) p
 
-/-! ### The remaining pieces (stated only, no proof) -/
+/-! ### The remaining pieces (statements only; proof drafts, if any, are in `lean/targets.txt`) -/
 
-/-- (Theorem ω-a of the note, vanishing form, hypersurface, NAMED `X′`.  NOT proved.)
+/-- (Theorem ω-a of the note, vanishing form, hypersurface, NAMED `X′`.  Statement only.)
 In the setting of `HypersurfaceRationalO` with `M + 1 ≥ 3` variables: `s` a starting stage valid
 for the non-zero homogeneous elements of positive degree, `t` a stage reachable from `s` and free
 on its good set, `(S, ℬ, φ)` a ray subring of `t` and `ψ : R → ℬ_0` with `φ ∘ ψ = θ`,
@@ -323,10 +325,13 @@ def RouteCTheoremOmegaHypersurface : Prop :=
               (locCechPiece (fun i => Ideal.Quotient.mk (Ideal.span {f}) (MvPolynomial.X i)) _
                 (hypOmegaPiece 𝒜 w) (fun i => (w i : ℤ)) n) (i + 2)
 
-/-- (THE GOAL, ω side.  NOT proved.)  In the setting of `HypersurfaceRationalO` (any field, any
+/-- (THE GOAL, ω side.  Statement only.)  In the setting of `HypersurfaceRationalO` (any field, any
 characteristic) there are `X′`, `π` with the conclusion of `StatementMSchemeIsoOffVertex` and
 `H^i(X′, ω_{X′/k}) = 0` for all `i > 0`, `ω_{X′/k} = ⋀^{N-1} Ω_{X′/k}` (`N - 1 = dim R`).
-The base `Spec R` is affine, so this is `R^i π_* ω = 0`, `i > 0`. -/
+The base `Spec R` is affine, so this is `R^i π_* ω = 0`, `i > 0`.
+
+The statement is about the particular X′ produced by the construction (∃ X′ …); independence
+of the resolution is not formalised. -/
 def HypersurfaceRationalOmega : Prop :=
   ∀ (k : Type u) [Field k] (N : ℕ) (w : Fin N → ℕ) (d : ℕ) (f : MvPolynomial (Fin N) k),
     MvPolynomial.IsWeightedHomogeneous w f d → f ≠ 0 → 0 < d → 3 ≤ N → (∀ i, 0 < w i) →
@@ -347,10 +352,13 @@ def HypersurfaceRationalOmega : Prop :=
           (CommRingCat.ofHom (algebraMap k (MvPolynomial (Fin N) k ⧸ Ideal.span {f}))))
           (N - 1)) i ⊤
 
-/-- (THE GOAL, both sides, the SAME `X′`.  NOT proved.)  `HypersurfaceRationalO` and
+/-- (THE GOAL, both sides, the SAME `X′`.  Statement only.)  `HypersurfaceRationalO` and
 `HypersurfaceRationalOmega` for one resolution: there are `X′`, `π` with the conclusion of
 `StatementMSchemeIsoOffVertex`, `(∀ i > 0, H^i(X′, O) = 0) ⇔ d < Σ w_i`, and
-`H^i(X′, ω_{X′/k}) = 0` for all `i > 0`. -/
+`H^i(X′, ω_{X′/k}) = 0` for all `i > 0`.
+
+The statement is about the particular X′ produced by the construction (∃ X′ …); independence
+of the resolution is not formalised. -/
 def HypersurfaceRationalBoth : Prop :=
   ∀ (k : Type u) [Field k] (N : ℕ) (w : Fin N → ℕ) (d : ℕ) (f : MvPolynomial (Fin N) k),
     MvPolynomial.IsWeightedHomogeneous w f d → f ≠ 0 → 0 < d → 3 ≤ N → (∀ i, 0 < w i) →

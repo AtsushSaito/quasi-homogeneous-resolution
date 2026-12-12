@@ -8,12 +8,13 @@ sheaf of a `Proj` in terms of a Čech complex of rings of fractions of degree `0
 
 STATUS: drafted by AI, unreviewed.  Compiles.
 
-FINDING (name collision).  Spec/SchemeCoh.lean and Spec/CechRees.lean both declare
-`QHKernels.Spec.locCechD`; no file can import both.  This file imports Spec/SchemeCoh.lean and
-therefore cannot mention `LocCechExactAt` of Spec/CechRees.lean.  The statements that use
+Layout (historical).  When this file was written, Spec/SchemeCoh.lean and Spec/CechRees.lean
+both declared `QHKernels.Spec.locCechD` and no file could import both (the declaration of
+Spec/SchemeCoh.lean is now `locTupleCechD`).  This file imports Spec/SchemeCoh.lean and does
+not mention `LocCechExactAt` of Spec/CechRees.lean.  The statements that use
 `LocCechExactAt` are in Spec/ProjCohAlg.lean; the two sides meet in `AwayCechExactAt`, which is
-defined in Spec/CechCompare.lean with Mathlib only.  After a rename of one of the two
-`locCechD` the composite statement can be written in one line; it is NOT stated anywhere now.
+defined in Spec/CechCompare.lean with Mathlib only.  The composite statement is not stated in
+this file.
 
 Reviewing burden.  Only `def`s; the only definition that is not a `Prop` is `rayProjMap ℬ ψ`, the
 composite `Proj ℬ → Spec ℬ_0 → Spec R` for a ring map `ψ : R → ℬ_0` (no proof inside).

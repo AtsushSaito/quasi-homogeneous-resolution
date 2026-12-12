@@ -5,11 +5,12 @@ RationalOmega2/Chain.lean — the parts of the chain of Theorem ω-a that have a
 * `routeCReachIffIn` — `Spec.RouteCReachIffIn`;
 * `hypersurfaceKaehlerTopTorsion` — `Spec.HypersurfaceKaehlerTopTorsion`;
 * `routeCReachOmegaCechIff_assuming_step_radical` — `Spec.RouteCReachOmegaCechIff` from the
-  HYPOTHESES `Spec.RouteCStepOmegaCechIff` and `Spec.RayOmegaRadicalIff` (both stated only);
+  HYPOTHESES `Spec.RouteCStepOmegaCechIff` and `Spec.RayOmegaRadicalIff`;
 * `routeCTheoremOmegaHypersurface_assuming` — `Spec.RouteCTheoremOmegaHypersurface` from the
   HYPOTHESES `Spec.RayProjOmegaCechIff`, `Spec.RouteCStepOmegaCechIff`,
-  `Spec.RayOmegaRadicalIff`, `Spec.ReesStartOmegaCech`, `Spec.RouteCReachInRank` (all stated
-  only).  This is a reduction, NOT a proof of `Spec.RouteCTheoremOmegaHypersurface`.
+  `Spec.RayOmegaRadicalIff`, `Spec.ReesStartOmegaCech`, `Spec.RouteCReachInRank`.
+  This is a reduction, NOT a proof of `Spec.RouteCTheoremOmegaHypersurface`.  (Proof drafts of
+  the hypotheses registered later, if any, are listed in `lean/targets.txt`.)
 
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as checked
 until `verify.sh --strict` passes in CI on main.

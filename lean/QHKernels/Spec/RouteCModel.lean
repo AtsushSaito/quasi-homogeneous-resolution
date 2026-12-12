@@ -5,7 +5,9 @@ Spec/RouteCModel.lean — statement drafts for package S of lean/PLAN-rationalit
 invariant (I6) of docs/notes-ja/rationality-route-c-review-2026-12-10.md (MAJOR-1) and a version of
 the loop of "route C" with NAMED output (stages, steps, reachability).
 
-STATUS: drafted by AI, unreviewed.  Compiles; nothing in this file is proved anywhere.
+STATUS: drafted by AI, unreviewed.  Compiles.  No proofs in this file.
+A proof draft of a statement, if one exists, is registered in `lean/targets.txt`; nothing counts
+as verified until the gate passes in CI on main.
 
 Why.  `RouteCLoop` (Spec/RouteCM5.lean) is an existence statement: it names neither the final
 graded ring, nor the ray `χ`, nor the chain of steps, and the invariants (I1)–(I4) of `RouteCInv`

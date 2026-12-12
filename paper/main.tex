@@ -1,0 +1,868 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{maincor}[mainthm]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{convention}[theorem]{Convention}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{question}[theorem]{Question}
+
+\usepackage{xurl}
+\newcommand{\lean}[1]{\path{#1}}
+\newcommand{\file}[1]{\path{#1}}
+\newcommand{\leanref}[1]{\textup{{\footnotesize[#1]}}\ }
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\fq}{\mathfrak{q}}
+\newcommand{\bZ}{\mathbb{Z}}
+\newcommand{\bN}{\mathbb{N}}
+\newcommand{\bQ}{\mathbb{Q}}
+\newcommand{\bG}{\mathbb{G}}
+\newcommand{\bP}{\mathbb{P}}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\Proj}{\operatorname{Proj}}
+\newcommand{\Cech}{\check{C}}
+\newcommand{\Cp}{\check{C}^{+}}
+\newcommand{\Hm}{H_{\fm}}
+\newcommand{\OmR}[1]{\textstyle\bigwedge^{#1}\Omega_{R/k}}
+\newcommand{\Lam}[1]{\textstyle\bigwedge^{#1}}
+\DeclareMathOperator{\codim}{codim}
+\DeclareMathOperator{\chr}{char}
+\DeclareMathOperator{\rk}{rk}
+
+\title[Quasi-homogeneous isolated singularities in any characteristic]{Resolution and cohomological criteria for isolated quasi-homogeneous singularities in arbitrary characteristic, with a formalisation in Lean}
+
+% TODO(author): fill in author name, affiliation, e-mail and acknowledgements before submission.
+\author{[Author]}
+
+\date{Draft of 11 December 2026}
+
+\subjclass[2020]{Primary 14B05; Secondary 14E15, 13D45, 13A02, 14F17, 68V20}
+\keywords{quasi-homogeneous singularity, weighted blow-up, resolution of singularities, local cohomology, $a$-invariant, Grauert--Riemenschneider vanishing, positive characteristic, formalised mathematics, Lean}
+
+\emergencystretch=2em
+\begin{document}
+
+\begin{abstract}
+Let $k$ be a field of arbitrary characteristic and let $R$ be a finitely generated $\bN$-graded $k$-domain with $R_0=k$ whose punctured spectrum is smooth over $k$. We construct, by an iteration of weighted Rees algebras of multigraded rings, a smooth $k$-scheme $X'$ with a proper birational morphism $\pi\colon X'\to\Spec R$ that is an isomorphism away from the vertex; no hypothesis is made on the characteristic, the weights or the dimension, and the construction uses neither stacks nor algebraic spaces. For this $X'$ we prove that $H^{i+1}(X',\cO_{X'})=0$ if and only if the graded \v{C}ech complex of $R$ is exact in all degrees $n\ge 0$ at the place computing $H^{i+2}_{\fm}(R)$, and that $H^{i+1}(X',\bigwedge^D\Omega_{X'/k})=0$ if and only if the \v{C}ech complex of $\bigwedge^{D}\Omega_{R/k}$ is exact in all degrees $n>0$ at the same place. When top differential forms are generated off the vertex by a homogeneous map $\bigwedge^{D}\Omega_{R/k}\to R$ of degree $a$, the second condition becomes a condition on $R$ in degrees $n>a$; in the Cohen--Macaulay-type case this gives vanishing of Grauert--Riemenschneider type on $X'$ and the criterion ``$\cO$-acyclic if and only if $a<0$''. For weighted homogeneous complete intersections the criterion reads $\sum d_j<\sum w_i$. In characteristic zero these criteria are classical (Flenner, Watanabe); the points of this paper are the uniform characteristic-free treatment for one explicit resolution and the fact that the main statements have been formalised in Lean~4 with Mathlib. The formalisation is a draft: the proofs are accepted by the Lean kernel in local builds, but the human review of the formal statements is pending. The Lean development and this text were produced by AI agents under human direction; the paper documents precisely what was and what was not checked.
+\end{abstract}
+
+\maketitle
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+%======================================================================
+\section{Introduction}\label{sec:intro}
+%======================================================================
+
+\subsection{The problem}
+Let $k$ be a field and let $R=\bigoplus_{n\ge 0}R_n$ be a finitely generated graded $k$-algebra which is a domain, with $R_0=k$. Put $X=\Spec R$, let $\fm=R_+$ be the irrelevant ideal and $v=V(\fm)$ the \emph{vertex}. We assume throughout that $X\smallsetminus\{v\}$ is smooth over $k$ and call $(R,\fm)$ an \emph{isolated quasi-homogeneous singularity}. Examples are the affine cones over smooth projective varieties and the weighted homogeneous hypersurfaces $k[x_1,\dots,x_N]/(f)$ with an isolated singular point, such as the rational double points $x^2+y^3+z^5$.
+
+Two classical questions about such a singularity are: does it have a resolution, and what is the cohomology of $\cO$ and of the canonical sheaf on a resolution? Over a field of characteristic zero both have well-known answers. The weighted blow-up of the vertex has only cyclic quotient singularities, which are resolved torically \cite{kkms73}; for surfaces this is the description of Orlik--Wagreich \cite{orlikwagreich71} and Pinkham \cite{pinkham77}. The higher direct images of $\cO$ are computed by Flenner \cite{flenner81} and Watanabe \cite{watanabe81,watanabe83} in terms of the graded pieces of local cohomology in degrees $\ge 0$, which gives the criterion ``rational if and only if Cohen--Macaulay with negative $a$-invariant'', and the higher direct images of the canonical sheaf vanish by the theorem of Grauert and Riemenschneider \cite{gr70}.
+
+In characteristic $p>0$ several of these steps change. If $p$ divides a weight, the stabilisers $\mu_r$ of the $\bG_m$-action are non-reduced group schemes, the weighted blow-up is not a Deligne--Mumford stack, and its coarse space is not a quotient by a finite \'etale group. Grauert--Riemenschneider vanishing fails in general \cite{raynaud78,haconkovacs15}. Resolution of singularities is not known in general in dimension $\ge 4$.
+
+This paper treats the problem for isolated quasi-homogeneous singularities by a single elementary method that does not see the characteristic: everything is expressed in terms of rings graded by a free abelian group $M\cong\bZ^n$ (i.e.\ torus actions), homogeneous prime ideals, and \v{C}ech complexes of localisations. A $\bZ/r$-grading makes sense whether or not $p$ divides $r$, and at no point do we use points of $\mu_r$, invariants under a finite group, an Euler derivation, or a trace map.
+
+\subsection{Main results}
+\emph{Setting.} $k$ is a field of any characteristic; $R$ is a finitely generated $\bN$-graded $k$-algebra, a domain, with $R_0=k$ and $X\smallsetminus\{v\}$ smooth over $k$. Cohomology of a sheaf on a scheme is sheaf cohomology of abelian sheaves. For a graded $R$-module $M$ and homogeneous elements $f_1,\dots,f_q$ of positive degree with $\sqrt{(f_1,\dots,f_q)}=\fm$ we write $[H^p_\fm(M)]_n$ for the cohomology at position $p$ of the degree-$n$ strand of the augmented \v{C}ech complex $0\to M\to\bigoplus_i M_{f_i}\to\bigoplus_{i<j}M_{f_if_j}\to\cdots$ ($M$ in position $0$); see \S\ref{sec:setting}. All statements ``$[H^p_\fm(M)]_n=0$'' below are to be read as exactness of this complex, for every such family $f$.
+
+\begin{mainthm}[resolution]\label{thm:A}
+There are a scheme $X'$, smooth over $k$, and a proper birational morphism $\pi\colon X'\to X$ which is an isomorphism over $X\smallsetminus\{v\}$.
+\end{mainthm}
+
+\begin{mainthm}[structure sheaf]\label{thm:B}
+For the $X'$ constructed in the proof of Theorem~\ref{thm:A} \textup{(}for any of the choices made in the construction\textup{)} and every $i\ge 0$:
+\[
+H^{i+1}(X',\cO_{X'})=0\iff [H^{i+2}_{\fm}(R)]_n=0\ \text{ for all } n\ge 0 .
+\]
+\end{mainthm}
+
+\begin{mainthm}[top differential forms]\label{thm:C}
+Let $D\ge 0$ be an integer such that every element of $\bigwedge^{D+1}\Omega_{R/k}$ is killed by a power of every element of $\fm$ (for instance $D=\dim R$, when $X\smallsetminus\{v\}$ is smooth of relative dimension $D$). For the same $X'$ and every $i\ge 0$:
+\[
+H^{i+1}\bigl(X',\Lam{D}\Omega_{X'/k}\bigr)=0\iff \bigl[H^{i+2}_{\fm}\bigl(\OmR{D}\bigr)\bigr]_n=0\ \text{ for all } n> 0 .
+\]
+\end{mainthm}
+
+\begin{mainthm}[bridge]\label{thm:D}
+Let $D\in\bN$, $a\in\bZ$ and let $\rho\colon\bigwedge^{D}\Omega_{R/k}\to R$ be an $R$-linear map which raises degrees by $a$ and whose kernel and cokernel are killed by powers of each $f_j$ \textup{(}every element is killed by some power\textup{)}. Then for all $n\in\bZ$ and all $p\ge 2$:
+\[
+\bigl[H^{p}_{\fm}\bigl(\OmR{D}\bigr)\bigr]_n=0\iff [H^{p}_{\fm}(R)]_{n+a}=0 .
+\]
+Consequently, if $\bigwedge^{D+1}\Omega_{R/k}$ is as in Theorem~\ref{thm:C} and the conditions on $\rho$ hold with every homogeneous element of positive degree in place of the $f_j$, then there is $(X',\pi)$ as in Theorem~\ref{thm:A} for which Theorem~\ref{thm:B} holds and $H^{i+1}(X',\bigwedge^{D}\Omega_{X'/k})=0\iff[H^{i+2}_\fm(R)]_n=0$ for all $n>a$, for every $i\ge0$ \textup{(}Corollary~\ref{cor:gor}\textup{)}.
+\end{mainthm}
+
+\begin{maincor}[Cohen--Macaulay type]\label{cor:E}
+Let $D\ge 2$ and let $\rho$ be as in the second part of Theorem~\ref{thm:D} \textup{(}so $\bigwedge^{D+1}\Omega_{R/k}$ is killed by powers of the elements of $\fm$, and the conditions on $\rho$ hold for every homogeneous element of positive degree\textup{)}. Suppose that, for one family $f$ as above, $[H^p_\fm(R)]_n=0$ for $2\le p<D$ and all $n$; $[H^D_\fm(R)]_n=0$ for $n>a$; $[H^D_\fm(R)]_a\ne 0$; and $[H^p_\fm(R)]_n=0$ for $p>D$, $n\ge a$. Then there is $(X',\pi)$ as in Theorem~\ref{thm:A} with
+\[
+H^{i}\bigl(X',\Lam{D}\Omega_{X'/k}\bigr)=0\ \text{ for all } i>0,\qquad\text{and}\qquad \bigl(H^{i}(X',\cO_{X'})=0\ \text{ for all } i>0\bigr)\iff a<0 .
+\]
+\end{maincor}
+
+\begin{mainthm}[complete intersections]\label{thm:F}
+Let $R=k[x_1,\dots,x_N]/(f_1,\dots,f_c)$ with $\deg x_i=w_i>0$, $f_1,\dots,f_c$ a regular sequence of weighted homogeneous polynomials of degrees $d_j>0$, $N-c\ge 2$, and $R$ in the setting above. Then there is $(X',\pi)$ as in Theorem~\ref{thm:A} with
+\[
+H^{i}\bigl(X',\Lam{N-c}\Omega_{X'/k}\bigr)=0\ \text{ for all } i>0,
+\]
+\[
+\bigl(H^{i}(X',\cO_{X'})=0\ \text{ for all } i>0\bigr)\iff \sum_{j} d_j<\sum_i w_i .
+\]
+\end{mainthm}
+
+The precise hypotheses, which differ in small ways from these summaries (for instance, in Theorem~\ref{thm:F} for $c=1$ the formal statement \lean{HypersurfaceRationalBoth} also assumes $x_i\ne 0$ in $R$), are given in the body and in Appendix~\ref{app:table}. Table~\ref{tab:examples-intro} lists instances; all of them are formal statements with formal proofs, or (one entry, marked) direct instances of one (see \S\ref{sec:examples}).
+
+\begin{table}[ht]
+\centering
+\footnotesize
+\begin{tabular}{@{}p{4.9cm}p{2.9cm}p{2.9cm}p{2.9cm}@{}}
+\toprule
+singularity (weights) & hypothesis on $k$ & $H^i(X',\cO)$, $i>0$ & $H^i(X',\omega)$, $i>0$\\
+\midrule
+$xy=z^2$ \ $(a,b,c)$, $a+b=2c$ & none & all vanish & all vanish for $(1,3,2)$\\
+$x^2+y^3+z^5$ \ $(15,10,6)$, $d=30<31$ & none (incl.\ $\chr k=2,3,5$) & all vanish & all vanish\\
+$x^3+y^3+z^3$ \ $(1,1,1)$, $d=3=\sum w$ & $3\ne 0$ & not all vanish & all vanish\\
+$x^2+y^3+z^7$ \ $(21,14,6)$, $d=42>41$ & $2,3,7\ne0$ & not all vanish & all vanish$^{*}$\\
+$\sum_{i=1}^N x_i^{a}$ \ $(1,\dots,1)$, $N\ge 3$ & $a\ne 0$ in $k$ & all vanish $\iff a<N$ & all vanish\\
+\bottomrule
+\end{tabular}
+\caption[Instances of Theorem~\ref{thm:F} for hypersurfaces]{Instances of Theorem~\ref{thm:F} for hypersurfaces; $\omega=\bigwedge^{N-1}\Omega_{X'/k}$. Each row is about one resolution $X'$ whose existence is asserted. ${}^{*}$For both columns of this row on one $X'$, instantiate \lean{FermatAlmostBoth} with the grading provided by \lean{Brieskorn237NotRationalO}; the closed statement \lean{Brieskorn237NotRationalO} covers only the $\cO$ column.}\label{tab:examples-intro}
+\end{table}
+
+\subsection{What the statements do and do not say}\label{ssec:caveats}
+We want to be explicit about the scope.
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em]
+\item Theorems~\ref{thm:B}--\ref{thm:F} are statements about the cohomology groups $H^i(X',-)$ of \emph{the particular} $X'$ produced by the construction of \S\ref{sec:construction} (formally in two forms: for every $X'$ obtained by the construction, e.g.\ \lean{RouteCTheoremO}, and existentially, ``there exist $X'$ and $\pi$ such that \dots'', e.g.\ \lean{GeneralRationalBoth}). They are not statements that ``$R$ has rational singularities'' in a resolution-independent sense. Since $X$ is affine, $H^i(X',\mathcal F)$ is the module of global sections of $R^i\pi_*\mathcal F$ for quasi-coherent $\mathcal F$, but this identification, $\pi_*\cO_{X'}=\cO_X$ for normal $R$, and the independence of the resolution are \emph{not} part of what is proved or formalised here. Over a perfect field independence of the resolution, for both $\cO$ and $\omega$, is a theorem of Chatzistamatiou and R\"ulling \cite{cr11}; see \S\ref{ssec:known}.
+\item ``$[H^p_\fm(M)]_n=0$'' is exactness of an explicit \v{C}ech complex. Its comparison with local cohomology as a derived functor is standard for Noetherian rings \cite[\S5.1]{brodmannsharp} but is not formalised (in particular not with Mathlib's \lean{localCohomology}).
+\item Only vanishing is treated; no isomorphism $H^{i+1}(X',\cO)\cong[H^{i+2}_\fm(R)]_{\ge0}$ is formalised, and $H^0$ is not treated.
+\item The formalisation is a draft in the precise sense of \S\ref{sec:formal}. We write ``formalised; the proofs are accepted by the Lean kernel locally'' and never ``verified''.
+\end{enumerate}
+
+\subsection{Relation to known results}\label{ssec:known}
+
+\subsubsection*{Resolution} In characteristic zero Theorem~\ref{thm:A} is a very special case of Hironaka's theorem \cite{hironaka64}, and has the classical direct proof recalled above: weighted blow-up of the vertex followed by a toric resolution of cyclic quotient singularities \cite{kkms73}; for complex surfaces see \cite{orlikwagreich71,pinkham77}, where the exceptional divisor is described (a central curve $\Proj R$ and chains of rational curves). Toric resolution itself is characteristic-free \cite{kkms73}. In positive characteristic, resolution is known for surfaces \cite{lipman78} and threefolds \cite{cossartpiltant19}.
+
+For the singularities considered here, in every dimension and characteristic, the existence statement of Theorem~\ref{thm:A}, even in a stronger form, can be obtained from the literature. The stack-theoretic weighted blow-up of the vertex, $[(U\times\mathbb A^1)/\bG_m]$ with $U=X\smallsetminus\{v\}$, is smooth, and its stabilisers are the diagonalisable group schemes $\mu_r$, so it is a tame stack in the sense of \cite{aov08} with diagonalisable stabilisers. Abramovich, Temkin and W{\l}odarczyk point out \cite[\S1.5]{atw24} that Bergh's destackification \cite[Thm.~1.2]{bergh17}, or its generalisation \cite[Thm.~B]{berghrydh19}, replaces such a stack by a smooth scheme projective over the base, and that ``both destackification and this resolution process apply in arbitrary characteristics, as the stabilizer group-schemes involved are tame''; projectivity of the coarse map is \cite[Rem.~1.3]{berghrydh19}. (That the result is an isomorphism over $U$, where the stabilisers are trivial, is what one expects from the construction; we have not checked this detail against the sources.) Resolution by weighted blow-ups in characteristic zero is the theme of \cite{mcquillan20,atw24}. \emph{We do not claim novelty for the existence statement of Theorem~\ref{thm:A}.}
+
+The construction of \S\ref{sec:construction} is closely related to W{\l}odarczyk's cobordant blow-ups \cite{wlodarczyk22}. For a regular $X$ with coordinates $x_1,\dots,x_k$ and weights $w_i$, the full cobordant blow-up is $B=\Spec_X\cO_X[t^{-1},t^{w_1}x_1,\dots,t^{w_k}x_k]$ with its $\bG_m$-action, and the cobordant blow-up is $B_+=B\smallsetminus V(t^{w_1}x_1,\dots,t^{w_k}x_k)$ \cite[Def.~2.3.5]{wlodarczyk22}. For $X=\mathbb A^N$, weights $\deg x_i$, and $R=k[x_1,\dots,x_N]/I$ with $I$ weighted homogeneous, the strict transform of $\Spec R$ in $B$ is $\Spec R[s]$ ($s=t^{-1}$, $x_i\mapsto t^{w_i}x_i$), which is the starting ring of \S\ref{ssec:start}, and its part in $B_+$ is the good set of the starting stage; this identification is elementary and is ours. W{\l}odarczyk shows that in arbitrary characteristic a single cobordant blow-up resolves almost homogeneous singularities \cite[Thm.~4.2.2]{wlodarczyk22}, with Brieskorn-type equations as an example in positive characteristic \cite[Ex.~4.4.3]{wlodarczyk22}; the output is a regular space with a torus action whose geometric quotient has abelian quotient singularities, which are then resolved by toroidal methods or by destackification \cite{wlodarczyk22,berghrydh19}. The steps of \S\ref{ssec:step} do this last part by further explicit weighted Rees algebras of multigraded rings, so that $X'$ is the $\Proj$ of an explicitly presented finitely generated algebra, with an elementary proof of smoothness that covers $p\mid r$ and is simple enough to formalise. We could not find this particular construction in the literature, but we have not compared it in detail with \cite{wlodarczyk22}, with W{\l}odarczyk's Cox-ring approach to resolution, or with \cite{berghrydh19}.
+
+\subsubsection*{The structure sheaf} For a normal graded ring $R=\bigoplus_{n\ge0}H^0(Z,\cO_Z(nD))$ in Demazure's form \cite{demazure88} over a field of characteristic zero, Watanabe \cite[Thm.~3.3]{watanabe81} proves $R^p\Phi_*\cO_Y\cong\bigoplus_{n\ge 0}H^p(Z,\cO_Z(nD))$ for a resolution $\Phi\colon Y\to\Spec R$, and deduces that $R$ is a rational singularity if and only if $R$ is Cohen--Macaulay and $a(R)<0$, where $a(R)$ is the $a$-invariant of Goto and Watanabe \cite{gotowatanabe78}. (Section~3 of \cite{watanabe81} assumes characteristic zero ``since the definition of rational singularities is not founded yet in positive characteristics''.) The criterion is usually attributed to Flenner \cite{flenner81} and Watanabe \cite{watanabe83}; in the form quoted in \cite[Thm.~5.1]{kssw09}: a normal $\bN$-graded ring finitely generated over a field $R_0$ of characteristic zero has rational singularities if and only if it is Cohen--Macaulay, $a(R)<0$, and the punctured spectrum has rational singularities. We have not been able to read \cite{flenner81} and \cite{watanabe83} in the original; their content and hypotheses are given here as cited in \cite[Thm.~5.1]{kssw09}, and we rely on \cite{watanabe81,kssw09} for them. Theorem~\ref{thm:B} is the same formula $[H^{i+2}_\fm(R)]_{\ge 0}$ (for a section ring, $[H^{p+1}_\fm(R)]_n=H^{p}(Z,\cO_Z(nD))$ for $p\ge1$), in vanishing form, for one explicit resolution, in every characteristic. Given \cite{cr11}, over a perfect field it applies to every resolution. \emph{We do not claim that the criterion itself is new}; in positive characteristic we are not aware of a reference that states it for quasi-homogeneous isolated singularities with arbitrary weights.
+
+\subsubsection*{The canonical sheaf} In characteristic zero $R^i\pi_*\omega_{X'}=0$ for $i>0$ and every resolution \cite{gr70}. In characteristic $p$ this fails: Raynaud's surfaces \cite{raynaud78} violate Kodaira vanishing, and cones over varieties violating Kodaira-type vanishing give isolated graded singularities with $R^i\pi_*\omega\ne0$; an explicit statement is \cite[Example~3.11]{haconkovacs15} (the cone over a smooth sixfold of Lauritzen--Rao \cite{lauritzenrao97}), and \cite{bernasconikollar23} records that Grauert--Riemenschneider vanishing ``is known to fail for 3-folds in every positive characteristic, as shown by affine cones over smooth projective surfaces violating the Kodaira vanishing theorem''. For excellent surfaces it holds in every characteristic: \cite{bernasconikollar23} attributes this to \cite{lipman69}; see also \cite[\S2]{lipman78}, where $R^1f_*\omega_X=0$ is derived from the vanishing theorem (2.4) there. For ordinary cones, \cite[Prop.~4.7.2]{crwitt12} states that the higher direct images of $\omega$ vanish for the contraction of the zero section of all $V(L^{n})$ if and only if $H^i(Z,\omega_Z\otimes L^{n})=0$ for all $i,n\ge1$. Theorems~\ref{thm:C} and~\ref{thm:D} are a version of this for quasi-homogeneous singularities, and Corollary~\ref{cor:E} says that on $X'$ the vanishing of Grauert--Riemenschneider type holds in the Cohen--Macaulay, Gorenstein-type case in every characteristic. For ordinary cones this can be deduced from \cite{crwitt12} and Serre duality. Baudin, Kawakami and R\"osler observe that ``all known counterexamples fail to be Cohen--Macaulay'' and prove, for an excellent Noetherian normal scheme of klt type that is Cohen--Macaulay and any resolution $\pi$, that $R^1\pi_*\omega=0$, and full Grauert--Riemenschneider vanishing in dimension~$3$ \cite[Thm.~1.2, Cor.~1.4]{bkr25}; their hypothesis (klt type) is of a different nature from ours (a generator $\rho$ of top forms off the vertex). For quasi-homogeneous isolated singularities with arbitrary weights, in arbitrary dimension and characteristic, we are not aware of a reference, and we do not claim more than that. By Corollary~\ref{cor:E}, an example of failure on $X'$ for which a generator $\rho$ exists must violate one of the conditions of Corollary~\ref{cor:E}; we have not formalised any example of failure (see \S\ref{sec:limits}).
+
+\subsubsection*{Independence of the resolution} If $k$ is perfect and $X_1',X_2'$ are two resolutions of $X$ (integral, smooth over $k$, properly birational over $X$), then $R^i\pi_{1*}\cO\cong R^i\pi_{2*}\cO$ and $R^i\pi_{1*}\omega\cong R^i\pi_{2*}\omega$ for all $i$ \cite[Thm.~1]{cr11}. For excellent regular schemes and projective birational morphisms the vanishing of $R^if_*\cO$ is \cite{cr15} ($\cO$ only). Over a non-perfect field, with ``regular'' in place of ``smooth'', the comparison is stated as an open question in \cite{cr11}; so over non-perfect fields our statements about $X'$ are not known to transfer to other resolutions. (A preprint proposing a resolution-free theory of rational singularities in arbitrary characteristic \cite{kovacs17} has been withdrawn by its author; we do not use it.)
+
+\subsubsection*{$F$-singularities} The characteristic-$p$ analogue of rationality that is intrinsic to the ring is $F$-rationality, introduced by Fedder and Watanabe \cite{fw89} in terms of the tight closure of Hochster and Huneke \cite{hh90}: excellent $F$-rational local rings are pseudo-rational \cite{smith97}, and in characteristic zero rational singularities are of $F$-rational type \cite{hara98,ms97}. For graded rings, $F$-rationality implies $a(R)<0$; see \cite{singhwatanabe23}, where this is attributed to \cite{flenner81,watanabe83}. The condition of Theorem~\ref{thm:B} is weaker than $F$-rationality: $x^2+y^3+z^5$ in characteristic $2$, $3$, $5$ satisfies it (Table~\ref{tab:examples-intro}) and is a rational double point of type $E_8$ \cite{artin66,artin77}, but is not $F$-rational. Indeed, by Hara's classification \cite[Thm.~(1.1)]{hara98adv}, as quoted in \cite[Prop.~2.3]{tanaka15}, a two-dimensional rational singularity whose dual graph is star-shaped of type $(2,3,5)$, as for $E_8$, is $F$-regular only if $p\ne 2,3,5$; for a Gorenstein ring strong $F$-regularity and $F$-rationality are equivalent \cite[Rem.~1.2(2)]{harawatanabe02}. (Tanaka's tables \cite[Tables~3--5]{tanaka15}, computed by Fedder's criterion, also show that this form of $E_8$ is not $F$-pure in characteristics $2,3,5$. We have read Hara's theorem only as quoted there.)
+
+\subsubsection*{Formalised mathematics} The formalisation uses Lean~4 \cite{lean4} and Mathlib \cite{mathlib20}, in particular Mathlib's schemes \cite{schemeslean}, graded rings \cite{wieserzhang22}, the $\Proj$ construction \cite{zhangproj}, and sheaf cohomology defined through $\operatorname{Ext}$ in abelian categories of sheaves, which rests on the formalisation of derived categories \cite{riou25}. Schemes have also been formalised in Isabelle \cite{bordg22}. At the Mathlib commit pinned in \file{lean/lake-manifest.json} (\texttt{913696b2}, dated 5 December 2026), Mathlib defines sheaf cohomology, its long exact sequences and Mayer--Vietoris sequence, and the \v{C}ech complex of a presheaf (\file{Mathlib/CategoryTheory/Sites/SheafCohomology/Cech.lean}, definitions only), but it contains no vanishing theorem for the higher cohomology of quasi-coherent sheaves on affine schemes and no comparison between \v{C}ech and sheaf cohomology; we checked this by searching the Mathlib source at that commit. A pull request proving vanishing on affine schemes (\url{https://github.com/leanprover-community/mathlib4/pull/36345}) was open, not merged, on 11 December 2026. These results are developed here as far as needed (\S\ref{sec:O}). We found no formalisation of Serre's affine vanishing theorem in other proof assistants; our search was limited.
+
+\subsection{What is new}
+In summary, and conservatively:
+\begin{itemize}[leftmargin=2em]
+\item The criteria of Theorems~\ref{thm:B}, \ref{thm:F} in characteristic zero are classical. We do not claim novelty for them, nor for the existence of a resolution.
+\item The explicit construction of $X'$ as a scheme (\S\ref{sec:construction}), and the proofs of Theorems~\ref{thm:B}--\ref{thm:D} by \v{C}ech complexes of multigraded rings, uniform in the characteristic and avoiding duality, stacks and group actions, were worked out for this project. We could not locate them in the literature, but our search was limited and the underlying ideas (weighted blow-ups, deformation to the weighted normal cone, Cox rings) are standard.
+\item Corollary~\ref{cor:E} (Grauert--Riemenschneider-type vanishing for Cohen--Macaulay, Gorenstein-type quasi-homogeneous isolated singularities in every characteristic, on $X'$) may be new for weighted cones; see the caveat above.
+\item The formalisation in Lean, including the acceptance gate with non-vacuity witnesses (\S\ref{sec:formal}) and the independent tests (\S\ref{sec:tests}), is new.
+\end{itemize}
+
+\subsection{Organisation}
+\S\ref{sec:setting} fixes conventions. \S\ref{sec:construction} constructs $X'$. \S\ref{sec:O} and \S\ref{sec:omega} prove Theorems~\ref{thm:B} and~\ref{thm:C}. \S\ref{sec:bridge} proves Theorem~\ref{thm:D} and Corollary~\ref{cor:E}, \S\ref{sec:ci} treats complete intersections. \S\ref{sec:examples} and \S\ref{sec:tests} contain examples and tests, \S\ref{sec:formal} describes the formalisation and its status, \S\ref{sec:limits} lists limitations and open questions. Appendix~\ref{app:table} maps every statement to its Lean declaration. Proofs are given as ordinary mathematical arguments, reconstructed from the Lean development and the working notes that preceded it; where the text relies on the formal proof only, this is said. Pointers have the form \file{File.lean}: \lean{Declaration}; all files are in \file{lean/QHKernels/Spec/} of the repository and all declarations in the namespace \lean{QHKernels.Spec}.
+
+%======================================================================
+\section{Setting and conventions}\label{sec:setting}
+%======================================================================
+
+\subsection{Graded rings}
+All rings are commutative with $1$. For an abelian group $M$, an \emph{$M$-graded $k$-algebra} is a $k$-algebra $A=\bigoplus_{m\in M}A_m$ with $A_mA_{m'}\subseteq A_{m+m'}$ and $k\subseteq A_0$. An ideal is homogeneous if it is generated by homogeneous elements. For a homogeneous prime $P$ of $A$ let
+\[
+S_P=\{m\in M: A_m\not\subseteq P\},\qquad M_P=\text{the subgroup of $M$ generated by } S_P .
+\]
+$S_P$ is a submonoid of $M$. The index $[M:M_P]$ is called the \emph{order of the stabiliser} at $P$: if $M\cong\bZ^n$ and $T=\Spec k[M]$ is the torus acting on $\Spec A$, the stabiliser of a point with homogeneous core $P$ is the diagonalisable group scheme with character group $M/M_P$. This interpretation is never used in the proofs. (\file{RouteCFree.lean}: \lean{stabLattice}.)
+
+\subsection{The setting}\label{ssec:setting}
+\begin{definition}\label{def:setting}
+\leanref{\file{StatementM.lean}: \lean{QHSetting}, \lean{puncturedSpec}}
+Let $k$ be a field and $(R,(R_n)_{n\in\bN})$ an $\bN$-graded $k$-algebra. The \emph{punctured spectrum} is the open subscheme $U=\Spec R\smallsetminus V(R_+)$. The triple is in the \emph{quasi-homogeneous setting} if $R$ is of finite type over $k$, $R_0=k$, and $U\to\Spec k$ is smooth.
+\end{definition}
+In the theorems $R$ is moreover a domain. Nothing is assumed about normality, about the gcd of the degrees, or about divisibility of degrees by $\chr k$. The case $R=k$ is allowed (then $X'=X$). ``Smooth'' always means smooth over $k$ (Mathlib's \lean{AlgebraicGeometry.Smooth}); over a non-perfect field this is stronger than regular.
+
+\subsection{The augmented \v{C}ech complex and its graded strands}\label{ssec:cech}
+Let $R$ be a ring, $f=(f_j)_{j\in J}$ a family of elements indexed by a totally ordered set, $M$ an $R$-module. For a finite subset $\sigma\subseteq J$ put $f_\sigma=\prod_{j\in\sigma}f_j$. The \emph{augmented alternating \v{C}ech complex} $\Cp(f;M)$ has in position $p\ge0$ the module $\bigoplus_{|\sigma|=p}M_{f_\sigma}$ (so $M$ itself in position $0$), with the usual alternating differential. For finite $J$,
+\[
+H^p\bigl(\Cp(f;M)\bigr)=H^{p-1}\bigl(D(f),\widetilde M\bigr)\quad(p\ge 2),
+\]
+where $D(f)=\bigcup_jD(f_j)\subseteq\Spec R$, and positions $0,1$ are exact if and only if $M\to H^0(D(f),\widetilde M)$ is bijective. For Noetherian $R$, $H^p(\Cp(f;M))=H^p_{(f)}(M)$ is local cohomology \cite[\S5.1]{brodmannsharp}.
+
+If $M$ is $\bZ$-graded and $f_j$ is homogeneous of degree $e_j$, each $M_{f_\sigma}$ is graded and the differential preserves degrees. We write $\Cp(f;M)_n$ for the degree-$n$ strand.
+
+\begin{definition}\label{def:exact}
+\leanref{\file{CechRees.lean}: \lean{LocCechExactAt}, \lean{locCechPiece}}
+We say that \emph{$[H^p_f(M)]_n=0$} if $\Cp(f;M)_n$ is exact at position $p$: every cocycle of position $p$ whose components lie in the degree-$n$ parts is the differential of a cochain of position $p-1$ with components in the degree-$n$ parts (for $p=0$: is zero). When $f$ is a finite family of homogeneous elements of positive degree in an $\bN$-graded ring $R$ with $\fm\subseteq\sqrt{(f)}$ we also write $[H^p_\fm(M)]_n=0$.
+\end{definition}
+
+In the formal development the degree-$n$ part of $M_{f_\sigma}$ is \emph{defined} as the subgroup generated by the fractions $m/f_\sigma^{\,l}$ with $m\in M_{n+l\sum_{j\in\sigma}e_j}$, for an arbitrary family of subgroups $(M_i)_{i\in\bZ}$; an $\bN$-grading is extended by zero to negative degrees (\lean{natPieceInt}). The notation $[H^p_\fm(M)]_n=0$ is justified by the independence of the family up to radical, which is proved for the cases needed (\file{RationalO.lean}: \lean{LocCechRadicalIff}; \file{RationalOmega2.lean}: \lean{RayOmegaRadicalIff}), and every theorem below is stated for an arbitrary admissible family~$f$.
+
+\subsection{Differential forms}\label{ssec:forms}
+For a $k$-algebra $A$, $\Omega_{A/k}$ is the module of K\"ahler differentials and $\bigwedge^d\Omega_{A/k}$ its exterior power over $A$. If $A$ is $M$-graded, $\bigwedge^d\Omega_{A/k}$ is graded by
+\[
+\deg(a\,db_1\wedge\dots\wedge db_d)=\deg a+\textstyle\sum_j\deg b_j
+\]
+for homogeneous $a,b_j$ (\file{RationalOmega2.lean}: \lean{kaehlerTopPiece}, \lean{kaehlerTopPieceInt}).
+
+For a scheme $Y$ over $k$, $\Omega_{Y/k}$ denotes the sheafification of the presheaf $U\mapsto\Omega_{\Gamma(U,\cO_Y)/k}$, and $\bigwedge^d\mathcal M$ the sheafification of $U\mapsto\bigwedge^d_{\Gamma(U,\cO_Y)}\Gamma(U,\mathcal M)$; we put
+\[
+\omega^{(D)}_{Y}=\Lam{D}\Omega_{Y/k}
+\]
+(\file{lean/QHKernels/Omega/Defs.lean}: \lean{differentials}, \lean{modulesExteriorPower}, \lean{canonicalModule}). It is the canonical sheaf when $Y$ is smooth of relative dimension $D$; the definition makes sense in general. On an affine open $\Spec C$ its sections are $\bigwedge^D\Omega_{C/k}$ (\file{Omega.lean}: \lean{OmegaCanonicalAffineOpenSections}).
+
+\subsection{Cohomology}\label{ssec:coh}
+For an $\cO_Y$-module $\mathcal M$ on a scheme $Y$, ``$H^i(Y,\mathcal M)=0$'' means that Mathlib's sheaf cohomology group of the abelian sheaf underlying $\mathcal M$ vanishes: the group $\operatorname{Ext}^i(\bZ_Y,\mathcal M)$ in the category of abelian sheaves on the topological space $Y$, where $\bZ_Y$ is the free abelian sheaf on the open set $Y$ (\file{SchemeCoh.lean}: \lean{CohomologyVanishesOn}, which is \lean{Sheaf.H'} of Mathlib). This is the usual derived-functor cohomology of abelian sheaves. More generally, for an open $V\subseteq Y$, ``$H^i(V,\mathcal M)=0$'' refers to $\operatorname{Ext}^i(\bZ_V,\mathcal M)$ with $\bZ_V$ the free abelian sheaf on $V$; that this is the cohomology of $\mathcal M|_V$, and that it agrees with $\operatorname{Ext}$ in $\cO_Y$-modules, is not stated formally.
+
+\begin{definition}\label{def:dimD}
+For an $\bN$-graded $k$-algebra $R$ and $D\in\bN$, we say that \emph{$\bigwedge^{D+1}\Omega_{R/k}$ is supported at the vertex} if every element of $\bigwedge^{D+1}\Omega_{R/k}$ is killed by a power of every element of $R_+$ (\file{GeneralOmega.lean}: \lean{PuncturedTopTorsion}).
+\end{definition}
+If the punctured spectrum is smooth of relative dimension $D$ over $k$, this holds (\lean{PuncturedTopTorsionOfSmooth}); it is the only way in which ``$D=\dim R$'' enters the $\omega$ side.
+
+%======================================================================
+\section{The construction of the resolution}\label{sec:construction}
+%======================================================================
+
+We describe the construction, called ``route C'' in the repository, and sketch the proof of Theorem~\ref{thm:A}. The formal statement is \file{StatementM.lean}: \lean{StatementMSchemeIsoOffVertex}; birationality is Mathlib's \lean{Scheme.BirationalOver} and ``isomorphism over $U$'' is \lean{IsIso} of the restriction of $\pi$ to $U$.
+
+\subsection{Pairs and invariants}\label{ssec:inv}
+A \emph{stage} consists of: a free abelian group $M$ of finite rank; a finitely generated $M$-graded $k$-domain $A$ with fixed homogeneous generators $x_1,\dots,x_N$, $\deg x_i=d_i$; a ray $\chi\in M$, $\chi\ne0$; a set $G$ of homogeneous primes of $A$ (the \emph{good set}); a finite set $\Lambda$ of homomorphisms $\lambda\colon M\to\bZ$ with $\lambda(\chi)>0$ (\emph{certificates}); and an isomorphism $\theta\colon R\to A_0$. (\file{RouteCModel.lean}: \lean{RouteCStage}.) Let
+\[
+S(A,\chi)=\bigoplus_{j\ge0}A_{j\chi},\qquad U_\chi=\{P \text{ homogeneous prime}: A_{j\chi}\not\subseteq P\text{ for some }j>0\}.
+\]
+A stage is \emph{valid} if (\file{RouteCM5.lean}: \lean{RouteCInv}; \file{RouteCModel.lean}: \lean{RouteCCone}, \lean{RouteCStage.Valid}):
+\begin{itemize}[leftmargin=3em]
+\item[(I1)] for every $P\in G$ there is a homogeneous $h\notin P$ with $A_h$ smooth over $k$;
+\item[(I2)] $[M:M_P]<\infty$ for every $P\in G$;
+\item[(I3)] every homogeneous prime $P\notin G$ has a certificate: some $\lambda\in\Lambda$ with $\lambda(d_i)\le0$ for all $i$ with $x_i\notin P$;
+\item[(I4)] for every homogeneous $\rho\in R$ of positive degree, $\rho\neq 0$, and every $m\in M$, the ring $A_{\theta(\rho)}$ has a homogeneous unit of degree $m$;
+\item[(I6)] for $P\in G$ and $m\in M$ with $\lambda(m)\ge0$ for all $\lambda\in\Lambda$, there is $N\ge1$ with $A_{Nm}\not\subseteq P$.
+\end{itemize}
+The stage is \emph{free} if $M_P=M$ for all $P\in G$ (\lean{RouteCStage.Free}).
+
+\begin{lemma}\label{lem:GU}
+\leanref{\file{RouteCModel.lean}: \lean{RouteCStageGoodEq}}
+For a valid stage, $G=U_\chi$.
+\end{lemma}
+\begin{proof}
+$U_\chi\subseteq G$: if $P\in U_\chi\smallsetminus G$, take a certificate $\lambda$. The monoid $S_P$ is generated by the $d_i$ with $x_i\notin P$, so $\lambda\le0$ on $S_P$; but $j\chi\in S_P$ for some $j>0$ and $\lambda(\chi)>0$ (\lean{SemistableSubsetGood}). $G\subseteq U_\chi$: apply (I6) to $m=\chi$ (\lean{ConeGoodSubsetSemistable}).
+\end{proof}
+
+The invariant (I6) does not appear in the first version of the argument, which only gave $U_\chi\subseteq G$; equality is needed for the cohomological comparison of \S\ref{sec:O}. In the working notes it was obtained by an extra condition on the integer $L$ below; in the formal development it is replaced by (I6), which is preserved by a step without any condition on $L$ (\lean{StepCone}).
+
+\subsection{The start}\label{ssec:start}
+Assume $R\ne k$ and choose homogeneous generators $f_1,\dots,f_q$ of $R$ of positive degrees $e_i$. The starting stage is
+\[
+A=R[s],\quad M=\bZ,\quad \deg(as^{l})=\deg a-l,\quad\chi=1,\quad \Lambda=\{\mathrm{id}\},\quad\theta(a)=as^{\deg a},
+\]
+with $G$ the set of homogeneous primes not containing all $f_i$ (\lean{RouteCStage.IsStart}). Then $A_0=\bigoplus_dR_ds^d\cong R$ and $S(A,1)=\bigoplus_{j\ge0}\bigoplus_{d\ge j}R_ds^{d-j}$, so $\Proj S(A,1)$ is the (coarse) weighted blow-up $X_1$ of the vertex. Validity is elementary: (I1) because $A_{f_i}=R_{f_i}[s]$ and $R_{f_i}$ is smooth; (I2) because $e_i\in S_P$ when $f_i\notin P$; (I3) because a prime outside $G$ can only miss the generator $s$, of degree $-1$; (I4) because $s^{-m}$ is a unit of degree $m$ in $A_{f_is^{e_i}}$. (\file{RouteCM5.lean}: \lean{RouteCStart}; \file{RouteCModel.lean}: \lean{RouteCStageStart}.) The stage is free exactly when the $\bG_m$-action on $X\smallsetminus\{v\}$ is free; in general $X_1$ has quotient singularities by the group schemes $\mu_r$, $r=[\bZ:M_P]$.
+
+\subsection{The step}\label{ssec:step}
+Let a valid stage be given with $r_{\max}:=\max_{P\in G}[M:M_P]>1$. Choose $P_0\in G$ with $[M:M_{P_0}]=r_{\max}$, an integer $r>1$ and a surjection $\bar\omega\colon M\to\bZ/r$ vanishing on $M_{P_0}$. For $m\in M$ let $\omega(m)\in\{0,\dots,r-1\}$ be the representative of $\bar\omega(m)$, and $\omega(a)=\omega(\deg a)$ for $a$ homogeneous. Define the filtration
+\[
+I_n=\text{the $k$-span of all products $a_1\cdots a_l$ of homogeneous elements with $\textstyle\sum_j\omega(a_j)\ge n$},
+\]
+so $I_n=A$ for $n\le0$ and $I_1$ is the ideal generated by the homogeneous elements with $\bar\omega\ne0$ (the ideal of the fixed locus of $\mu_r\subseteq T$). Inside $A[t,t^{-1}]$ put
+\begin{align*}
+A'&=\bigoplus_{(m,n)\in M\times\bZ}(I_n)_m\,t^n, &\tau&=t^{-1},\\
+M''&=\{(m,n)\in M\times\bZ:\ n\equiv\omega(m)\bmod r\},\\
+A''&=\bigoplus_{(m,n)\in M''}(I_n)_m\,t^n, &\tau''&=t^{-r},\quad y_a=a\,t^{\omega(a)} .
+\end{align*}
+$A'$ is the \emph{weighted extended Rees algebra} of $A$ along the fixed locus (the deformation to the weighted normal cone), and $A''\subseteq A'$ is the subring of degrees in the index-$r$ sublattice $M''\cong\bZ^{\rk M+1}$. (\file{RouteCStep.lean}: \lean{stepLattice}, \lean{stepFiltration}, \lean{IsStep}, \lean{StepExists}; \file{RouteCRees.lean}: \lean{weightedReesAdjoin}.) The new stage is
+\[
+\bigl(A'',\ M'',\ x''=(y_{x_1},\dots,y_{x_N},\tau''),\ \chi''=(L\chi,r),\ G'',\ \Lambda''\bigr),
+\]
+where, writing $P=\{a:\ a^r\in P''\}$ for the homogeneous prime of $A$ below a homogeneous prime $P''$ of $A''$ (note $a^r=y_a^r\,\tau''^{\omega(a)}\in A''$),
+\begin{align*}
+G''&=\{P'':\ P\in G\ \text{and } y_{x_i}\notin P''\text{ for some $i$ with }\omega(x_i)\ne0\},\\
+\Lambda''&=\{(0,1)\}\cup\{(\lambda,0),(\lambda,-C_\lambda):\lambda\in\Lambda\},\qquad C_\lambda=\max(0,\max_i\lambda(d_i)),
+\end{align*}
+and $L$ is a positive multiple of $r$ with $L\lambda(\chi)>rC_\lambda$ for all $\lambda$. (\file{RouteCModel.lean}: \lean{RouteCStep}, \lean{RouteCStep.next}.) Geometrically, removing $V(y_a:\omega(a)\ne0)$ from $\Spec A'$ and dividing by $\bG_m$ is the stacky weighted blow-up of the fixed locus of $\mu_r$; passing from $A'$ to $A''$ removes the generic stabiliser $\mu_r$ along the exceptional divisor.
+
+\begin{proposition}[structure of $A''$]\label{prop:S1}
+\leanref{\file{RouteCStep.lean}: \lean{StepAdjoin}, \lean{StepGenerators}, \lean{StepFiniteType}, \lean{StepGradeZero}; \file{RouteCRees.lean}: \lean{WeightedReesDescent}}
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item $A''=k[\tau'',y_{x_1},\dots,y_{x_N}]$; in particular $A''$ is a finitely generated $M''$-graded domain.
+\item $A''_{(m,0)}=A_m$ if $\omega(m)=0$; in particular $A''_{(0,0)}=A_0\cong R$.
+\item $A'=\bigoplus_{c=0}^{r-1}\tau^cA''\cong A''[\tau]/(\tau^r-\tau'')$ is free of rank $r$ over $A''$.
+\item For homogeneous $h\in A$: $A''_{h^r}=(A_h)''$ and $A'_{h^r}=(A_h)'$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}[Sketch]
+All four follow from the observation that a product of homogeneous elements of total degree $m$ has $\sum_j\omega(a_j)\equiv\omega(m)\bmod r$, hence $(I_n)_m=(I_{n'})_m$ for $n'$ the least integer $\ge n$ congruent to $\omega(m)$.
+\end{proof}
+
+\begin{proposition}[one step]\label{prop:step}
+\leanref{\file{RouteCModel.lean}: \lean{RouteCStepValid}, \lean{RouteCStepExists}}
+The new stage is valid. Moreover, for $P''\in G''$:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item if $\tau''\in P''$ then $[M'':M''_{P''}]$ is strictly smaller than $[M:M_P]$; precisely $[M'':M''_{P''}]\le[M:M_P]\cdot\omega(a)/r$ for any homogeneous $a$ with $\omega(a)\ne0$, $y_a\notin P''$ \textup{(\file{RouteCStep.lean}: \lean{StepIndexDrop})};
+\item if $\tau''\notin P''$ then $M''_{P''}=(M_P\times\bZ)\cap M''$, of the same index as $M_P$ in $M$, and $\bar\omega(M_P)\ne0$ \textup{(\lean{StepOffCentre})}.
+\end{enumerate}
+Consequently the pair $\bigl(r_{\max},\ \#\{M_P:P\in G,\ [M:M_P]=r_{\max}\}\bigr)$ decreases strictly in the lexicographic order \textup{(\lean{StepMeasure}, \lean{StepTermination})}.
+\end{proposition}
+\begin{proof}[Sketch]
+(a) If $\tau''\in P''$ then every homogeneous $b$ with $\omega(b)\ne0$ lies in $P$ (as $b^r=y_b^r\tau''^{\omega(b)}$), so $M_P\subseteq\ker\bar\omega$, and $M''_{P''}$ contains $M_P\times\{0\}$ and the element $(\deg a,\omega(a))$. A count in $M''/(M_P\times 0)$, an extension of $\bZ$ by the finite group $\ker\bar\omega/M_P$ of order $[M:M_P]/r$, gives the bound; $\omega(a)\le r-1$. (b) If $\tau''$ is a unit at $P''$, then $bt^n\notin P''\iff b\notin P$. For the measure: lattices of maximal index survive only in case (b), injectively, and $M_{P_0}$ does not survive since $\bar\omega(M_{P_0})=0$. The invariants: (I3) by a case distinction on whether some $y_{x_i}$ with $\omega(x_i)\neq 0$ is outside $P''$ and whether $\tau''\in P''$, using the three kinds of new certificates (\lean{StepCertificates}); (I4) because $y_uy_{u^{-1}}\in\{1,t^r\}$ for a homogeneous unit $u$ and $t^r\tau''=1$ (\lean{StepUnits}); (I6) is \lean{StepCone}; (I1) is Proposition~\ref{prop:F1} below with Proposition~\ref{prop:S1}(4).
+\end{proof}
+
+The statement (a) above is quoted in the form of the working notes; the formal statement \lean{StepIndexDrop} is a divisibility statement, which is stronger.
+
+\subsection{Smoothness of the weighted Rees algebra}\label{ssec:F1}
+This is the step where positive characteristic could cause trouble, and it does not.
+
+\begin{proposition}\label{prop:F1}
+\leanref{\file{RouteCRees.lean}: \lean{WeightedReesSmooth}, \lean{WeightedReesEtaleOverMonomial}; \file{RouteCM5.lean}: \lean{StepAwaySmooth}}
+Let $r\ge1$ and let $A$ be a smooth $k$-algebra of finite type with a $\bZ/r$-grading. Then $A''$ is smooth over $k$. No hypothesis on $\chr k$. \textup{(}The proof shows that $A'$ is, locally on $\Spec A$, \'etale over a polynomial ring $k[Y_1,\dots,Y_N,\tau]$; only this local statement, \lean{WeightedReesEtaleOverMonomial}, is formalised, not smoothness of $A'$ over $k[\tau]$ as such.\textup{)}
+\end{proposition}
+\begin{proof}[Sketch]
+On $D(\tau)$, $A'_\tau=A[t,t^{-1}]$. A prime $\fq'$ of $A'$ containing $\tau$ lies over a prime $\fq\supseteq I:=I_1$ of $A$, and $A/\fq$ is concentrated in degree $0$. Fix such $\fq$.
+
+\emph{Homogeneous \'etale coordinates.} $\Omega_{A/k}$ is a graded projective module and $\Omega_{A/k}\otimes\kappa(\fq)$ is spanned by the $da$, $a$ homogeneous. Choose homogeneous $g_1,\dots,g_N$ whose differentials form a basis at $\fq$; after inverting a degree-$0$ element $h\notin\fq$ they form a basis of $\Omega_{A_h/k}$, so $k[X_1,\dots,X_N]\to A_h$, $X_i\mapsto g_i$, is \'etale and graded.
+
+\emph{The fixed locus is smooth.} $A/I=A_0/I_0$ with $I_0=\sum_{c\ne0}A_cA_{-c}$, and an infinitesimal lifting $A\to C$ of $A/I\to C/N$ ($N^2=0$), restricted to $A_0$, kills $I_0$ because it maps each $A_c$, $c\ne 0$, into $N$. (This is the only use of ``linear reductivity'' of $\mu_r$, in the form: projection to degree $0$ is compatible with products of opposite degrees.)
+
+\emph{Linearisation.} From the split conormal sequence of $A\to A/I$ and the fact that $(I/I^2)_0=0$ one gets, after shrinking $h$, $IA_h=(g_i:\omega(g_i)\ne0)$.
+
+\emph{Comparison with the monomial model.} For $k[X]$ with $\deg X_i=\deg g_i$ one has $k[X]'=k[Y_1,\dots,Y_N,\tau]$, $Y_i=X_it^{\omega_i}$, a polynomial ring. By induction on $c\in\{1,\dots,r-1\}$, using the linearisation, every homogeneous element of degree $c$ of $A_h$ lies in $I^X_cA_h$; hence $I_n(A_h)=I_n^XA_h$ and, by flatness, $(A_h)'\cong A_h\otimes_{k[X]}k[Y,\tau]$, which is \'etale over $k[Y,\tau]$.
+
+Finally $A'$ is free over $A''$ (Proposition~\ref{prop:S1}(3)), so regularity of $A'\otimes\bar k$ descends to $A''\otimes\bar k$ \cite[Thm.~23.7]{matsumura89}; the extension $A''\subseteq A'$ need not be \'etale.
+\end{proof}
+
+For instance, for $A=k[x]$, $r=2$, $\deg x=1$ and $\chr k=2$, the group scheme $\mu_2$ is a non-reduced point, but $A'=k[xt,t^{-1}]$ and $A''=k[xt,t^{-2}]$ are polynomial rings, as in every other characteristic.
+
+\subsection{The end}\label{ssec:end}
+By Proposition~\ref{prop:step}, finitely many steps lead from the starting stage to a valid free stage $(A,M,\chi,G,\Lambda)$ (\file{RouteCModel.lean}: \lean{RouteCReachFinal}, \lean{RouteCNamedLoop}; \file{RouteCM5.lean}: \lean{RouteCLoop}). Put
+\[
+S=S(A,\chi)=\bigoplus_{j\ge0}A_{j\chi},\qquad X'=\Proj S,\qquad \pi\colon X'\to\Spec S_0=\Spec A_0\cong\Spec R .
+\]
+In the formal development $S$ is characterised, not constructed, as a ``ray subring'' (\file{RouteCRay.lean}: \lean{IsRaySubring}; \file{ProjCoh.lean}: \lean{rayProjMap}, \lean{RayModelExists}).
+
+\begin{theorem}\label{thm:end}
+\leanref{\file{ProjCoh.lean}: \lean{RouteCFinalNamedIsoOffVertex}; \file{RouteCM5.lean}: \lean{RouteCEnd}}
+For a valid free stage and $R\ne k$: $X'$ is smooth over $k$, and $\pi$ is proper, birational, and an isomorphism over $X\smallsetminus\{v\}$.
+\end{theorem}
+\begin{proof}[Sketch]
+\emph{Proper.} $S$ is a finitely generated $k$-algebra by Gordan's lemma (\file{RouteCRay.lean}: \lean{RaySubringFiniteType}), so $\Proj S\to\Spec S_0$ is proper; $S$ need not be generated in degree $1$ (\file{ProjProper.lean}).
+
+\emph{Smooth.} Let $F\in A_{j\chi}$, $j>0$, $F\neq 0$. Every homogeneous prime of $A$ not containing $F$ is in $U_\chi=G$. Passing to homogeneous cores of arbitrary primes (this uses that $M$ is torsion-free), (I1) shows that $A_F$ is smooth. All homogeneous primes of $A_F$ have finite index, so their monoids $S_P$ are groups (\file{RouteCFree.lean}: \lean{StabMonoidIsGroup}); by freeness $S_P=M$. Hence locally on $\Spec (A_F)_0$ there are homogeneous units in all degrees, $A_{Fh}\cong (A_F)_{0,h}\otimes_kk[M]$, and $(A_F)_0=S_{(F)}$ is smooth, being a retract of a smooth algebra (\lean{FreeQuotientSmooth}; \file{RouteCUnits.lean}; \file{RouteCM2.lean}: \lean{RayChartSmoothOfFree}, \lean{RouteCProjSmoothOfAwayRadicalCover}).
+
+\emph{Isomorphism off the vertex, birational.} For homogeneous $\rho\in R$ of positive degree, (I4) gives a unit $u$ of degree $\chi$ in $A_{\theta(\rho)}$, so $S_{\theta(\rho)}=R_\rho[u]$ is a polynomial ring in one variable and $\Proj R_\rho[u]\to\Spec R_\rho$ is an isomorphism (\file{RouteCM2.lean}: \lean{ProjIsoOverUnitLocus}). $X'$ is integral since $S$ is a domain with $S_+\ne0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+For $R=k$ take $X'=X$. Otherwise combine \S\ref{ssec:start}, Proposition~\ref{prop:step} and Theorem~\ref{thm:end}. The formal proof is \lean{QHKernels.RouteC.statementMSchemeIsoOffVertex}.
+\end{proof}
+
+\begin{remark}
+(1) $X'$ is the good quotient $U_\chi/\!/T$ of the semistable locus of $\Spec A$ by the torus $T=\Spec k[M]$, and for a free stage $U_\chi\to X'$ is a Zariski-locally trivial $T$-torsor. Properness comes from $\Proj$, smoothness from $U_\chi\subseteq G$; no separate argument about quotients is needed. (2) The construction involves choices ($P_0$, $\bar\omega$, $L$, generators). Independence of choices, functoriality, minimality, and a description of the exceptional locus are not claimed. Projectivity of $\pi$ holds by construction on paper ($X'=\Proj$ of a finitely generated $R$-algebra) but is not part of the formal statement. (3) Example: $R=k[x,y]$ with weights $(1,2)$. The start is $k[x,y,s]$ with degrees $1,2,-1$; the point $x=s=0$ has stabiliser $\mu_2$. One step with $r=2$ gives $A''=k[X,y,S,\tau'']$, $X=xt$, $S=st$, $\tau''=t^{-2}$, a free stage, and $X'$ is the smooth toric surface with rays $(1,0),(1,1),(1,2),(0,1)$. In characteristic $2$ nothing changes.
+\end{remark}
+
+%======================================================================
+\section{The structure sheaf}\label{sec:O}
+%======================================================================
+
+Throughout, $f=(f_j)_{j\in J}$ is a finite family of homogeneous elements of $R$ of positive degrees with $\fm\subseteq\sqrt{(f)}$.
+
+\begin{theorem}\label{thm:O}
+\leanref{\file{RationalO.lean}: \lean{RouteCTheoremO}}
+Let $(R,(R_n))$ be an $\bN$-graded $k$-algebra with a non-zero homogeneous element of positive degree. Let $s$ be a starting stage which is valid, $t$ any stage reached from $s$ by finitely many steps, $S$ a ray subring of $t$ and $X'=\Proj S$. Then for every $i\ge0$,
+\[
+H^{i+1}(X',\cO_{X'})=0\iff [H^{i+2}_f(R)]_n=0\ \text{ for all } n\ge0 .
+\]
+\end{theorem}
+
+The stage $t$ need not be free: the theorem holds for the weighted blow-up $X_1$ ($t=s$), for every intermediate stage, and for the resolution. Theorem~\ref{thm:B} is the case of a free stage, in the existential form \file{GeneralOmega.lean}: \lean{GeneralRationalO}, in which the same $X'$ works for all families $f$ and all $i$, and which includes $R=k$. The proof is a chain of four equivalences.
+
+\subsection{Cohomology of a scheme by a \v{C}ech complex}\label{ssec:scheme-cech}
+Mathlib provides sheaf cohomology as an $\operatorname{Ext}$ group but, at the commit used, neither affine vanishing nor a \v{C}ech comparison. The following are proved in the development (\file{SchemeCoh.lean}).
+
+\begin{proposition}\label{prop:schemecoh}
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item \textup{(\lean{AffineVanishingOfSectionsExtend}, \lean{AffineVanishingStructure}, \lean{AffineVanishing})} Let $Y$ be a scheme and $\mathcal M$ an $\cO_Y$-module such that on every affine open $W$ and $g\in\Gamma(W,\cO)$ every section over $D(g)$ extends to $W$ after multiplication by a power of $g$. Then $H^i(V,\mathcal M)=0$ for $V$ affine open, $i>0$. This applies to $\cO_Y$ and to quasi-coherent modules. No Noetherian or separatedness hypothesis.
+\item \textup{(\lean{CechVanishingIff}, \lean{CechVanishingIffStructure})} Let $(V_j)$ be a finite open cover of $Y$ such that $\mathcal M$ has no higher cohomology on all finite intersections. Then for every $n$, the \v{C}ech cohomology group $\check H^{n+1}((V_j),\mathcal M)$ of the full \textup{(}unordered\textup{)} \v{C}ech complex vanishes if and only if $H^{n+1}(Y,\mathcal M)=0$.
+\end{enumerate}
+\end{proposition}
+The paper relies on the formal proofs for this proposition; mathematically it is the classical argument (the localisation \v{C}ech complex of a module for a family generating the unit ideal is exact, \lean{LocalizationCechExact}; effaceability; Leray's theorem in vanishing form, by induction on $n$ with the long exact sequence). Only the equivalence of vanishing is stated, not an isomorphism $\check H^n\cong H^n$.
+
+\begin{proposition}\label{prop:proj}
+\leanref{\file{ProjCoh.lean}: \lean{ProjCohVanishingIffAway}; \file{ProjCohAlg.lean}: \lean{RayCechIffMultigraded}}
+Let $A$ be an $M$-graded ring, $\chi\in M$, $S=\bigoplus_{j\ge 0}A_{j\chi}$ and $F_1,\dots,F_l\in S_+$ homogeneous with $S_+\subseteq\sqrt{(F)}$. Then $H^{n+1}(\Proj S,\cO)=0$ if and only if $[H^{n+2}_F(A)]_{0}=0$, the subscript denoting the part of $M$-degree~$0$.
+\end{proposition}
+\begin{proof}
+Apply Proposition~\ref{prop:schemecoh} to the cover $D_+(F_j)$; the sections on $D_+(F_\sigma)$ are $S_{(F_\sigma)}=(A_{F_\sigma})_0$.
+\end{proof}
+
+\subsection{The start}
+\begin{proposition}\label{prop:startO}
+\leanref{\file{RationalO.lean}: \lean{ReesStartCechDegreeZeroFinite}}
+For $B=R[s]$ graded as in \S\ref{ssec:start} and every $p$: $[H^p_f(B)]_0=0$ if and only if $[H^p_f(R)]_n=0$ for all $n\ge 0$.
+\end{proposition}
+\begin{proof}
+$\Cp(f;R[s])=\Cp(f;R)\otimes_kk[s]$, and $\xi s^l$ with $\xi$ of degree $n$ has degree $n-l$; so the degree-$0$ strand is $\bigoplus_{l\ge0}\Cp(f;R)_l\,s^l$.
+\end{proof}
+This is where ``$n\ge0$'' comes from: the variable $s$ of degree $-1$ has only non-negative powers. For an infinite family the statement is false; a counterexample is recorded in the header of \file{RationalO.lean}, and the original statement \lean{ReesStartCechDegreeZero} (\file{ProjCohAlg.lean}), without finiteness, is deliberately left without a proof.
+
+\subsection{Key lemma: a weighted blow-up does not change the cohomology of $\cO$}
+
+\begin{lemma}[Lemma K]\label{lem:K}
+\leanref{\file{CechRees.lean}: \lean{ReesCechDegreeZero}, \lean{ReesCechLocalModel}, \lean{KMonoExact}, \lean{ReesCechExactOfLocal}}
+Let $r\ge2$, $A$ a smooth $\bZ/r$-graded $k$-domain of finite type with $I=I_1\ne0$, $a_1,\dots,a_b$ homogeneous generators of $I$ of non-zero degrees and $y_j=a_jt^{\omega(a_j)}\in A'$. Then the strand of $t$-degree $0$ of $\Cp(y;A')$ is exact at every position. Equivalently $A\to\Cech^\bullet(y;A')_{0}$ is a quasi-isomorphism.
+\end{lemma}
+In geometric terms: for the weighted blow-up $g\colon\Proj\bigoplus_{n\ge0}I_n\to\Spec A$ of the fixed locus of $\mu_r$ one has $Rg_*\cO=\cO$, including when $p\mid r$.
+\begin{proof}[Sketch]
+The cohomology of the strand is a module over $A=(A')_0$, and it suffices to show that it vanishes after inverting a suitable degree-$0$ element $u\notin\fq$ for each prime $\fq$ of $A$ (\lean{ReesCechExactOfLocal}). If $\fq\not\supseteq I$, some $y_a$ becomes a unit and the complex is exact. If $\fq\supseteq I$, use the local model of Proposition~\ref{prop:F1}: $A'_h=A_h\otimes_{k[X]}k[Y,\tau]$ is flat over $k[Y,\tau]$ and $(y)A'_h=(Y_i:\omega_i\ne0)$. For the polynomial ring $Q[Y_1,\dots,Y_c]$, $Q=k[Y_{c+1},\dots,Y_N,\tau]$, the cohomology of $\Cp(Y_1,\dots,Y_c;-)$ is concentrated in position $c$ and spanned by $q\,Y^{-\beta}$, $\beta\ge1$, of $t$-degree $\le-\sum_{i\le c}\omega_i<0$ ($\tau$ has $t$-degree $-1$, the other variables of $Q$ degree $0$). Hence all strands of $t$-degree $n>-\sum\omega_i$ are exact (\lean{KMonoExact}; sharpness: \lean{PolyCechTopNotExact}), in particular $n=0$.
+\end{proof}
+
+\subsection{The step and the end of the proof}
+\begin{proposition}\label{prop:stepO}
+\leanref{\file{RationalO.lean}: \lean{RouteCStepCechIff}, \lean{RouteCReachCechIff}}
+For one step $A\leadsto A''$ of a valid stage, finite families $F$, $F''$ of homogeneous elements on the rays $\chi$, $\chi''$ generating $S(A,\chi)_+A$, resp.\ $S(A'',\chi'')_+A''$, up to radical, and every $p$:
+\[
+[H^p_{F}(A)]_0=0\iff[H^p_{F''}(A'')]_{(0,0)}=0 .
+\]
+\end{proposition}
+\begin{proof}[Sketch]
+By Lemma~\ref{lem:GU} both sides compute the cohomology on the good sets $\mathcal G=D(S_+A)$ and $\mathcal G''$, and by independence of generators up to radical (\lean{LocCechRadicalIff}) we may use any homogeneous families cutting out these open sets. Choose homogeneous $h_\alpha$ with $\omega(h_\alpha)=0$, $A_{h_\alpha}$ smooth and $\bigcup D(h_\alpha)=\mathcal G$; then $\mathcal G''=\bigcup D(h_\alpha y_\beta)$, $y_\beta$ running over the $y_{x_i}$ with $\omega(x_i)\ne0$. Since $A'=\bigoplus_{c<r}\tau^cA''$ and $(m,c)\in M''$ with $\omega(m)=0$ forces $c=0$, the strands of degree $(m,0)$ of $\Cech^\bullet(hy;A'')$ and $\Cech^\bullet(hy;A')$ coincide. The complex for the products $h_\alpha y_\beta$ is the total complex of the double complex $\Cech^p(h;\Cech^q(y;A'))$, and Lemma~\ref{lem:K} applied to each $A_{h_\sigma}$, with $(A_{h_\sigma})'=A'_{h_\sigma}$, shows that $\Cech^\bullet(h;A)\to\operatorname{Tot}$ is a quasi-isomorphism in $t$-degree $0$, compatibly with the $M$-grading. The hypothesis $I\neq 0$ of Lemma~\ref{lem:K} follows from (I4).
+\end{proof}
+The paper argument uses a double complex and a quasi-isomorphism; the formal proof establishes the equivalence of exactness position by position (in ``ambient'' form, \file{CechGeneral.lean}) and we rely on it for the details. The formal statement requires the set of validity to contain a non-zero element.
+
+\begin{proof}[Proof of Theorem~\ref{thm:O}]
+Proposition~\ref{prop:proj} for the stage $t$; Proposition~\ref{prop:stepO} along the chain from $s$ to $t$; the starting stage has the $f_j$ as ray generators (the ideal $S_+B$ and $(f)B$ have the same radical); Proposition~\ref{prop:startO}.
+\end{proof}
+
+\begin{remark}\label{rem:iso}
+The working notes obtain more: $H^i(X',\cO_{X'})\cong[H^i(X\smallsetminus v,\cO_X)]_{\ge0}$ as $R$-modules for all $i\ge0$, hence $R^i\pi_*\cO_{X'}\cong[H^{i+1}_\fm(R)]_{\ge 0}$ for $i\ge 1$ and $\pi_*\cO_{X'}=\widetilde{\bar R}$, the normalisation. This agrees with \cite[Thm.~3.3]{watanabe81}. Only the vanishing form is formalised. In particular, for a normal Cohen--Macaulay $R$ of dimension $D\geq 2$ with $a$-invariant $a(R)=\max\{n:[H^D_\fm(R)]_n\ne0\}$, Theorem~\ref{thm:B} gives: $H^i(X',\cO)=0$ for all $i>0$ if and only if $a(R)<0$.
+\end{remark}
+
+%======================================================================
+\section{Top differential forms}\label{sec:omega}
+%======================================================================
+
+\begin{theorem}\label{thm:omega}
+\leanref{\file{GeneralOmega.lean}: \lean{RouteCTheoremOmega}}
+In the situation of Theorem~\ref{thm:O} let moreover $t$ be free, let $\pi\colon X'=\Proj S\to\Spec R$ be the structure morphism, and let $D\in\bN$ be such that every element of $\bigwedge^{D+1}\Omega_{R/k}$ is killed by a power of each $f_j$. Then for every $i\ge0$,
+\[
+H^{i+1}\bigl(X',\Lam{D}\Omega_{X'/k}\bigr)=0\iff\bigl[H^{i+2}_f\bigl(\OmR{D}\bigr)\bigr]_n=0\ \text{ for all }n>0 .
+\]
+\end{theorem}
+Theorem~\ref{thm:C} is the existential form \file{GeneralOmega.lean}: \lean{GeneralRationalOmega}, and \lean{GeneralRationalBoth} asserts Theorems~\ref{thm:B} and~\ref{thm:C} for one and the same $(X',\pi)$, for all families $f$ and all $i$. Unlike Theorem~\ref{thm:O}, freeness of the final stage is used (in Proposition~\ref{prop:omega-end}). The proof follows the same chain with $\bigwedge^{d}\Omega_{A/k}$, $d=D+\rk M$, in place of $A$ at each stage. No duality theory is used.
+
+\begin{proposition}[end]\label{prop:omega-end}
+\leanref{\file{RationalOmega2.lean}: \lean{RayProjOmegaCechIff}; \file{RationalOmega.lean}: \lean{OmegaCanonicalCechVanishingIff}}
+For a valid free stage $(A,M,\chi)$ with $\rk M=e$, such that $\bigwedge^{D+e+1}\Omega_{A/k}$ is torsion with respect to the ray generators: $H^{i+1}(X',\bigwedge^D\Omega_{X'/k})=0$ if and only if $[H^{i+2}_F(\bigwedge^{D+e}\Omega_{A/k})]_0=0$.
+\end{proposition}
+\begin{proof}[Sketch]
+$\bigwedge^D\Omega_{X'/k}$ satisfies the extension property of Proposition~\ref{prop:schemecoh}(1), so its cohomology is computed by the cover $D_+(F_j)$ with sections $\bigwedge^D\Omega_{C/k}$ on $\Spec C$. Locally $A_{Fh}\cong C[u_1^{\pm1},\dots,u_e^{\pm1}]$ with $u_j$ homogeneous units whose degrees form a basis of $M$, and
+\[
+\Lam{D}\Omega_{C/k}\ \xrightarrow{\ \sim\ }\ \bigl(\Lam{D+e}\Omega_{C[M]/k}\bigr)_0,\qquad\eta\mapsto\eta\wedge\frac{du_1}{u_1}\wedge\dots\wedge\frac{du_e}{u_e},
+\]
+because $\bigwedge^{D+1}\Omega_{C/k}=0$. The same vanishing shows independence of the choice of the units (replacing $u_j$ by $cu_j$ changes $du_j/u_j$ by $dc/c$), so the local isomorphisms glue; they depend on the order of a basis of $M$ (an orientation). As noted in the development, smoothness is not needed here, only the torsion hypothesis.
+\end{proof}
+
+\begin{proposition}[start]\label{prop:omega-start}
+\leanref{\file{RationalOmega2.lean}: \lean{ReesStartOmegaCech}}
+If $\bigwedge^{D+1}\Omega_{R/k}$ is $f$-power torsion, then for every $p\geq 2$: $[H^p_f(\bigwedge^{D+1}\Omega_{R[s]/k})]_0=0$ if and only if $[H^p_f(\bigwedge^D\Omega_{R/k})]_n=0$ for all $n>0$.
+\end{proposition}
+\begin{proof}
+$\Omega_{R_g[s]}=\Omega_{R_g}[s]\oplus R_g[s]\,ds$, so on $D(g)$, $g=f_\sigma$, $\bigwedge^{D+1}\Omega_{R_g[s]}=\bigwedge^D\Omega_{R_g}[s]\wedge ds$. As $ds$ has degree $-1$, the element $\xi s^l\,ds$ has degree $\deg\xi-l-1$, and the degree-$0$ strand is $\bigoplus_{l\ge0}(\cdot)_{l+1}$.
+\end{proof}
+This is where ``$n>0$'' comes from: one more factor of degree $-1$ than for $\cO$. The formal statement also asserts that $\bigwedge^{D+2}\Omega_{R[s]/k}$ is again $f$-power torsion, so that the hypothesis propagates.
+
+\begin{lemma}[Lemma K-$\omega$]\label{lem:Komega}
+\leanref{\file{RationalOmega3Step.lean}: \lean{ReesOmegaCechDegreeZero}, \lean{ReesOmegaPsiDegreeZero}, \lean{ReesOmegaCechLocalModel}, \lean{ReesRootTopForm}}
+In the situation of Lemma~\ref{lem:K} let $d\in\bN$ with $\bigwedge^{d+1}\Omega_{A/k}=0$ \textup{(}e.g.\ $d=\dim A$\textup{)}.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item The map $\psi\colon\bigwedge^d\Omega_{A/k}\to\bigwedge^{d+1}\Omega_{A[t,t^{-1}]/k}$, $\eta\mapsto\eta\wedge d\tau/\tau$, identifies $\bigwedge^d\Omega_{A/k}$ with $H^0(D(y),\bigwedge^{d+1}\Omega_{A'})_{0}$, and $H^i(D(y),\bigwedge^{d+1}\Omega_{A'})_{0}=0$ for $i\ge1$ ($t$-degree $0$).
+\item There is an injective additive map $\Psi\colon\bigwedge^{d+1}\Omega_{A''/k}\to\bigwedge^{d+1}\Omega_{A'/k}$, semilinear over $A''\subseteq A'$, with $\Psi(db_1\wedge\dots\wedge db_d\wedge d\tau'')=\tau^{r-1}\,db_1\wedge\dots\wedge db_d\wedge d\tau$, preserving degrees in $\bZ/r\times\bZ$ and mapping onto the parts of degree $(c,n)$ with $n\equiv c\bmod r$. \textup{(}The multigraded version for the localisations $A_h$ of a stage, compatible with further localisation, which is what Proposition~\ref{prop:omega-step} uses, is not a separate formal statement; it is part of the formal proof of that proposition.\textup{)}
+\end{enumerate}
+\end{lemma}
+\begin{proof}[Sketch]
+(1) In the local model, $\bigwedge^{d+1}\Omega_{A'_h}=A'_h\,\theta$ with $\theta=dY_1\wedge\dots\wedge dY_N\wedge d\tau$ of $t$-degree $\delta=\sum\omega_i-1$, and from $X_i=Y_i\tau^{\omega_i}$,
+\[
+dX_1\wedge\dots\wedge dX_N\wedge d\tau=\tau^{\sum\omega_i}\,\theta ,\qquad\text{i.e.}\qquad\psi(dX_1\wedge\dots\wedge dX_N)=\tau^{\delta}\theta ,
+\]
+an identity over $\bZ$ which holds also when $p\mid\omega_i$. Thus the $t$-degree $0$ strand for $\bigwedge^{d+1}\Omega_{A'_h}$ is the strand of $t$-degree $-\delta>-\sum\omega_i$ for $A'_h$, which is exact by the local form of Lemma~\ref{lem:K}, with $H^0=A_h\tau^\delta\theta=\psi(\bigwedge^d\Omega_{A_h})$. This is the formula $K=g^*K+(\sum\omega_i-1)E$ for a weighted blow-up, in graded form. (2) When $p\mid r$ the pull-back of top forms along $\Spec A'\to\Spec A''$ is zero ($d\tau''=r\tau^{r-1}d\tau$), so pull-back cannot be used. Instead $A'_h$ is smooth over $k[\tau]$, $A''_h$ is smooth over $k[\tau'']$ by descent, $\bigwedge^{d+1}\Omega_{C/k}=\bigwedge^d\Omega_{C/k[\tau'']}\wedge d\tau''$ and relative forms commute with the base change $k[\tau'']\to k[\tau]$; the map ``replace $d\tau''$ by $\tau^{r-1}d\tau$'' is the required isomorphism. In characteristic $0$ it is $1/r$ times the pull-back.
+\end{proof}
+
+\begin{proposition}[step]\label{prop:omega-step}
+\leanref{\file{RationalOmega2.lean}: \lean{RouteCStepOmegaCechIff}, \lean{RouteCReachOmegaCechIff}}
+For one step of a stage that is valid for a set containing a non-zero element, with $\bigwedge^{d+1}\Omega_{A/k}$ torsion with respect to the ray generators, and every $p\ge 2$: $[H^p_F(\bigwedge^d\Omega_{A/k})]_0=0\iff[H^p_{F''}(\bigwedge^{d+1}\Omega_{A''/k})]_{(0,0)}=0$; moreover $\bigwedge^{d+2}\Omega_{A''/k}$ is torsion with respect to $F''$.
+\end{proposition}
+The proof has the shape of that of Proposition~\ref{prop:stepO}, with Lemma~\ref{lem:Komega} in place of Lemma~\ref{lem:K}. Two findings of the formalisation are worth recording: the ``ambient subgroup'' method used for $\cO$ (all localisations inside the fraction field) is not available for $\bigwedge^d\Omega$, which has torsion, so the radical-independence had to be redone for localised modules; and a statement of the working notes about $\psi$ needed a supplementary divisibility lemma. For this proposition and for Proposition~\ref{prop:omega-end} the paper relies on the formal proofs for the details; the sketches above are faithful to the working notes (\file{docs/notes-ja/}, in Japanese, unrefereed) and to the structure of the Lean files.
+
+\begin{proof}[Proof of Theorem~\ref{thm:omega}]
+Propositions~\ref{prop:omega-end}, \ref{prop:omega-step} (along the chain; the rank of $M$ grows by one at each step, \lean{RouteCReachInRank}) and~\ref{prop:omega-start}.
+\end{proof}
+
+\begin{remark}
+In the notation of Remark~\ref{rem:iso} the notes give $H^i(X',\omega_{X'})\cong[H^i(X\smallsetminus v,\bigwedge^D\Omega_{R/k})]_{>0}$ for all $i\ge0$. For $i=0$ this is the classical description of $\pi_*\omega_{X'}$ as the part of positive degree of the module of top forms on the punctured cone (compare \cite{flenner81,watanabe83}); it is not formalised.
+\end{remark}
+
+%======================================================================
+\section{The bridge to the local cohomology of \texorpdfstring{$R$}{R}}\label{sec:bridge}
+%======================================================================
+
+Theorem~\ref{thm:C} is a condition on the module $\bigwedge^D\Omega_{R/k}$. When top forms on the punctured cone are generated by one homogeneous form, it becomes a condition on $R$.
+
+\begin{definition}\label{def:gen}
+\leanref{\file{OmegaDuality.lean}: \lean{TopFormGenerator}}
+Let $(R,(R_n))$ be an $\bN$-graded $k$-algebra, $D\in\bN$, $a\in\bZ$. An $R$-linear map $\rho\colon\bigwedge^D\Omega_{R/k}\to R$ \emph{generates the top forms off the vertex with shift $a$} if
+\begin{enumerate}[label=(\roman*)]
+\item $\rho$ maps the degree-$n$ part of $\bigwedge^D\Omega_{R/k}$ into $R_{n+a}$ for all $n\in\bZ$;
+\item for every homogeneous $x$ of positive degree, every element of $\ker\rho$ is killed by a power of $x$;
+\item for every such $x$ and every $r\in R$, some $x^mr$ lies in the image of $\rho$.
+\end{enumerate}
+\end{definition}
+Thus $\rho$ induces $\widetilde{\bigwedge^D\Omega_{R/k}}\cong\cO(a)$ on the punctured spectrum, in the graded sense: ``$\omega_R\cong R(a)$ off the vertex''. Such a $\rho$ exists for complete intersections (\S\ref{sec:ci}); that it exists whenever the graded canonical module of a normal $R$ is isomorphic to $R(a)$ is expected but not formalised.
+
+\begin{theorem}\label{thm:bridge}
+\leanref{\file{OmegaDuality.lean}: \lean{OmegaCechDuality}}
+Let $k$ be a commutative ring, $R$ an $\bN$-graded $k$-algebra, $f=(f_j)_{j\in J}$ any family of homogeneous elements, $D\in\bN$, $a\in\bZ$ and $\rho\colon\bigwedge^D\Omega_{R/k}\to R$ an $R$-linear map satisfying \textup{(i)} of Definition~\ref{def:gen} and \textup{(ii)}, \textup{(iii)} for $x=f_j$, all $j$. Then for all $n\in\bZ$ and all $p\ge2$,
+\[
+\bigl[H^p_f\bigl(\OmR{D}\bigr)\bigr]_n=0\iff[H^p_f(R)]_{n+a}=0 .
+\]
+\end{theorem}
+\begin{proof}
+For $\sigma\ne\emptyset$, the localisation $\rho_\sigma\colon(\bigwedge^D\Omega_{R/k})_{f_\sigma}\to R_{f_\sigma}$ is bijective by (ii) and (iii), and by (i) it maps the degree-$n$ part into the degree-$(n+a)$ part; it maps \emph{onto} it, since a homogeneous element in the image of a graded map is the image of a homogeneous element (take the component). The $\rho_\sigma$ commute with the \v{C}ech differentials. Hence $\rho$ induces an isomorphism between the truncations to positions $\ge1$ of $\Cp(f;\bigwedge^D\Omega_{R/k})_n$ and $\Cp(f;R)_{n+a}$. Exactness at a position $p\ge2$ only involves positions $p-1,p,p+1\ge1$.
+\end{proof}
+Positions $0$ and $1$ are not covered, and for a good reason: there the module itself occurs, and $\bigwedge^D\Omega_{R/k}$ may have torsion and cotorsion at the vertex. Note that no finiteness, positivity or regularity is needed; the base may be any commutative ring.
+
+\begin{corollary}\label{cor:gor}
+\leanref{\file{OmegaDuality.lean}: \lean{GorensteinTypeRationalBoth}}
+Let $R$ be a domain in the quasi-homogeneous setting, $D$ such that $\bigwedge^{D+1}\Omega_{R/k}$ is supported at the vertex, and $\rho$ a generator of top forms off the vertex with shift $a$. Then there is $(X',\pi)$ as in Theorem~\ref{thm:A} such that for every admissible family $f$ and every $i\ge0$:
+\begin{align*}
+H^{i+1}(X',\cO_{X'})=0&\iff[H^{i+2}_f(R)]_n=0\ \text{ for all }n\ge0,\\
+H^{i+1}\bigl(X',\Lam{D}\Omega_{X'/k}\bigr)=0&\iff[H^{i+2}_f(R)]_n=0\ \text{ for all }n>a .
+\end{align*}
+\end{corollary}
+\begin{proof}
+Theorems~\ref{thm:B}, \ref{thm:C} for the same $X'$ (\lean{GeneralRationalBoth}) and Theorem~\ref{thm:bridge} with $p=i+2$.
+\end{proof}
+
+\begin{corollary}[Cohen--Macaulay type]\label{cor:CM}
+\leanref{\file{OmegaDuality.lean}: \lean{CMGorensteinTypeRational}}
+In the situation of Corollary~\ref{cor:gor} let $D\ge2$ and suppose that for \emph{one} admissible family $f$:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $[H^p_f(R)]_n=0$ for $2\le p<D$ and all $n\in\bZ$;
+\item $[H^D_f(R)]_n=0$ for all $n>a$;
+\item $[H^D_f(R)]_a\ne0$ (i.e.\ the strand of degree $a$ is not exact at position $D$);
+\item $[H^p_f(R)]_n=0$ for $p>D$ and all $n\ge a$.
+\end{enumerate}
+Then there is $(X',\pi)$ as in Theorem~\ref{thm:A} with $H^i(X',\bigwedge^D\Omega_{X'/k})=0$ for all $i>0$, and
+\[
+\bigl(H^i(X',\cO_{X'})=0\ \text{ for all }i>0\bigr)\iff a<0 .
+\]
+\end{corollary}
+\begin{proof}
+By Corollary~\ref{cor:gor}, the $\omega$-vanishing needs $[H^p_f(R)]_n=0$ for all $p\ge2$, $n>a$: this is (a) for $p<D$, (b) for $p=D$, (d) for $p>D$. If $a<0$, the same three conditions give $[H^p_f(R)]_n=0$ for $p\ge2$, $n\ge0$, hence the $\cO$-vanishing. If $a\ge0$, then by (c) the strand of degree $a\ge0$ is not exact at position $D=(D-2)+2$, so $H^{D-1}(X',\cO_{X'})\ne0$, and $D-1\geq 1$.
+\end{proof}
+
+\begin{remark}[on the hypotheses]\label{rem:CMhyp}
+``Cohen--Macaulay type'' here means exactly the explicit conditions (a)--(d); it is \emph{not} a reference to Mathlib's or any other definition of a Cohen--Macaulay ring. For a Noetherian graded ring of dimension $D$ with $\fm=\sqrt{(f)}$, (a) says $H^p_\fm(R)=0$ for $2\le p<D$ (which holds if $R$ is Cohen--Macaulay, and also if only $H^0_\fm$ or $H^1_\fm$ fail to vanish), (b) and (c) say that $a$ is the $a$-invariant $a(R)$ of \cite{gotowatanabe78}, and (d) holds automatically because $H^p_\fm(R)=0$ for $p>\dim R$; it is listed because the comparison with the dimension is not formalised. So for a Cohen--Macaulay isolated quasi-homogeneous singularity of dimension $D\ge2$ whose top forms are generated off the vertex by a map of shift $a(R)$ (a ``graded Gorenstein-type'' condition on the punctured spectrum), the resolution $X'$ satisfies vanishing of Grauert--Riemenschneider type, and is $\cO$-acyclic exactly when $a(R)<0$, in every characteristic.
+\end{remark}
+
+\begin{remark}[consistency with cones]\label{rem:cones}
+Let $Z$ be smooth projective of dimension $D-1\ge 1$ over $k$, $L$ ample, $R=\bigoplus_{n\ge0}H^0(Z,L^n)$, and suppose $\omega_Z\cong L^{a}$. Then $[H^{p}_\fm(R)]_n\cong H^{p-1}(Z,L^n)$ for $p\ge2$, and Corollary~\ref{cor:gor} reads: $H^{i+1}(X',\omega)=0$ if and only if $H^{i+1}(Z,\omega_Z\otimes L^{m})=0$ for all $m>0$. This is the shape of \cite[Prop.~4.7.2]{crwitt12} for the blow-up of the vertex of a cone. (This remark is an informal consistency check, not a formalised statement: neither the identification of $[H^p_\fm(R)]_n$ with $H^{p-1}(Z,L^n)$ nor the existence of $\rho$ for such $R$ is formalised.) It also shows where failure must come from: a variety $Z$ with $\omega_Z\cong L^a$ and $H^{q}(Z,\omega_Z\otimes L^m)\ne0$ for some $m>0$ and $0<q<\dim Z$, which is a failure of condition (a).
+\end{remark}
+
+%======================================================================
+\section{Hypersurfaces and complete intersections}\label{sec:ci}
+%======================================================================
+
+Let $P=k[x_1,\dots,x_N]$ with $\deg x_i=w_i\in\bN$, let $f_1,\dots,f_c\in P$ be weighted homogeneous of degrees $d_j>0$, $c\le N$, $I=(f_1,\dots,f_c)$ and $R=P/I$, graded with $\deg\bar x_i=w_i$. Put
+\[
+D=N-c,\qquad a=\sum_{j=1}^cd_j-\sum_{i=1}^Nw_i .
+\]
+The \v{C}ech complexes are taken on the classes $\bar x_1,\dots,\bar x_N$.
+
+\subsection{Local cohomology}
+\begin{theorem}\label{thm:ciloc}
+\leanref{\file{CompleteIntersection.lean}: \lean{CompleteIntersectionLocalCohomology}, \lean{CechRegularElementStep}, \lean{CompleteIntersectionLocCechIff}}
+Let $k$ be a field and $f_1,\dots,f_c$ a (weakly) regular sequence in $P$. Then
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $[H^p_{\bar x}(R)]_n=0$ for $p<D$ and all $n$;
+\item $[H^D_{\bar x}(R)]_n=0$ for $n>a$, and $[H^D_{\bar x}(R)]_a\ne0$;
+\item $[H^p_{\bar x}(R)]_n=0$ for $p>D$ and $n\ge a$.
+\end{enumerate}
+Consequently, if $D\ge2$: $[H^p_{\bar x}(R)]_n=0$ for all $p\ge2$ and $n\ge0$ if and only if $\sum_jd_j<\sum_iw_i$.
+\end{theorem}
+No domain hypothesis is needed here, the weights may be zero, and positions $0,1$ are included in (a).
+\begin{proof}[Sketch]
+For $c=0$: the cohomology of $\Cp(x;P)$ is concentrated in position $N$ with basis the Laurent monomials $x^{-\beta}$, $\beta_i\ge1$, of degrees $\le-\sum w_i$, and $x_1^{-1}\cdots x_N^{-1}$ has degree exactly $-\sum w_i$ (\file{CechRees.lean}: \lean{PolyCechExactBelowTop}, \lean{PolyCechExactTop}, \lean{PolyCechTopNotExact}). Induction step (\lean{CechRegularElementStep}, stated for an arbitrary graded module $M$ and a non-zero-divisor $g$ of degree $d>0$): the exact sequence $0\to M(-d)\xrightarrow{g}M\to M/gM\to0$ stays exact after localisation, and the long exact sequence
+\[
+[H^p(M)]_{n-d}\to[H^p(M)]_n\to[H^p(M/gM)]_n\to[H^{p+1}(M)]_{n-d}\xrightarrow{g}[H^{p+1}(M)]_n
+\]
+shows that if $M$ satisfies (a)--(c) for $(D,a)$ then $M/gM$ satisfies them for $(D-1,a+d)$: for $p=D-1$ one gets $[H^{D-1}(M/gM)]_n=\ker\bigl([H^D(M)]_{n-d}\to[H^D(M)]_n\bigr)$, which vanishes for $n-d>a$ and equals $[H^D(M)]_a\ne0$ for $n=a+d$, since $[H^D(M)]_{a+d}=0$. The condition (c) is carried along because it is needed at $p=D$ for $M/gM$. (The formal proof is an elementwise diagram chase on cocycles; we have not compared it line by line with this sketch.)
+\end{proof}
+For $D=1$ the last assertion fails: for the cusp $k[x,y]/(y^2-x^3)$, $w=(2,3)$, $d=6>5$, but all positions $\ge2$ are exact. For hypersurfaces an earlier, independent part of the development computes the graded pieces of $H^{N-1}_\fm(R)$ and a residue duality with $R_{a-n}$, in another presentation of the \v{C}ech complex (\file{GradedCech.lean}: \lean{HypersurfaceLocalCohomology}, \lean{HypersurfaceCMAndAInvariant}; \file{GradedDuality.lean}: \lean{HypersurfaceResidueDuality}; comparison: \file{RationalO.lean}: \lean{LocalCohPieceIffLocCech}).
+
+\subsection{The residue map}
+For $\varphi\colon\{1,\dots,D\}\to\{1,\dots,N\}$ let $\Delta_\varphi\in R$ be the \emph{bordered Jacobian minor}: the determinant of the $N\times N$ matrix whose first $c$ rows are the gradients $(\partial f_j/\partial x_l)_l$ and whose last $D$ rows are the unit vectors $e_{\varphi(1)},\dots,e_{\varphi(D)}$ (\file{OmegaDualityCI.lean}: \lean{ciMinor}). Up to sign it is the $c\times c$ minor of the Jacobian matrix on the columns not in the image of $\varphi$, or $0$ if $\varphi$ is not injective.
+
+\begin{theorem}\label{thm:residue}
+\leanref{\file{OmegaDualityCI.lean}: \lean{CompleteIntersectionResidueMap}, \lean{CompleteIntersectionTopTorsion}, \lean{CompleteIntersectionTopFormGenerator}, \lean{CompleteIntersectionJacobianOfSmooth}}
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item For any commutative ring $k$ and any $f_1,\dots,f_c$ there is an $R$-linear map
+\[
+\rho\colon\Lam{D}\Omega_{R/k}\to R,\qquad \rho(d\bar x_{\varphi(1)}\wedge\dots\wedge d\bar x_{\varphi(D)})=\Delta_\varphi ,
+\]
+every element of $\ker\rho$ is killed by $\Delta_\varphi^{D+1}$, and $\Delta_\varphi^{D+1}$ kills $\bigwedge^{D+1}\Omega_{R/k}$, for every $\varphi$.
+\item If $k$ is a field, the $f_j$ are weighted homogeneous, and a power of each $\bar x_i$ lies in the ideal generated by the $\Delta_\varphi$ (Jacobian condition), then $\rho$ generates the top forms off the vertex with shift $a=\sum d_j-\sum w_i$.
+\item \textup{(Jacobian criterion, the direction used.)} If $k$ is a field, $f_1,\dots,f_c$ is a regular sequence and $g\in R$ is such that $R_g$ is smooth over $k$, then a power of $g$ lies in the ideal generated by the $\Delta_\varphi$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}[Sketch]
+(1) $\Omega_{R/k}=\bigoplus_iR\,dx_i/(df_1,\dots,df_c)$, so $\bigwedge^D\Omega_{R/k}$ is the quotient of $\bigwedge^DR^N$ by the image of $\sum_jdf_j\wedge\bigwedge^{D-1}R^N$. The map $\eta\mapsto$ (the coefficient of $dx_1\wedge\dots\wedge dx_N$ in $df_1\wedge\dots\wedge df_c\wedge\eta$) kills that image and takes the stated values; this is the classical residue (or ``$\eta\mapsto\eta/(df_1\wedge\dots\wedge df_c)$''). Where $\Delta_\varphi$ is invertible, the $d\bar x_{\varphi(i)}$ form a basis of $\Omega_{R/k}$ by Cramer's rule, so $\bigwedge^{D+1}\Omega=0$ and $\rho$ is an isomorphism there; the exponent $D+1$ is what the elementwise proof gives. (2) The degree of $df_1\wedge\dots\wedge df_c$ is $\sum d_j$ and that of $dx_1\wedge\dots\wedge dx_N$ is $\sum w_i$. (3) For a regular sequence, $R_g$ smooth has relative dimension $D=N-c$, so $\Omega_{R_g/k}$ is locally free of rank $D$ and the ideal of $c\times c$ minors of its presentation matrix is the unit ideal. For this part the paper relies on the formal proof.
+\end{proof}
+For $c=1$ this is $\rho(d\bar x_1\wedge\dots\widehat{d\bar x_i}\dots\wedge d\bar x_N)=(-1)^{i}\,\overline{\partial f/\partial x_i}$ up to the sign convention (\file{RationalOmega.lean}: \lean{HypersurfaceResidueMap}, \lean{HypersurfaceJacobianOfSmooth}), the familiar generator $dx_1\wedge\dots\widehat{dx_i}\dots\wedge dx_N/(\partial f/\partial x_i)$ of the canonical module of a hypersurface. No Euler relation is used, so $p\mid d$ and $p\mid w_i$ are allowed.
+
+\subsection{The criterion}
+\begin{theorem}\label{thm:ci}
+\leanref{\file{OmegaDualityCI.lean}: \lean{CompleteIntersectionRationalBoth}; \file{CompleteIntersection.lean}: \lean{CompleteIntersectionRationalO}, \lean{CompleteIntersectionRationalOmega}}
+Let $k$ be a field, $w_i>0$, $d_j>0$, $f_1,\dots,f_c$ weighted homogeneous and a regular sequence in $P$, $N-c\ge2$, $R=P/I$ a domain in the quasi-homogeneous setting for the grading with $\deg\bar x_i=w_i$. Then there are a scheme $X'$ smooth over $k$ and $\pi\colon X'\to\Spec R$ proper, birational and an isomorphism over the punctured spectrum, such that
+\[
+H^i\bigl(X',\Lam{N-c}\Omega_{X'/k}\bigr)=0\ \text{ for all }i>0,
+\]
+\[
+\bigl(H^i(X',\cO_{X'})=0\ \text{ for all }i>0\bigr)\iff\sum_jd_j<\sum_iw_i .
+\]
+\end{theorem}
+\begin{proof}
+By Theorem~\ref{thm:residue}(3) applied to $g=\bar x_i$ the Jacobian condition holds; by (2) $\rho$ is a generator of top forms with shift $a$, and by (1) $\bigwedge^{D+1}\Omega_{R/k}$ is supported at the vertex. Theorem~\ref{thm:ciloc} gives the hypotheses of Corollary~\ref{cor:CM} for the family $\bar x$, with $D=N-c$.
+\end{proof}
+
+\begin{corollary}[hypersurfaces]\label{cor:hyp}
+\leanref{\file{RationalOmega.lean}: \lean{HypersurfaceRationalBoth}; \file{RationalO.lean}: \lean{HypersurfaceRationalO}}
+Let $N\ge3$, $w_i>0$, $f\ne0$ weighted homogeneous of degree $d>0$, $R=k[x_1,\dots,x_N]/(f)$ a domain in which no $\bar x_i$ is zero, in the quasi-homogeneous setting. Then there is $(X',\pi)$ as above with $H^i(X',\bigwedge^{N-1}\Omega_{X'/k})=0$ for $i>0$ and $\bigl(H^i(X',\cO_{X'})=0$ for all $i>0\bigr)\iff d<\sum w_i$.
+\end{corollary}
+The hypersurface case was formalised first, by a direct argument, and later re-derived from the general theorems (there are two formal proofs of \lean{HypersurfaceRationalBoth}, registered in \file{lean/targets.txt}); the hypothesis $\bar x_i\ne0$ is an artefact of the first proof and is absent from Theorem~\ref{thm:ci}.
+
+%======================================================================
+\section{Examples}\label{sec:examples}
+%======================================================================
+
+Table~\ref{tab:examples} lists the closed instances that are formal statements with formal proofs. In each row ``$\cO$'' abbreviates ``$H^i(X',\cO)=0$ for all $i>0$'' and ``$\omega$'' the same for $\bigwedge^{N-1}\Omega_{X'/k}$, for a resolution $X'$ whose existence is asserted together with the conclusion of Theorem~\ref{thm:A}. The Fermat-type ring is $k[x_1,\dots,x_N]/(\sum x_i^{a_i})$.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}p{3.6cm}p{3.1cm}p{2.9cm}p{4.3cm}@{}}
+\toprule
+ring, weights & hypothesis on $k$ & conclusion & Lean statement (file)\\
+\midrule
+$xy=z^2$, $(a,b,c)$ with $a+b=2c$ & none & setting holds; not smooth; $\cO$ holds & \lean{A1ConeQHSetting}, \lean{A1ConeNotSmooth}, \lean{A1ConeRationalO} (\file{Examples.lean}, \file{ExamplesRational.lean})\\
+$xy=z^2$, $(1,3,2)$ & none & action not free; one step $r=3$; $\cO$, $\omega$ hold & \lean{A1ConeWeightedNotFree}, \lean{A1WeightedChain} (\file{Tests.lean})\\
+$x^2+y^3+z^5$, $(15,10,6)$ & none; separately $\chr k\in\{2,3,5\}$ & $\cO$ and $\omega$ hold & \lean{E8AnyFieldBoth}, \lean{E8BadCharBoth} (\file{Tests.lean}); \lean{E8RationalO}\\
+$x^3+y^3+z^3$, $(1,1,1)$ & $3\ne0$ & $\cO$ fails, $\omega$ holds & \lean{CubicConeBoth}, \lean{CubicConeChain}, \lean{CubicConeNotRationalO}\\
+$x^3+y^3+z^3$ & $3=0$ & ring not reduced (theorems do not apply) & \lean{CubicConeChar3NotReduced}\\
+$x^2+y^3+z^7$, $(21,14,6)$ & $2,3,7\ne0$ & $\cO$ fails ($\omega$: instance of the last row) & \lean{Brieskorn237NotRationalO}\\
+$x^4+y^4+z^2$, $(1,1,2)$ & $2\ne0$ & $\cO$ fails, $\omega$ holds & \lean{QuarticWeightedBoth}\\
+$\sum_{i\le N}x_i^{a}$, $(1,\dots,1)$, $N\ge3$ & $a\ne0$ in $k$ & $\cO\iff a<N$; $\omega$ holds & \lean{FermatConeBoth}; closed instances \lean{ConicConeBoth}, \lean{QuarticConeBoth}, \lean{CubicThreefoldBoth}, \lean{QuarticThreefoldBoth}\\
+$\sum x_i^{a_i}$, $a_iw_i=d$, $N\ge3$ & at most one $a_i$ is $0$ in $k$ & $\cO\iff d<\sum w_i$; $\omega$ holds & \lean{FermatAlmostBoth}, \lean{FermatAlmostQHSetting} (\file{Tests.lean})\\
+\bottomrule
+\end{tabular}
+\caption{Formalised instances. Exact hypotheses are in the cited files; the gradings are quantified universally or existentially as explained there.}\label{tab:examples}
+\end{table}
+
+Some comments.
+
+\emph{$E_8$ in bad characteristic.} The equation $x^2+y^3+z^5$ has an isolated singularity over every field, and \lean{E8AnyFieldBoth} asserts $\cO$- and $\omega$-acyclicity of $X'$ with no hypothesis on $k$. In characteristics $2,3,5$ a weight or the degree is divisible by $p$ and the stabilisers $\mu_2,\mu_3,\mu_5$ occurring on the weighted blow-up are non-reduced; in Artin's classification \cite{artin77} this equation is one of several non-isomorphic rational double points of type $E_8$. The recorded Macaulay2 run of the construction for this example in characteristic $2$ takes seven steps with $r=5,2,3,2,2,2,2$ (\file{results/qh_tests/E8.p2.log}).
+
+\emph{The boundary.} For the Fermat cones the three cases $a=N-1,N,N+1$, i.e.\ $d=\sum w-1,\sum w,\sum w+1$, are all instantiated; so the inequality $d<\sum w_i$ is tested as strict.
+
+\emph{Non-vanishing is about $X'$.} ``$\cO$ fails'' means that not all $H^i(X',\cO_{X'})$, $i>0$, vanish for the constructed $X'$. Over a perfect field this implies the same for every resolution by \cite{cr11}; this implication is not formalised.
+
+\emph{A complete intersection with $c=2$.} For the cone over the curve $x_0^2+x_1^2+x_2^2+x_3^2=x_0^2+2x_1^2+3x_2^2+4x_3^2=0$ in $\bP^3_\bQ$ ($a=0$), the Jacobian condition and the equivalence of Theorem~\ref{thm:bridge} are formalised (\file{OmegaDualityExample.lean}: \lean{TwoQuadricsJacobian}, \lean{TwoQuadricsOmegaCechIff}), but the headline for this example (\lean{TwoQuadricsRationalBoth}: $\omega$ holds, $\cO$ fails), the regularity of the sequence (\lean{TwoQuadricsRegular}) and \lean{TwoQuadricsPuncturedOmegaCech} are \emph{stated only}; no formal proof exists. Thus Theorem~\ref{thm:ci} has, at present, no fully formalised closed instance with $c\ge2$ (its non-vacuity witness aside, see \S\ref{sec:formal}).
+
+%======================================================================
+\section{Independent tests}\label{sec:tests}
+%======================================================================
+
+A formal proof guarantees that a formal statement follows from the axioms; it does not guarantee that the statement means what the reader thinks. The main risks here are wrong index conventions ($i+1$ versus $i+2$; $n\ge0$ versus $n>0$), a wrong notion of cohomology, and hypotheses that cannot be satisfied. Besides the non-vacuity witnesses of \S\ref{sec:formal}, three kinds of tests were made.
+
+\subsection{A second computation inside Lean}\label{ssec:mv}
+\file{TestsIndependent.lean} computes the same cohomology groups a second way, on concrete schemes, using only Mathlib's definition of sheaf cohomology and its Mayer--Vietoris long exact sequence for two open sets, not the machinery of \S\ref{sec:O}.
+
+\begin{proposition}
+\leanref{\lean{H0VanishesIff}, \lean{StructureH0Nonvanishing}, \lean{MayerVietorisH1Iff}, \lean{ProjH1IffAway}}
+With the notion of \S\ref{ssec:coh}: $H^0(U,\mathcal M)=0$ if and only if $\mathcal M(U)=0$; $H^0(Y,\cO_Y)\neq 0$ for non-empty $Y$; and for a $\Proj$ covered by two charts $D_+(F)$, $D_+(G)$ on which $H^1(\cO)$ vanishes, $H^1(\Proj S,\cO)=0$ if and only if $S_{(F)}\oplus S_{(G)}\to S_{(FG)}$ is surjective.
+\end{proposition}
+
+\begin{proposition}[cubic cone: a non-zero answer]\label{prop:cubic}
+\leanref{\lean{CubicConeClassNotSum}, \lean{CubicStartH1Nonvanishing}, \lean{CubicStartAgreesWithTheoremO}}
+Let $R=k[x,y,z]/(x^3+y^3+z^3)$ over any field $k$. Then $z^2x^py^q\notin(x^{p+1},y^{q+1})$ for all $p,q$, i.e.\ the element $z^2/(xy)$ of degree $0$ is not in $R_x+R_y$; and $H^1(X_1,\cO)\ne0$ for $X_1=\Proj$ of the ray subring of $R[s]$ (the blow-up of the vertex).
+\end{proposition}
+The non-vanishing is derived from Mathlib's exact sequence and $H^0$ alone. It agrees with Theorem~\ref{thm:O} at $i=0$, $n=0$: the class of $z^2/(xy)$ is a non-zero element of $[H^2_\fm(R)]_0$.
+
+\begin{proposition}[$A_1$ cone: a zero answer and the boundary]\label{prop:a1}
+\leanref{\lean{A1ConeDegreeSplit}, \lean{A1ConeDegreeMinusOneClass}, \lean{A1StartTwoChartCech}, \lean{A1StartVanishingTwoCharts}}
+Let $R=k[x,y,z]/(xy-z^2)$ with weights $(1,1,1)$. Then every element of $R_{xy}$ of degree $\ge0$ lies in $(R_x)_{\ge0}+(R_y)_{\ge0}$, whereas $z/(xy)$, of degree $-1$, is not in $R_x+R_y$. For the blow-up $X_1$ of the vertex, two charts cover and $H^i(X_1,\cO)=0$ for $i>0$.
+\end{proposition}
+So $[H^2_\fm(R)]_{-1}\ne0$ while $H^1(X_1,\cO)=0$: the restriction to degrees $n\ge0$ in Theorem~\ref{thm:B} matters, and a criterion with $n\ge-1$ would give the wrong answer for this ring. Together, Propositions~\ref{prop:cubic} and~\ref{prop:a1} pin the boundary of the degree range and the correspondence ``$H^{i+1}$ $\leftrightarrow$ position $i+2$'' at $i=0$. The vanishing in Proposition~\ref{prop:a1} uses one bridge from the repository, affine vanishing for $\cO$ (Proposition~\ref{prop:schemecoh}(1)), since Mathlib does not provide it; the version \lean{A1StartVanishingOfAffine} has it as an explicit hypothesis. \emph{Not tested in this way:} a non-zero $H^i$ with $i\ge2$; a stage after a step; the $\omega$ side.
+
+In \file{Tests.lean}, \lean{A1StdCechByHand} recomputes the ring side for the $A_1$ cone on the two elements $x,y$ (instead of $x,y,z$) by monomials, and \lean{A1WeightedChain}, \lean{CubicConeChain} follow one singularity through the whole chain with concrete intermediate data (for weights $(1,3,2)$: the start is valid and not free, one step with $r=3$ decreases the measure, a free stage is reached, and both vanishing statements hold for its $\Proj$).
+
+\subsection{Computer algebra experiments}\label{ssec:m2}
+Independently of Lean, the construction of \S\ref{sec:construction} is implemented in Macaulay2 \cite{M2} (\file{scripts/routec_lib.m2}), and \file{scripts/qh_tests/} compares, for explicit rings over $\bQ$ and $\mathbb F_p$, the two sides of the \emph{dimension} form of the criteria:
+\[
+\dim H^i(X',\cO)=\sum_{n\ge0}\dim[H^{i+1}_\fm(R)]_n,\qquad\dim H^i(X',\omega)=\sum_{n<0}\dim[H^{D-i}_\fm(R)]_n\qquad(i\ge1).
+\]
+The left sides are computed on $X'$ only, as the multidegree-$0$ part of local cohomology of the final multigraded ring with respect to the irrelevant ideal (for $\omega$: with the top exterior power of the K\"ahler differentials, and with the canonical module of the final ring); the right sides from $R$ by graded local duality over the polynomial ring. The harness also checks the hypotheses (domain, isolated singularity by the Jacobian criterion with the full ideal) and freeness and smoothness on the good set at the final stage. The second equality is a dual form of Theorem~\ref{thm:C} which is \emph{not} formalised, and the stopping rule of the colimit computing local cohomology is heuristic (as stated in the scripts); so this is experimental evidence, not proof.
+
+The examples run are rational double points $A_n$, $D_n$, $E_n$ (including several characteristic-$2$ forms), simple elliptic and other Brieskorn surfaces, cones of dimension up to $4$ over hypersurfaces, weighted hypersurfaces, and complete intersections, in characteristics $0,2,3,5,7$. The result file \file{results/qh_tests/run_all.out} was still being extended when this text was revised, so we give no counts. As read at the time of writing, each of its result rows reports agreement of both sides (for one row only on the $\cO$ side), or a rejection because a hypothesis fails in that characteristic (not a domain, or not an isolated singularity), or an abnormal end (time-out, an arithmetic overflow in Macaulay2, an error of the test script, or one case where smoothness of the good set was not established); no row reports a disagreement. These rows were read from the result file and not re-run for this paper.
+
+%======================================================================
+\section{Formalisation and its status}\label{sec:formal}
+%======================================================================
+
+\subsection{Overview}
+The statements of this paper are formalised in Lean~4 \cite{lean4} (toolchain \texttt{v4.37.0-rc2}) on top of Mathlib \cite{mathlib20} (commit \texttt{913696b2}, pinned), in the directory \file{lean/} of the repository: at the time of writing 353 files and about 69{,}000 lines under \file{lean/QHKernels/}. Mathlib supplies schemes, smooth and proper morphisms, birational maps, $\Proj$, K\"ahler differentials, and sheaf cohomology; everything else (the construction, \v{C}ech complexes, affine vanishing, the comparison theorems, the differential-form computations, graded local cohomology of polynomial rings and complete intersections) is developed there.
+
+\textbf{Status: draft; local gate results are recorded in \file{lean/JOURNAL.md}.} The formal proofs are accepted by the Lean kernel in local builds. The formal \emph{statements} of the results of this paper have not yet been reviewed by a human, and the acceptance gate described below has not yet passed in continuous integration on the main branch. By the rules of the project nothing is called ``verified'' until both have happened, and we follow that rule in this paper.
+
+\subsection{Statement files and proof files}
+The development separates what has to be trusted from what does not.
+\begin{itemize}[leftmargin=2em]
+\item \emph{Statement files} (\file{lean/QHKernels/Spec/*.lean}, about 8{,}000 lines) contain only definitions: each theorem of this paper is a definition \texttt{def X : Prop := ...} there, together with the few auxiliary definitions it needs. They contain no proofs, no notation and no macros. A reader who wants to know \emph{what} is claimed reads these files (for the headline statements, about 300 lines) and Mathlib's definitions.
+\item \emph{Proof files} (all other directories) contain theorems. A theorem counts only through a line ``\lean{theorem} \lean{proposition}'' in the append-only file \file{lean/targets.txt}, and the gate checks that the theorem has \emph{exactly} the type of the proposition. Weakening a statement, adding a hypothesis, or proving a differently named statement is thereby excluded mechanically.
+\end{itemize}
+
+\subsection{The acceptance gate}
+The script \file{lean/scripts/verify.sh}
+\begin{enumerate}[leftmargin=2em]
+\item checks that dependencies are at their pinned revisions;
+\item checks that statement files contain statements only;
+\item rejects \lean{sorry}, \lean{admit}, \lean{axiom}, \lean{native_decide}, \lean{unsafe}, \lean{implemented_by}, \lean{opaque} and metaprogramming in proof files;
+\item builds everything with warnings as errors;
+\item checks each target against its proposition;
+\item \emph{axiom audit}: checks that each target depends only on the three standard axioms \lean{propext}, \lean{Classical.choice}, \lean{Quot.sound};
+\item \emph{kernel replay}: replays every module with the independent checker \lean{leanchecker};
+\item \emph{non-vacuity}: for each target proposition with hypotheses, checks a witness listed in \file{lean/witnesses.txt}, a theorem exhibiting one concrete object satisfying all hypotheses simultaneously, so that no theorem holds only because its hypotheses are contradictory.
+\end{enumerate}
+In ``draft'' mode the gate reports \texttt{DRAFT PASS}; in ``strict'' mode it additionally requires every statement file to be listed, with its hash, in \file{lean/spec.lock}, a file that only a human edits after reading the statement file line by line.
+
+Examples of witnesses for the headline statements: for \lean{StatementMSchemeIsoOffVertex} and \lean{RouteCTheoremO}, the $A_1$ cone $xy=z^2$ with weights $(1,3,2)$, where the action is not free off the vertex and at least one step is needed; for \lean{HypersurfaceRationalO}, the $A_1$ cone with weights $(1,1,1)$. The project journal records that no witness uses an empty index type, the zero ring or a trivial grading, and lists the ``thin'' witnesses (e.g.\ the identity as \'etale map; zero steps for one $\omega$-side lemma).
+
+\subsection{What has been checked, precisely}\label{ssec:status}
+\begin{itemize}[leftmargin=2em]
+\item Gate runs: the results of the local runs of the acceptance gate (draft mode) are recorded in the project journal, \file{lean/JOURNAL.md}. The most recent run, on the tree that contains every statement of this paper, ended with \texttt{DRAFT PASS}: 297 of the 300 stated propositions have a formal proof matched by type, \texttt{leanchecker} replayed all 354 modules, every target depends only on the three standard axioms, and 261 of 261 targets with hypotheses have a witness. The run took 77 minutes and up to 12.8\,GB of memory.
+\item Continuous integration: earlier draft-mode runs on pull requests passed; the most recent recorded run was lost by the hosted runner (resource exhaustion is suspected; a complete local run takes about 80 minutes, and replaying the root module alone needs 19\,GB of memory, more than a standard hosted runner has). The gate has not passed on the main branch.
+\item Human review: of the statement files, only \file{lean/QHKernels/Spec.lean} (an earlier file of elementary statements, not used in this paper) is listed in \file{spec.lock}. \emph{None of the statement files behind the theorems of this paper has been reviewed by a human.}
+\item AI audits: independent audits by AI agents that were not shown the authors' reasoning compared the headline statements up to the hypersurface case with the intended mathematics, unfolded definitions down to Mathlib and tried degenerate inputs (\file{lean/AUDIT-2026-12-10.md} and the journal). They report no critical or major mathematical discrepancy; their major findings concerned documentation (stale comments, names such as ``\lean{...Rational...}'' that suggest more than the existential statements say). They did not read proofs line by line, and we know of no such audit for the parts listed in the first item as postdating the recorded gate runs.
+\item Propositions in the statement files \emph{without} a formal proof (all others are paired with a theorem in \file{lean/targets.txt}; checked by a text search at the time of writing): \lean{ReesStartCechDegreeZero} (false for infinite families; the corrected \lean{ReesStartCechDegreeZeroFinite} is proved) and the three statements about the two quadrics named in \S\ref{sec:examples}.
+\end{itemize}
+
+\subsection{Trust base}
+A reader who accepts the formal development trusts: the Lean kernel and the three standard axioms; Mathlib's definitions of schemes, smoothness, properness, birationality, $\Proj$, K\"ahler differentials and sheaf cohomology; and the statement files, i.e.\ that the formal propositions say what this paper says they say. The last item is the main remaining risk, which is why the human review is the gate that is still closed. The tests of \S\ref{sec:tests} and the witnesses reduce this risk but do not remove it. The correspondence between the prose of this paper and the formal statements (Appendix~\ref{app:table}) was established by reading the statement files while writing; it has not been checked by a second reader.
+
+\subsection{How the work was done; what the human did}
+The Lean code, the working notes behind it, the audits, and this paper were produced by AI agents (Claude, developed by Anthropic) working under the direction of the human author. The human author set the goals (the target statements' intent), wrote the rules under which the agents work (in particular: the meaning of ``verified'', the separation of statement and proof files, the list of forbidden constructs, the prohibition to weaken statements or to assume cited theorems as axioms, the instruction to record a statement that looks false as a finding), designed and installed the acceptance gate including the non-vacuity check, and decides when a statement file is entered in \file{spec.lock}. The agents drafted the formal statements, wrote all proofs and witnesses, and kept an append-only journal, which includes failures and corrections (for example, the discovery that a drafted statement was false for infinite index sets, and that an invariant was missing for the cohomological comparison). The mathematical arguments on paper that preceded the formalisation were also written by AI agents and reviewed only by AI agents; they are unrefereed.
+
+\subsection{Reproducing}
+With \texttt{elan} installed: \texttt{cd lean \&\& lake exe cache get \&\& sh scripts/verify.sh}. The expected last line is \texttt{DRAFT PASS: <n> targets (not yet 'verified': spec review pending)}. A full run needs on the order of 80 minutes and 12\,GB of memory.
+
+%======================================================================
+\section{Limitations and open questions}\label{sec:limits}
+%======================================================================
+
+\begin{enumerate}[leftmargin=2em]
+\item \emph{Independence of the resolution; rational singularities.} All cohomological statements are about the constructed $X'$. To conclude that $R$ has rational singularities in the usual sense one needs normality, $\pi_*\cO_{X'}=\cO_X$, the identification $H^i(X',-)=\Gamma(X,R^i\pi_*-)$ and independence of the resolution; over perfect fields the last is \cite{cr11}, over imperfect fields it is open as far as we know. None of this is formalised.
+\item \emph{Isomorphisms and $H^0$.} Only equivalences of vanishing are formalised. The isomorphisms $R^i\pi_*\cO_{X'}\cong[H^{i+1}_\fm(R)]_{\ge0}$ and their $\omega$-analogues, the genus formula $p_g=\sum_{j=0}^{a}\dim R_j$ for hypersurfaces, and $\pi_*\cO$, $\pi_*\omega$ exist only in the working notes.
+\item \emph{Comparison with local cohomology.} The \v{C}ech complexes are not compared with Mathlib's \lean{localCohomology}, and several presentations of \v{C}ech complexes coexist in the development, related by proved comparison statements.
+\item \emph{Duality in the non-Gorenstein case.} Theorem~\ref{thm:D} needs a generator $\rho$ of top forms. In general one expects, from graded local duality and the identification of $\widetilde{\bigwedge^D\Omega_{R/k}}$ with the canonical module on the punctured spectrum, that $H^{i}(X',\omega_{X'})$ is dual to $[H^{D-i}_\fm(R)]_{<0}$ for $1\le i\le D-2$ (this is the form tested numerically in \S\ref{ssec:m2}). This is neither proved carefully on paper in arbitrary characteristic nor formalised.
+\begin{question}
+For $R$ in the quasi-homogeneous setting, normal of dimension $D$, is $H^{i}(X',\omega_{X'})\cong\operatorname{Hom}_k([H^{D-i}_\fm(R)]_{<0},k)$ in every characteristic, with an elementary proof in the style of \S\ref{sec:omega}?
+\end{question}
+\item \emph{A non-Cohen--Macaulay counterexample.} By Corollary~\ref{cor:gor}, failure of Grauert--Riemenschneider-type vanishing on $X'$ in the Gorenstein-type case is equivalent to $[H^p_\fm(R)]_n\ne0$ for some $p\ge2$ and $n>a$ (if $D=\dim R$ and $a=a(R)$: for some $2\le p<D$). An explicit example of failure in every characteristic $p>0$ is \cite[Example~3.11]{haconkovacs15}: over an algebraically closed field of characteristic $p$, let $Z$ be a smooth projective sixfold and $L$ a very ample line bundle with $H^1(Z,\omega_Z\otimes L)\ne0$, which exist by \cite{lauritzenrao97} (an incidence variety construction; there $\dim Z=3n-3$ with $n=3$); after replacing $L$ by a power, $H^q(Z,\omega_Z\otimes L)\ne0$ for some $0<q<6$, and for the blow-up $f\colon X\to Y$ of the vertex of the cone $Y$ over the embedding given by $L$ one has $R^qf_*\omega_X\neq0$ \cite[Example~3.11]{haconkovacs15}. By Serre duality $H^{6-q}(Z,L^{-1})\ne0$ with $0<6-q<6$, so this cone is not Cohen--Macaulay (this deduction is ours; \cite{haconkovacs15} does not discuss it). The homogeneous coordinate ring $R$ of this cone is a domain generated in degree~$1$ whose punctured spectrum is smooth (a $\bG_m$-torsor over $Z$), so it is in our setting with $D=7$; the starting stage of \S\ref{ssec:start} is already free, and $X'$ is the blow-up of the vertex. So $H^q(X',\bigwedge^7\Omega_{X'/k})\ne0$: this is an example in which the $\omega$-vanishing on $X'$ fails. We have not formalised it, and we have not checked whether a generator $\rho$ of top forms exists for it (i.e.\ whether $\omega_Z$ is a power of $L$), so we do not know whether it falls under Theorem~\ref{thm:D}.
+\item \emph{The example with $c=2$} is incomplete (\S\ref{sec:examples}).
+\item \emph{Scope of the construction.} Isolated singularities with a good $\bG_m$-action only. Semi-quasi-homogeneous and non-isolated singularities, non-domains and $R_0\ne k$ are not treated. Over a non-perfect field ``smooth over $k$'' is assumed off the vertex and obtained for $X'$; the version with ``regular'' is not treated.
+\item \emph{Properties of $\pi$ not stated formally:} projectivity, the exceptional locus, minimality, equivariance, functoriality, independence of the choices in the construction.
+\item \emph{Status.} The formalisation is a draft (\S\ref{ssec:status}); statements carry some hypotheses their proofs do not use; file and directory names record the order of work rather than the content.
+\item \emph{Novelty.} Our literature search was limited (see the remarks marked in \S\ref{ssec:known} and the list in \file{paper/README.md}); the classical sources \cite{flenner81,watanabe83} were not read in the original.
+\end{enumerate}
+
+\section*{AI use statement}
+This paper and the Lean development it describes were written by AI agents (Claude, Anthropic) under the direction of the human author, as described in \S\ref{sec:formal}. The human author defined the goals, the working rules and the acceptance gate, and is responsible for the decision to make the work public in its present state. The mathematical text was reconstructed by an AI agent from the formal statement files and the project's working notes; bibliographic data were checked by AI agents against publisher, Crossref, zbMATH Open and arXiv records (the status of each entry is listed in \file{paper/README.md}); claims about the content of cited works were checked against the texts only where this is said. No part of the text has been refereed. The author name is left open in this draft.
+% TODO(author): confirm this statement and adapt it to the journal's policy on AI-generated text and authorship.
+
+\appendix
+%======================================================================
+\section{Correspondence between the paper and the Lean development}\label{app:table}
+%======================================================================
+
+All files are in \file{lean/QHKernels/Spec/}; all declarations are in the namespace \lean{QHKernels.Spec} and are propositions (\texttt{def X : Prop}) unless marked ``def.''. The formal proof of \lean{X} is the theorem paired with it in \file{lean/targets.txt}.
+
+{\small
+\begin{longtable}{@{}p{3.9cm}p{6.1cm}p{4.0cm}@{}}
+\toprule
+in the paper & Lean declaration & file\\
+\midrule
+\endhead
+Def.~\ref{def:setting} & \lean{QHSetting}, \lean{puncturedSpec} (def.) & \file{StatementM.lean}\\
+Def.~\ref{def:exact} & \lean{LocCechExactAt}, \lean{locCechPiece}, \lean{locCechD} (def.) & \file{CechRees.lean}\\
+\S\ref{ssec:forms} & \lean{kaehlerTopPieceInt} (def.); \lean{Omega.canonicalModule} (def.) & \file{RationalOmega2.lean}; \file{../Omega/Defs.lean}\\
+\S\ref{ssec:coh} & \lean{CohomologyVanishesOn}, \lean{structureModule} (def.) & \file{SchemeCoh.lean}\\
+Def.~\ref{def:dimD} & \lean{PuncturedTopTorsion} (def.), \lean{PuncturedTopTorsionOfSmooth} & \file{GeneralOmega.lean}\\
+Theorem~\ref{thm:A} & \lean{StatementMSchemeIsoOffVertex} (also \lean{StatementMScheme}) & \file{StatementM.lean}\\
+\S\ref{ssec:inv} & \lean{RouteCStage}, \lean{RouteCStage.Valid}, \lean{.Free}, \lean{.IsStart}, \lean{RouteCStep}, \lean{RouteCReach} (def.); \lean{RouteCInv}, \lean{RouteCCone} & \file{RouteCModel.lean}, \file{RouteCM5.lean}\\
+Lemma~\ref{lem:GU} & \lean{RouteCStageGoodEq}, \lean{SemistableSubsetGood}, \lean{ConeGoodSubsetSemistable} & \file{RouteCModel.lean}, \file{RouteCM5.lean}\\
+\S\ref{ssec:start} & \lean{RouteCStart}, \lean{RouteCStageStart} & \file{RouteCM5.lean}, \file{RouteCModel.lean}\\
+Prop.~\ref{prop:S1} & \lean{StepExists}, \lean{StepAdjoin}, \lean{StepGenerators}, \lean{StepFiniteType}, \lean{StepGradeZero}, \lean{WeightedReesDescent} & \file{RouteCStep.lean}, \file{RouteCRees.lean}\\
+Prop.~\ref{prop:step} & \lean{RouteCStepValid}, \lean{RouteCStepExists}, \lean{StepIndexDrop}, \lean{StepOffCentre}, \lean{StepMeasure}, \lean{StepTermination}, \lean{StepCertificates}, \lean{StepUnits}, \lean{StepCone} & \file{RouteCModel.lean}, \file{RouteCStep.lean}\\
+Prop.~\ref{prop:F1} & \lean{WeightedReesSmooth}, \lean{WeightedReesEtaleOverMonomial}, \lean{StepAwaySmooth} & \file{RouteCRees.lean}, \file{RouteCM5.lean}\\
+Theorem~\ref{thm:end} & \lean{RouteCFinalNamedIsoOffVertex}, \lean{RouteCEnd}, \lean{RouteCReachFinal}, \lean{RouteCNamedLoop}, \lean{RouteCLoop}, \lean{StabMonoidIsGroup}, \lean{FreeQuotientSmooth}, \lean{RaySubringFiniteType}, \lean{ProjIsoOverUnitLocus} & \file{ProjCoh.lean}, \file{RouteCM5.lean}, \file{RouteCModel.lean}, \file{RouteCFree.lean}, \file{RouteCRay.lean}, \file{RouteCM2.lean}\\
+Theorem~\ref{thm:B}, \ref{thm:O} & \lean{RouteCTheoremO}; existential form \lean{GeneralRationalO} & \file{RationalO.lean}; \file{GeneralOmega.lean}\\
+Prop.~\ref{prop:schemecoh} & \lean{AffineVanishingOfSectionsExtend}, \lean{AffineVanishingStructure}, \lean{AffineVanishing}, \lean{CechVanishingIff}, \lean{CechVanishingIffStructure}, \lean{LocalizationCechExact} & \file{SchemeCoh.lean}\\
+Prop.~\ref{prop:proj} & \lean{ProjCohVanishingIffAway}, \lean{RayCechIffMultigraded} & \file{ProjCoh.lean}, \file{ProjCohAlg.lean}\\
+Prop.~\ref{prop:startO} & \lean{ReesStartCechDegreeZeroFinite}; \lean{ReesStartCechDegreeZero} (\textbf{false}, no proof) & \file{RationalO.lean}; \file{ProjCohAlg.lean}\\
+Lemma~\ref{lem:K} & \lean{ReesCechDegreeZero}, \lean{ReesCechLocalModel}, \lean{KMonoExact}, \lean{KMonoDegreeZero}, \lean{PolyCechTopNotExact}, \lean{ReesCechExactOfLocal} & \file{CechRees.lean}\\
+Prop.~\ref{prop:stepO} & \lean{RouteCStepCechIff}, \lean{RouteCReachCechIff}, \lean{LocCechRadicalIff} & \file{RationalO.lean}\\
+Theorem~\ref{thm:C}, \ref{thm:omega} & \lean{RouteCTheoremOmega}; existential forms \lean{GeneralRationalOmega}, \lean{GeneralRationalBoth} & \file{GeneralOmega.lean}\\
+Prop.~\ref{prop:omega-end} & \lean{RayProjOmegaCechIff}, \lean{OmegaCanonicalCechVanishingIff} & \file{RationalOmega2.lean}, \file{RationalOmega.lean}\\
+Prop.~\ref{prop:omega-start} & \lean{ReesStartOmegaCech} & \file{RationalOmega2.lean}\\
+Lemma~\ref{lem:Komega} & \lean{ReesOmegaCechDegreeZero}, \lean{ReesOmegaPsiDegreeZero}, \lean{ReesOmegaCechLocalModel}, \lean{ReesRootTopForm} & \file{RationalOmega3Step.lean}\\
+Prop.~\ref{prop:omega-step} & \lean{RouteCStepOmegaCechIff}, \lean{RouteCReachOmegaCechIff}, \lean{RayOmegaRadicalIff}, \lean{RouteCReachInRank} & \file{RationalOmega2.lean}\\
+Def.~\ref{def:gen} & \lean{TopFormGenerator} (def.) & \file{OmegaDuality.lean}\\
+Theorem~\ref{thm:D}, \ref{thm:bridge} & \lean{OmegaCechDuality} & \file{OmegaDuality.lean}\\
+Cor.~\ref{cor:gor} & \lean{GorensteinTypeRationalBoth} & \file{OmegaDuality.lean}\\
+Cor.~\ref{cor:E}, \ref{cor:CM} & \lean{CMGorensteinTypeRational} & \file{OmegaDuality.lean}\\
+Theorem~\ref{thm:ciloc} & \lean{CompleteIntersectionLocalCohomology}, \lean{CechRegularElementStep}, \lean{CompleteIntersectionLocCechIff} & \file{CompleteIntersection.lean}\\
+Theorem~\ref{thm:residue} & \lean{ciMinor} (def.), \lean{CompleteIntersectionResidueMap}, \lean{CompleteIntersectionTopTorsion}, \lean{CompleteIntersectionTopFormGenerator}, \lean{CompleteIntersectionOmegaCechIff}, \lean{CompleteIntersectionJacobianOfSmooth} & \file{OmegaDualityCI.lean}\\
+Theorem~\ref{thm:F}, \ref{thm:ci} & \lean{CompleteIntersectionRationalBoth}, \lean{CompleteIntersectionRationalBothOfJacobian}, \lean{CompleteIntersectionRationalO}, \lean{CompleteIntersectionRationalOmega} & \file{OmegaDualityCI.lean}, \file{CompleteIntersection.lean}\\
+Cor.~\ref{cor:hyp} & \lean{HypersurfaceRationalBoth}, \lean{HypersurfaceRationalO}, \lean{HypersurfaceRationalOmega}, \lean{HypersurfaceLocCechIff}, \lean{HypersurfaceResidueMap}, \lean{HypersurfaceOmegaCechIff} & \file{RationalOmega.lean}, \file{RationalO.lean}\\
+Tables~\ref{tab:examples-intro}, \ref{tab:examples} & as listed in Table~\ref{tab:examples} & \file{Examples.lean}, \file{ExamplesRational.lean}, \file{Tests.lean}\\
+\S\ref{sec:examples}, $c=2$ & \lean{TwoQuadricsJacobian}, \lean{TwoQuadricsOmegaCechIff} (proved); \lean{TwoQuadricsRegular}, \lean{TwoQuadricsPuncturedOmegaCech}, \lean{TwoQuadricsRationalBoth} (\textbf{stated only}) & \file{OmegaDualityExample.lean}\\
+\S\ref{ssec:mv} & \lean{H0VanishesIff}, \lean{StructureH0Nonvanishing}, \lean{MayerVietorisH1Iff}, \lean{ProjH1IffAway}, \lean{CubicConeClassNotSum}, \lean{CubicStartH1Nonvanishing}, \lean{CubicStartAgreesWithTheoremO}, \lean{A1ConeDegreeSplit}, \lean{A1ConeDegreeMinusOneClass}, \lean{A1StartTwoChartCech}, \lean{A1StartVanishingOfAffine}, \lean{A1StartVanishingTwoCharts} & \file{TestsIndependent.lean}\\
+\S\ref{ssec:mv} & \lean{A1StdCechByHand}, \lean{A1StdVanishingByHand}, \lean{A1WeightedChain}, \lean{CubicConeChain} & \file{Tests.lean}\\
+\bottomrule
+\end{longtable}
+}
+
+\bibliographystyle{amsplain}
+\bibliography{refs}
+
+
+\end{document}

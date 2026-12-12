@@ -11,7 +11,7 @@ until `verify.sh --strict` passes in CI on main.
 
 * `subsingleton_top_away`: `⋀^{dd+1} Ω_{A₁/k} = 0`.
 * `exists_kOverTheta`: the map `Θ = Ψ ∘ topLoc : ⋀^{dd+1} Ω_{B/k} → ⋀^{dd+1} Ω_{A₁′/k}`
-  (`topLoc` for the localisation `B → A₁″` of KOverAway.lean, `Ψ` of `reesRootTopFormFine`),
+  (`topLoc` for the localisation `B → A₁″` of Away.lean, `Ψ` of `reesRootTopFormFine`),
   semilinear over `gΘ : B → A₁′`; its kernel is `hB`-power torsion, it preserves the degrees and
   is onto the pieces of `A₁′` of degree in `stepLattice ω` up to powers of `hB`.
 * `kOver_fine_exact`: `Spec.ReesOmegaCechFineZero` applied to `A₁` and the images of the `x β`.
@@ -19,7 +19,7 @@ until `verify.sh --strict` passes in CI on main.
   compatible with the fine grading of `A′`; the image of `h` in `A₁′` is a homogeneous unit with
   homogeneous inverse.
 -/
-public import QHKernels.RationalOmega5.KOverAway
+public import QHKernels.RationalOmega5.Away
 public import QHKernels.RationalOmega5.FineRootMain
 public import QHKernels.RationalOmega5.KOverTop
 public import QHKernels.RationalOmega3.StepAway
@@ -201,13 +201,13 @@ theorem exists_kOverTheta (hω : ω mh = 0) (hsm : Algebra.Smooth k (Localizatio
     (reesInc (stepCoarse (awayPiece 𝒜 hh) ω)) (reesTauR (stepCoarse (awayPiece 𝒜 hh) ω))
     (reesTau (stepCoarse (awayPiece 𝒜 hh) ω)) (fun _ => rfl) rfl hτ1 dd hsub1
   let : Algebra B (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) :=
-    (kOverAwayHom 𝒜 ω hh hstep).toRingHom.toAlgebra
+    (stepAwayHom 𝒜 ω hh hstep).toRingHom.toAlgebra
   have : IsScalarTower k B (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) :=
-    IsScalarTower.of_algebraMap_eq fun x => ((kOverAwayHom 𝒜 ω hh hstep).commutes x).symm
+    IsScalarTower.of_algebraMap_eq fun x => ((stepAwayHom 𝒜 ω hh hstep).commutes x).symm
   have : IsLocalization.Away hB (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) :=
-    kOverAway_isLocalization 𝒜 ω hh hstep hω hhB
+    stepAway_isLocalization 𝒜 ω hh hstep hω hhB
   have halg : ∀ b : B, algebraMap B (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) b =
-      kOverAwayHom 𝒜 ω hh hstep b := fun _ => rfl
+      stepAwayHom 𝒜 ω hh hstep b := fun _ => rfl
   -- the gradings as families of additive subgroups
   let 𝒮 : stepLattice ω → AddSubgroup B := fun p => (ℬ p).toAddSubgroup
   have h𝒮 : SetLike.GradedMonoid 𝒮 :=
@@ -217,9 +217,9 @@ theorem exists_kOverTheta (hω : ω mh = 0) (hsm : Algebra.Smooth k (Localizatio
   have hδ' : δ = ⟨(mh, 0), hmem⟩ := Subtype.ext hδ
   have hhBm : hB ∈ 𝒮 δ := by
     rw [hδ']
-    exact kOver_mem_piece_of_map_eq_C' 𝒜 ω hh hstep hhB hmem
+    exact mem_piece_of_map_eq_C' 𝒜 ω hh hstep hhB hmem
   refine ⟨(reesInc (stepCoarse (awayPiece 𝒜 hh) ω)).toRingHom.comp
-      (kOverAwayHom 𝒜 ω hh hstep).toRingHom,
+      (stepAwayHom 𝒜 ω hh hstep).toRingHom,
     Ψ.comp (topLoc k B (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) hB (dd + 1)),
     fun _ => rfl, fun b η => ?_, fun η hη => ?_, fun p η hη => ?_, fun p m' hm' => ?_⟩
   · rw [AddMonoidHom.comp_apply, AddMonoidHom.comp_apply, topLoc_smul, hΨsmul]
@@ -231,7 +231,7 @@ theorem exists_kOverTheta (hω : ω mh = 0) (hsm : Algebra.Smooth k (Localizatio
     have h1 : topLoc k B (weightedReesAdjoin (stepCoarse (awayPiece 𝒜 hh) ω) r) hB (dd + 1) η ∈
         kaehlerTopPiece k (fun q : stepLattice ω => reesFinePiece (awayPiece 𝒜 hh) ω r q.1)
           (dd + 1) p :=
-      topLoc_mem_piece (𝒮 := 𝒮) (fun n a ha => kOverAwayHom_mem_piece 𝒜 ω hh hstep ha) hη
+      topLoc_mem_piece (𝒮 := 𝒮) (fun n a ha => stepAwayHom_mem_piece 𝒜 ω hh hstep ha) hη
     exact kOver_kaehlerTopPiece_le_of_map k
       (fun q : stepLattice ω => reesFinePiece (awayPiece 𝒜 hh) ω r q.1)
       (reesFinePiece (awayPiece 𝒜 hh) ω r) (stepLattice ω).subtype (fun _ _ ha => ha)
@@ -249,7 +249,7 @@ theorem exists_kOverTheta (hω : ω mh = 0) (hsm : Algebra.Smooth k (Localizatio
         have h1 := fineComp_eq_zero_of_not_cong (awayPiece 𝒜 hh) ω b' n'
           (fun h2 => hn' ((mem_stepLattice' ω).mpr h2))
         rwa [fineComp_of_mem (awayPiece 𝒜 hh) ω r hb' n', ite_eq_left rfl] at h1
-      obtain ⟨N, hN, b, hb, e⟩ := kOver_exists_awayHom_eq' 𝒜 ω hh hstep hω hhB hn' hb'
+      obtain ⟨N, hN, b, hb, e⟩ := exists_stepAwayHom_eq' 𝒜 ω hh hstep hω hhB hn' hb'
       refine ⟨⟨n', hn'⟩, N, b, rfl, ?_, ?_⟩
       · have h3 : (⟨n', hn'⟩ : stepLattice ω) + N • δ = ⟨n' + N • (mh, (0 : ℤ)), hN⟩ := by
           rw [hδ']

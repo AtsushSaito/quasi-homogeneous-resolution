@@ -1,0 +1,4 @@
+CONE quartic p=3 dim Y = 1; omega_Y = cotangentSheaf(1, Y), rank 1
+CONE O     i=1 n=0..8: {3, 1, 0, 0, 0, 0, 0, 0, 0} total 4
+CONE omega i=1 n=1..8: {0, 0, 0, 0, 0, 0, 0, 0} total 0
+CONETOT quartic 3 O [4] W [0]
