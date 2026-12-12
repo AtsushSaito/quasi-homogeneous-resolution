@@ -817,3 +817,21 @@ Gate (draft, worktree, read from the output file), exit 0: `coverage: 297 target
 stated`, `replay: leanchecker accepted 355 modules`, `non-vacuity: 261 witnesses / 261 target propositions with
 hypotheses`, `DRAFT PASS: 297 targets (not yet 'verified': spec review pending)`.
 (297 counts targets.txt lines; one Prop is listed twice, so 296 distinct Props are proved — see T075.)
+
+## 2026-12-12 — T077: rationality with some resolution; independence of the resolution as an explicit hypothesis (draft)
+New statement file Spec/Rationality.lean (agent draft, unreviewed): `IsResolution`, `HasRationalResolution`
+(resolution, iso off the vertex, H^i(X′,𝒪)=0 for i>0, and R → Γ(X′,𝒪) bijective), `HasRationalResolutionWeak`
+(the same without the Γ clause; does not imply normality), `ResolutionIndependenceCR` (perfect field; for two
+resolutions, H^i(𝒪)=0 ↔ H^i(𝒪)=0 for each i>0: a consequence of Chatzistamatiou–Rülling Thm 1 plus
+H^i = Γ(R^iπ_*) on an affine base; NOT proved; the ω part is not stated), and three Props:
+HypersurfaceHasRationalResolutionWeak, CompleteIntersectionHasRationalResolutionWeak (proved, targets, A1
+witnesses in Witness/Rationality.lean) and HypersurfaceHasRationalResolution (with the Γ clause; stated only).
+Proof file Rationality/Basic.lean: the two targets, and — NOT targets, since a non-vacuity witness would have to
+prove the hypothesis — `hypersurface_lt_of_vanishing_assuming_CR`, `hypersurface_not_vanishing_assuming_CR`
+(Σw ≤ d ⇒ no resolution at all has vanishing H^{>0}(𝒪)), `hypersurface_hasRationalResolutionWeak_iff_assuming_CR`,
+and the complete-intersection analogues.  All take `ResolutionIndependenceCR` as the first argument.
+Γ(X′,𝒪)=R is not proved; what is missing is recorded as T078.
+Gate (draft, worktree, read from the output file), exit 0: `coverage: 299 targets proved / 304 propositions
+stated`, `replay: leanchecker accepted 358 modules`, `non-vacuity: 263 witnesses / 263 target propositions with
+hypotheses`, `DRAFT PASS: 299 targets (not yet 'verified': spec review pending)`.  The five `…_assuming_CR`
+theorems (not targets) depend only on propext, Classical.choice, Quot.sound (#print axioms, checked separately).

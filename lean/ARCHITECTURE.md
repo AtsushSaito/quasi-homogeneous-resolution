@@ -33,6 +33,7 @@ lean/scripts/verify.sh   the gate that checks both lists, the axioms, and replay
 | complete intersections, `𝒪` side | `CompleteIntersection/` | Thm F |
 | shared tools (sheaf cohomology, Čech, `Proj`, graded local cohomology, differentials) | `Foundations/` | §2–4 |
 | examples, tests, independent recomputation | `Examples/{Basic,Rational,Tests,Independent}/` | §8 |
+| rational singularities with SOME resolution; converse under the explicit hypothesis `ResolutionIndependenceCR` (`…_assuming_CR`, not targets) | `Rationality/` | §1 remarks |
 | non-vacuity witnesses | `Witness/` | — |
 | earlier results not used by the headline theorems | `Early/` | — |
 
