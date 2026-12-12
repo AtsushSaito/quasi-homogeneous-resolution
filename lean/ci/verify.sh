@@ -112,9 +112,9 @@ if [ "${REPLAY:-1}" != 0 ]; then
   # declarations of its own (imports only), so it is not replayed.
   sub=$(printf '%s\n' $mods | grep '^QHKernels\.')
   nmods=$(printf '%s\n' $sub | wc -l | tr -d ' ')
-  parents=$(for m in $sub; do printf '%s\n' $sub | grep -q "^$m\." && echo "$m"; done)
+  parents=$(for m in $sub; do printf '%s\n' $sub | grep -q "^$m\." && echo "$m"; done; true)
   leaves=$sub
-  for p in $parents; do leaves=$(printf '%s\n' $leaves | grep -v -e "^$p\$" -e "^$p\."); done
+  for p in $parents; do leaves=$(printf '%s\n' $leaves | grep -v -e "^$p\$" -e "^$p\." || true); done
   for p in $parents; do
     lake env leanchecker "$p" || { echo "FAIL: leanchecker rejected $p or a module under it"; exit 1; }
   done
