@@ -8,9 +8,9 @@ at the powers of products of `T` and `T - 1`.
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as verified
 until `verify.sh --strict` passes in CI on main.
 -/
-public import QHKernels.ProjCoh.SheafSide
-public import QHKernels.SchemeCoh.Affine
-public import QHKernels.SchemeCoh.LocalizationCech
+public import QHKernels.Foundations.ProjCoh.SheafSide
+public import QHKernels.Foundations.SchemeCoh.Affine
+public import QHKernels.Foundations.SchemeCoh.LocalizationCech
 public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 public import Mathlib.RingTheory.MvPolynomial.Ideal
 

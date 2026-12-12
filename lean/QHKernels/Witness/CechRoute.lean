@@ -14,8 +14,8 @@ degree.  The stage is the valid free stage `t` at the end of the route-C loop
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as verified
 until `verify.sh --strict` passes in CI on main.
 -/
-public import QHKernels.ProjCoh.RayProj
-public import QHKernels.ExamplesRational.Main
+public import QHKernels.Foundations.ProjCoh.RayProj
+public import QHKernels.Examples.Rational.Main
 
 @[expose] public section
 

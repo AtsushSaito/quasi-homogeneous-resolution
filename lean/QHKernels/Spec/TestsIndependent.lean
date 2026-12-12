@@ -3,7 +3,7 @@ module
 /-
 Spec/TestsIndependent.lean — TESTS OF THE MEANING of the headline statements: the same
 cohomology groups computed a second way, on concrete schemes, WITHOUT the general machinery of
-this repository (SchemeCoh/, ProjCoh/, CechRees/, RationalO/).  The aim is to detect a wrong
+this repository (Foundations/SchemeCoh/, Foundations/ProjCoh/, Foundations/CechRees/, StructureSheaf/).  The aim is to detect a wrong
 index or degree convention, or a wrong notion of cohomology, in the general theorems
 (`RouteCTheoremO`, `ProjCohVanishingIffAway`, `HypersurfaceRationalO`); one of the answers is
 NOT zero, so a predicate that is always true would not pass.
@@ -19,7 +19,7 @@ What Mathlib provides (and what is used):
   (`GrothendieckTopology.MayerVietorisSquare.sequence_exact`) and the square of two opens of a
   topological space (`Opens.mayerVietorisSquare`);
 * sheafification ⊣ inclusion, free ⊣ forget and Yoneda (they give `H⁰(U, F) = F(U)`; this
-  identification is not in Mathlib and is proved in TestsIndependent/MayerVietoris.lean);
+  identification is not in Mathlib and is proved in Examples/Independent/MayerVietoris.lean);
 * for `Proj`: `Proj.basicOpen`, `Proj.basicOpen_mul`, `Proj.basicOpenIsoAway`
   (`Γ(D₊(f), O) = (S_f)_0`), `Proj.awayMap_awayToSection` (restriction = `awayMap`),
   `Proj.isAffineOpen_basicOpen`.
@@ -243,7 +243,7 @@ def A1StartVanishingOfAffine : Prop :=
 /-- (`H^i(X′, O) = 0`, `i > 0`, for the `A_1` cone and `X′ = Proj` of any ray subring of the
 starting stage.)  This is `A1StdVanishingByHand` of Spec/Tests.lean for `t = s`, without the
 validity hypothesis.  In the proof: `A1StartVanishingOfAffine` and the affine vanishing of
-SchemeCoh/ (one theorem of the repository); `RouteCTheoremO`, the Čech comparison and the Rees
+Foundations/SchemeCoh/ (one theorem of the repository); `RouteCTheoremO`, the Čech comparison and the Rees
 computations are not used. -/
 def A1StartVanishingTwoCharts : Prop :=
   ∀ (k : Type u) [Field k] (𝒜 : ℕ → Submodule k (A1Cone k)) [GradedAlgebra 𝒜],

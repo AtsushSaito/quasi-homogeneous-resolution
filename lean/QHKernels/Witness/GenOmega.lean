@@ -22,7 +22,7 @@ No witness is degenerate.
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Witness.Om5Route
-public import QHKernels.GeneralOmega.Torsion
+public import QHKernels.TopForms.General.Torsion
 
 @[expose] public section
 

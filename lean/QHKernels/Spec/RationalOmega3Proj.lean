@@ -44,7 +44,7 @@ Statements.
   irrelevant ideal): for the non-empty finite `σ ⊆ J` there are injective additive maps
   `e σ : ⋀^D Ω_{Γ(D₊(F_σ))/k} → (⋀^d Ω_{A/k})[1/φ(F_σ)]` whose images are the multidegree-`0`
   pieces and which commute with the restriction maps.
-  QHKernels/RationalOmega3/ProjReduce.lean derives `RayProjOmegaCechIff` from this statement.
+  QHKernels/TopForms/ProjStart/ProjReduce.lean derives `RayProjOmegaCechIff` from this statement.
 
 ORIENTATION.  `Θ` depends on the ORDER of the basis `b` (a permutation changes it by its sign);
 orientation is data.  The statements `RayProjOmegaPieceIso` and `RayProjOmegaCechIff` do not

@@ -5,7 +5,7 @@ Spec/CechGeneral.lean — statement drafts for the general facts on alternating 
 in the proof of lemma K (docs/notes-ja/rationality-route-c-2026-12-10.md §2 T1-a, T1-b, T1-c and
 §4.3), in the "ambient" form: all the terms of the complex are subgroups of one abelian group.
 
-STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/CechRees/General*.lean
+STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/Foundations/CechRees/General*.lean
 (they compile locally; draft).
 
 The complex.  `K` an abelian group, `J` a linearly ordered index type, `A σ ⊆ K` a subgroup for

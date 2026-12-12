@@ -5,7 +5,7 @@ Spec/GradedCech.lean — statement drafts for the work packages G1, G3, G4 of
 lean/PLAN-rationality.md: graded pieces of local cohomology in Čech form, the polynomial ring
 and hypersurfaces.
 
-STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/GradedCech/*.lean
+STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/Foundations/GradedCech/*.lean
 (they compile locally; draft, not verified).
 
 Definitions (from §4.1 and the appendix of the plan).

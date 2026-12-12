@@ -11,8 +11,8 @@ until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Witness.CechGeneralLib
 public import QHKernels.Spec.CechCompare
-public import QHKernels.CechRees.GeneralRadical
-public import QHKernels.CechRees.GeneralFlat
+public import QHKernels.Foundations.CechRees.GeneralRadical
+public import QHKernels.Foundations.CechRees.GeneralFlat
 public import Mathlib.RingTheory.Flat.Localization
 public import Mathlib.RingTheory.Localization.NumDen
 

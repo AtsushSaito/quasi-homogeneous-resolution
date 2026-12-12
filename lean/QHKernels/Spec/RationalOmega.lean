@@ -13,7 +13,7 @@ Reviewing burden.  Two definitions that are not `Prop`s: `hypOmegaGen` (an eleme
 `hypOmegaPiece` (a subgroup given by generators); no proof inside.  Every other `def` is a `Prop`.
 
 WHAT HAS A PROOF DRAFT AND WHAT HAS NOT (2026-12-10; "proof draft" = compiles locally).
-With a proof draft in QHKernels/RationalOmega/*.lean:
+With a proof draft in QHKernels/TopForms/Hypersurface/*.lean:
 * (W-a) `QuasicoherentSectionsExtend`, `QuasicoherentCechVanishingIff`, `OmegaSectionsExtend`,
   `OmegaCanonicalSectionsExtend`, `OmegaCanonicalAffineVanishing`,
   `OmegaCanonicalCechVanishingIff`, `OmegaCanonicalCechVanishingIffKaehler`,
@@ -31,7 +31,7 @@ since then is listed in `lean/targets.txt`:
   `kaehlerTopPiece` of Spec/RationalOmega2.lean; they are stated there and in
   Spec/RationalOmega3Step.lean.
 * `HypersurfaceRationalOmega`, `HypersurfaceRationalBoth` — the goal.  A CONDITIONAL proof draft
-  (hypothesis: `RouteCTheoremOmegaHypersurface`) is in QHKernels/RationalOmega/Conditional.lean;
+  (hypothesis: `RouteCTheoremOmegaHypersurface`) is in QHKernels/TopForms/Hypersurface/Conditional.lean;
   that file is not a proof of them.
 
 Statements.

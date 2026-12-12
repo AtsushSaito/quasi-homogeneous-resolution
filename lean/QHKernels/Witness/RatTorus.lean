@@ -12,7 +12,7 @@ of `ℤ`, the unit `T` of degree `1`, `D = 0`.  `⋀² Ω_{B/ℚ} = 0` because `
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Spec.RationalOmega3Proj
-public import QHKernels.RationalOmega3.ProjFreeMain
+public import QHKernels.TopForms.ProjStart.ProjFreeMain
 public import Mathlib.Algebra.MonoidAlgebra.Grading
 
 @[expose] public section

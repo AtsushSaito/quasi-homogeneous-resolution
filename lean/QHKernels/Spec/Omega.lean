@@ -6,14 +6,14 @@ the sheaf of relative differentials `Ω_{X/k}`, exterior powers of `𝒪_X`-modu
 module `ω_{X/k} = ⋀^D Ω_{X/k}` of a scheme `X` over `Spec k`.
 
 STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  Proof drafts for the nine propositions
-are in QHKernels/Omega/*.lean (they compile locally; draft, not verified).
+are in QHKernels/Foundations/Differentials/*.lean (they compile locally; draft, not verified).
 
 REVIEWING BURDEN (read this first).  The objects below are CONSTRUCTIONS, and constructions of
 presheaves of modules need proofs (functoriality of the restriction maps).  A spec file contains
-no proofs, so the constructions are NOT in this file: they are in the proof file
-`QHKernels/Omega/Defs.lean` (150 lines, definitions and the proofs their fields need, nothing
-else), which this file imports.  A review of this file is incomplete without a review of the
-following definitions of `QHKernels/Omega/Defs.lean`:
+no theorems, so the constructions are NOT in this file: they are in the statement file
+`QHKernels/Spec/OmegaDefs.lean` (definitions and the proofs their fields need, nothing else),
+which this file imports.  A review of this file is incomplete without a review of the
+following definitions of `QHKernels/Spec/OmegaDefs.lean`:
 * `Omega.structureMap π` — for `π : X ⟶ Spec k`, the morphism of presheaves of rings on `X` from
   the constant presheaf `k` to `𝒪_X` (`k ≅ Γ(Spec k, ⊤) → Γ(X, ⊤) → Γ(X, U)`).
 * `Omega.kaehlerPresheaf π` — the presheaf `U ↦ Ω_{Γ(X, U)/k}` (Mathlib's
@@ -49,7 +49,7 @@ Design notes (for the reviewer).
   rank `D` for `π` smooth of relative dimension `D`; the conormal sequence; any compatibility of
   `ω` with base change, open immersions or étale maps; any duality.
 -/
-public import QHKernels.Omega.Defs
+public import QHKernels.Spec.OmegaDefs
 public import Mathlib.RingTheory.Kaehler.Basic
 public import Mathlib.RingTheory.Smooth.StandardSmooth
 public import Mathlib.Algebra.MvPolynomial.CommRing

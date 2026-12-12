@@ -2,7 +2,7 @@ module
 
 /-
 CompleteIntersection/RationalO.lean — (c) `Spec.CompleteIntersectionRationalO`, from Theorem O
-(`Spec.RouteCTheoremO`) and (b), exactly as RationalO/Hypersurface.lean does for `c = 1`.
+(`Spec.RouteCTheoremO`) and (b), exactly as StructureSheaf/Hypersurface.lean does for `c = 1`.
 
 STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as verified
 until `verify.sh --strict` passes in CI on main.
@@ -13,8 +13,8 @@ until `verify.sh --strict` passes in CI on main.
   position `0` in degree `0` is not exact (contradicting (a), as `N - c ≥ 1`).
 -/
 public import QHKernels.CompleteIntersection.Main
-public import QHKernels.RationalO.Hypersurface
-public import QHKernels.RationalO.Step
+public import QHKernels.StructureSheaf.Hypersurface
+public import QHKernels.StructureSheaf.Step
 
 @[expose] public section
 

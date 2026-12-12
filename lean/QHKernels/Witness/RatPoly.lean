@@ -13,8 +13,8 @@ STATUS: drafted by an AI assistant; compiles locally (draft).
 public import QHKernels.Spec.RationalO
 public import QHKernels.Spec.RationalOmega3Proj
 public import QHKernels.Spec.RationalOmega3Step
-public import QHKernels.RationalOmega2.PolyTop
-public import QHKernels.RouteC.M2Graded
+public import QHKernels.TopForms.Chain.PolyTop
+public import QHKernels.Resolution.M2Graded
 
 @[expose] public section
 

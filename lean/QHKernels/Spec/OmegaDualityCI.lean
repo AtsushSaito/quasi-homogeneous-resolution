@@ -5,7 +5,7 @@ Spec/OmegaDualityCI.lean — statement drafts: the residue map of a weighted hom
 INTERSECTION `R = k[x_1..x_N]/(f_1..f_c)` (the classical `ω_R ≅ R(a)` on the smooth locus,
 `a = Σ d_j - Σ w_i`), and the ω side of the rationality criterion for complete intersections.
 
-STATUS: drafted by AI, unreviewed.  Proof drafts are in QHKernels/OmegaDuality/ (they compile
+STATUS: drafted by AI, unreviewed.  Proof drafts are in QHKernels/Bridge/ (they compile
 locally; draft, not verified).
 
 Reviewing burden.  Two definitions that are not `Prop`s: `ciRowEquiv` (an equivalence of index

@@ -14,7 +14,7 @@ for which the action is not free off the vertex, or a stage of route C built fro
 (valid, free).  No degenerate instance.
 -/
 public import QHKernels.Witness.ModelLib
-public import QHKernels.RouteC.StepBasic
+public import QHKernels.Resolution.StepBasic
 
 @[expose] public section
 

@@ -12,9 +12,9 @@ starting stage.  No degenerate instance.  The witnesses use theorems of the repo
 (existence of stages and ray subrings, affine vanishing); they are not part of the independent
 computation.
 -/
-public import QHKernels.TestsIndependent.Compare
+public import QHKernels.Examples.Independent.Compare
 public import QHKernels.Witness.ModelLib
-public import QHKernels.ProjCoh.Main
+public import QHKernels.Foundations.ProjCoh.Main
 
 @[expose] public section
 

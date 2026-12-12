@@ -15,7 +15,7 @@ inductive predicate: `RouteCReach` with the number of steps).  Abbreviations tha
 `RayOmegaCechExactAt`, `KaehlerTopTorsion`.  Every other `def` is a `Prop` statement.
 
 WHAT HAS A PROOF DRAFT AND WHAT HAS NOT (2026-12-10; "proof draft" = compiles locally).
-With a proof draft in QHKernels/RationalOmega2/*.lean:
+With a proof draft in QHKernels/TopForms/Chain/*.lean:
   `KaehlerTopPieceSmul`, `KaehlerTopPieceSpan`, `HypOmegaPieceEqKaehlerTopPiece`,
   `LocCechExactOfLinearEquiv`, `PolyTopFormEquiv`, `KOmegaMonoExact`, `KOmegaMonoPsi`,
   `KOmegaMonoDegreeZero`, `RouteCReachIffIn`, `HypersurfaceKaehlerTopTorsion`,
@@ -26,7 +26,7 @@ since then is listed in `lean/targets.txt`:
   + Lemma 5.4 + (T3)), `RayOmegaRadicalIff` ((T1-b) for top differentials),
   `RayProjOmegaCechIff` (Proposition 5.1).
 `RouteCReachOmegaCechIff` has a CONDITIONAL proof draft (from `RouteCStepOmegaCechIff` and
-`RayOmegaRadicalIff`).  QHKernels/RationalOmega2/Assemble.lean derives
+`RayOmegaRadicalIff`).  QHKernels/TopForms/Chain/Assemble.lean derives
 `RouteCTheoremOmegaHypersurface` from the four statements above, taken as hypotheses; that file
 is a reduction, not a proof of it.  No counterexample to `RouteCTheoremOmegaHypersurface` was
 found.

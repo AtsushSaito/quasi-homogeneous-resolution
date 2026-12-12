@@ -12,9 +12,9 @@ with weights `(1, 0)` (the fixed locus is the line `X_0 = 0`), and the coordinat
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Spec.RationalOmega3Step
-public import QHKernels.RouteC.ReesBaseChange
-public import QHKernels.RouteC.ReesMonomial
-public import QHKernels.RouteC.ReesFixed
+public import QHKernels.Resolution.ReesBaseChange
+public import QHKernels.Resolution.ReesMonomial
+public import QHKernels.Resolution.ReesFixed
 
 @[expose] public section
 

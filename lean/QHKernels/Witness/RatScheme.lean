@@ -14,8 +14,8 @@ Instances used.
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Witness.RatA1
-public import QHKernels.RationalOmega.Canonical
-public import QHKernels.RationalO.HypTop
+public import QHKernels.TopForms.Hypersurface.Canonical
+public import QHKernels.StructureSheaf.HypTop
 
 @[expose] public section
 

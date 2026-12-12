@@ -6,7 +6,7 @@ statements of Spec/RouteCStep.lean.
 
 Instance (all statements except `StepUnits`): the step of Witness/CoreStepLib.lean —
 `A = ℚ[x₀, x₁]` with weights `(2, 1)`, `r = 2`, `ω` the reduction modulo 2, and the model
-`A″ = ℚ[x₀, x₁t, t⁻²]` of RouteC/StepExists.lean.
+`A″ = ℚ[x₀, x₁t, t⁻²]` of Resolution/StepExists.lean.
 * primes of `A″`: the generic point `⊥` (`τ″ ∉ P″`), and for `StepIndexDrop` the ideal `(τ″)` of
   the exceptional divisor (`τ″ ∈ P″`, `y₁ ∉ P″`);
 * `StepMeasure`, `StepTermination`: `G = {(x₁ = 0), generic point}`, `R = 2`, `P₀ = (x₁ = 0)`,

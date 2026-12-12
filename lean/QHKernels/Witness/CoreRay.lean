@@ -6,13 +6,13 @@ statements of Spec/RouteCRay.lean.
 
 Instance: `A = ℚ[x₀, x₁]` with the standard `ℤ`-grading (weights `(1, 1)`) and `χ = 2`.  The ray
 subring `⊕_j A_{2j}` is `ℚ[x₀², x₀x₁, x₁²]`, the `A₁` cone; its model is the one constructed in
-RouteC/Ray.lean (`rayAlgebra`, `rayGrading`).
+Resolution/Ray.lean (`rayAlgebra`, `rayGrading`).
 
 STATUS 2026-12-11: drafted by an AI assistant; compiles locally (draft).  Nothing here counts as
 verified until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Witness.CoreRing
-public import QHKernels.RouteC.Ray
+public import QHKernels.Resolution.Ray
 
 @[expose] public section
 

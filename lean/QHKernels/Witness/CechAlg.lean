@@ -10,7 +10,7 @@ STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here coun
 until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Spec.ProjCohAlg
-public import QHKernels.RouteC.Ray
+public import QHKernels.Resolution.Ray
 
 @[expose] public section
 

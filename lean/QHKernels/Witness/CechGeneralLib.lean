@@ -17,9 +17,9 @@ until `verify.sh --strict` passes in CI on main.
 * `cechTensor_injective`: `ℚ ⊗_ℤ ℚ → ℚ` is injective.
 * `cechLocPhi`: the embeddings `ℤ[1/x_σ] → ℚ` of the localised modules, with image `cechA`.
 -/
-public import QHKernels.CechRees.General
-public import QHKernels.CechRees.GeneralCone
-public import QHKernels.RationalO.LocAmb
+public import QHKernels.Foundations.CechRees.General
+public import QHKernels.Foundations.CechRees.GeneralCone
+public import QHKernels.StructureSheaf.LocAmb
 
 @[expose] public section
 

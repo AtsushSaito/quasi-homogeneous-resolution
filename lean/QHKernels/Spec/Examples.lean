@@ -6,7 +6,7 @@ Spec/Examples.lean — statement drafts for task T059: a SINGULAR example of the
 grading and with weighted gradings.
 
 STATUS 2026-12-10: drafted by AI, unreviewed.  Compiles.  Proof drafts for the six propositions are
-in QHKernels/Examples/A1*.lean (they compile locally; draft, not verified).
+in QHKernels/Examples/Basic/A1*.lean (they compile locally; draft, not verified).
 
 Why this file exists.  The audit T058 noted that `QHSetting` had been exhibited only for
 polynomial rings, where `StatementMSchemeIsoOffVertex` is trivial (`X' = Spec R`).  The statements
