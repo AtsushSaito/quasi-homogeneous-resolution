@@ -17,8 +17,8 @@ until `verify.sh --strict` passes in CI on main.
 * `ciPiece_eq_natPieceInt`: the image pieces are the pieces `natPieceInt 𝒜` of the grading.
 -/
 public import QHKernels.CompleteIntersection.Restrict
-public import QHKernels.CechRees.Monomial
-public import QHKernels.RationalO.HypTop
+public import QHKernels.Foundations.CechRees.Monomial
+public import QHKernels.StructureSheaf.HypTop
 
 @[expose] public section
 

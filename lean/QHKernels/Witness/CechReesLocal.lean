@@ -17,9 +17,9 @@ STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here coun
 until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Witness.CechReesPoly
-public import QHKernels.CechRees.Monomial
-public import QHKernels.CechRees.ReesLocal
-public import QHKernels.CechRees.ReesDegreeZero
+public import QHKernels.Foundations.CechRees.Monomial
+public import QHKernels.Foundations.CechRees.ReesLocal
+public import QHKernels.Foundations.CechRees.ReesDegreeZero
 
 @[expose] public section
 

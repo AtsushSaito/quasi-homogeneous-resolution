@@ -799,3 +799,21 @@ printed "FAIL: leanchecker rejected QHKernels" with no message while Macaulay2 a
 the same replay passes when run alone. These were resource failures, not rejections.
 CI: run 48666092347 on 068ba96 FAILED (runner shutdown signal during the replay step). GitHub's standard
 runner has 16 GB, less than the 19.3 GB the root replay needs: see T071.
+
+## 2026-12-12 — T070: front door, ω definitions moved to the statement side, folders by mathematical unit (draft)
+- Coupling: the ω definitions (canonicalModule etc.) moved from the proof file Omega/Defs.lean to the new
+  statement file Spec/OmegaDefs.lean; names and namespaces unchanged. No statement file imports a proof file
+  any more (the gate prints no "SPEC IMPORTS" line).
+- Front door: Spec/Main.lean (imports + docstring listing the headline Props with file, meaning, paper letter);
+  lean/ARCHITECTURE.md (layers, dependency rule, folder table, how to check a headline claim).
+- Cohesion: proof folders regrouped by unit with git mv, imports rewritten, no namespace or declaration renamed:
+  Resolution/ (was RouteC), StructureSheaf/ (RationalO), TopForms/{Hypersurface,Chain,ProjStart,StepRoot,
+  StepFine,General}/ (RationalOmega, RationalOmega2..5, GeneralOmega), Bridge/ (OmegaDuality),
+  Foundations/ (SchemeCoh, ProjCoh, ProjProper, CechRees, GradedCech, GradedDuality, Differentials = Omega),
+  Examples/{Basic,Rational,Tests,Independent}/, Early/ (StackyFan, SemiQH, Rees, Solution). Statement files
+  stay flat under Spec/; only comments pointing at the moved folders changed in 16 of them.
+- Done by a subagent that was cut off by a network error after the gate; committed by the orchestrator.
+Gate (draft, worktree, read from the output file), exit 0: `coverage: 297 targets proved / 300 propositions
+stated`, `replay: leanchecker accepted 355 modules`, `non-vacuity: 261 witnesses / 261 target propositions with
+hypotheses`, `DRAFT PASS: 297 targets (not yet 'verified': spec review pending)`.
+(297 counts targets.txt lines; one Prop is listed twice, so 296 distinct Props are proved — see T075.)

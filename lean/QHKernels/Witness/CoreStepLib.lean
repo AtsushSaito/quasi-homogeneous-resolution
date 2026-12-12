@@ -7,7 +7,7 @@ Witness/CoreStep.lean.
 Instance.  `k = ℚ`, `A = ℚ[x₀, x₁]` graded by `ℤ` with weights `(2, 1)`, `r = 2`,
 `ω : ℤ → ZMod 2` the reduction.  The points of `x₁ = 0` (outside the origin) have stabiliser `μ₂`;
 the step is the weighted blow-up of that locus, `A″ = ℚ[x₀, x₁t, t⁻²] ⊆ A[t, t⁻¹]`.  The model
-`(B, ℬ, φ)` is the one constructed in RouteC/StepExists.lean.
+`(B, ℬ, φ)` is the one constructed in Resolution/StepExists.lean.
 
 Facts proved here: `B` is a domain; the elements `τ″` and `y_i`; `y₁ ∉ (τ″)` (a point of the
 exceptional divisor off the strict transform of `x₁ = 0`); the ideal `P₀ = ker (x₁ ↦ 0)` has
@@ -17,8 +17,8 @@ STATUS 2026-12-11: drafted by an AI assistant; compiles locally (draft).  Nothin
 verified until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Witness.CoreRing
-public import QHKernels.RouteC.StepExists
-public import QHKernels.RouteC.StepBelow
+public import QHKernels.Resolution.StepExists
+public import QHKernels.Resolution.StepBelow
 public import Mathlib.Algebra.MonoidAlgebra.NoZeroDivisors
 public import Mathlib.Algebra.Polynomial.Div
 

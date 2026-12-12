@@ -16,9 +16,9 @@ The instances are the `A_1` cone `R = ℚ[x, y, z]/(x y − z²)` with the weigh
 Auxiliary facts are in the namespace `QHKernels.Witness.Model`.
 -/
 public import QHKernels.Witness.ModelLib
-public import QHKernels.RouteC.M2Main
-public import QHKernels.RouteC.M5Proj
-public import QHKernels.ProjProper
+public import QHKernels.Resolution.M2Main
+public import QHKernels.Resolution.M5Proj
+public import QHKernels.Foundations.ProjProper
 
 @[expose] public section
 

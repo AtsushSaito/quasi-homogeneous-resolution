@@ -18,7 +18,7 @@ STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Witness.CechReesLocal
 public import QHKernels.Spec.RationalOmega4Step
-public import QHKernels.RouteC.ReesDescent
+public import QHKernels.Resolution.ReesDescent
 public import Mathlib.RingTheory.Kaehler.Polynomial
 
 @[expose] public section

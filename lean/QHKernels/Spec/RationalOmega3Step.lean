@@ -15,7 +15,7 @@ degree `(c, n) ∈ ZMod r × ℤ` of a weighted Rees algebra, a subgroup given b
 Every other `def` is a `Prop` statement.
 
 WHAT HAS A PROOF DRAFT AND WHAT HAS NOT (2026-12-10; "proof draft" = compiles locally).
-With a proof draft in QHKernels/RationalOmega3/Step*.lean:
+With a proof draft in QHKernels/TopForms/ProjStart/Step*.lean:
   `EtaleKaehlerBasis`, `ReesEtaleTopFormEquiv`, `ReesOmegaCechLocalModel`,
   `ReesOmegaLocalDegreeZero`, `KaehlerTopAwayEquiv`, `KaehlerTopAwayPiece`.
 Stated without a proof draft when this file was written; a proof draft registered since then is
@@ -48,9 +48,9 @@ Statements.
 
 Not stated (needed for `RouteCStepOmegaCechIff`, after the statements above): the multigraded
 forms of Lemma K-ω and of Lemma 5.4 for the localisations `A_{h_σ}` of a stage (the analogue of
-`stepK_exact` of RationalO/StepK.lean; the cut from `t`-degree `0` to multidegree `0`); the
+`stepK_exact` of StructureSheaf/StepK.lean; the cut from `t`-degree `0` to multidegree `0`); the
 comparison of the Čech complex on the products `h_α y_β` with the double complex ((T3) for the
-modules of top differentials; the analogue of RationalO/Chain.lean); that
+modules of top differentials; the analogue of StructureSheaf/Chain.lean); that
 `⋀^{d+2} Ω_{A″/k}` is killed by powers of the ray generators of the next stage.
 -/
 public import QHKernels.Spec.RationalOmega2

@@ -8,6 +8,9 @@ except `QHKernels/Spec.lean`. By the rules of this project (`CLAUDE.md`) nothing
 The Lean code (about 69,000 lines, 353 modules) was written by AI agents (Claude). Goals, rules and
 the acceptance gate were set by a human. See "How AI was used" below.
 
+**Start here:** `QHKernels/Spec/Main.lean` lists the headline statements; `ARCHITECTURE.md` explains
+how the library is organised.
+
 ## What is stated and proved
 
 Setting. `k` is a field of any characteristic. `R` is a finitely generated `ℕ`-graded `k`-algebra
@@ -57,7 +60,7 @@ which is a domain, with `R₀ = k`, and whose punctured spectrum `Spec R ∖ {ve
    | `x² + y³ + z⁷`, `d = 42 ≥ 41` | 2, 3, 7 invertible | not all vanish |
 
 Cohomology means Mathlib's sheaf cohomology (`Sheaf.H'`) of the underlying abelian sheaf on the
-whole of `X′`. `ω` is the sheafification of `U ↦ ⋀^D Ω_{Γ(U)/k}` (`QHKernels/Omega/Defs.lean`).
+whole of `X′`. `ω` is the sheafification of `U ↦ ⋀^D Ω_{Γ(U)/k}` (`QHKernels/Spec/OmegaDefs.lean`).
 
 ## What is *not* stated
 
@@ -104,11 +107,12 @@ The gate
 
 ## How to read the statements
 
-A reader who wants to check *what* is claimed needs about 300 lines:
+A reader who wants to check *what* is claimed should start with `QHKernels/Spec/Main.lean`
+(one page: the headline statements, where they are, what they mean), then read about 300 lines:
 
 1. `QHKernels/Spec/StatementM.lean` — `puncturedSpec`, `QHSetting`, the resolution statements.
 2. `QHKernels/Spec/SchemeCoh.lean` — `structureModule`, `CohomologyVanishesOn`.
-3. `QHKernels/Omega/Defs.lean` — `Omega.canonicalModule`.
+3. `QHKernels/Spec/OmegaDefs.lean` — `Omega.canonicalModule`.
 4. `QHKernels/Spec/RationalO.lean` — `RouteCTheoremO`, `HypersurfaceRationalO`.
 5. `QHKernels/Spec/RationalOmega.lean` — `HypersurfaceRationalOmega`, `HypersurfaceRationalBoth`.
 6. `QHKernels/Spec/GeneralOmega.lean`, `QHKernels/Spec/OmegaDuality.lean`,
@@ -126,25 +130,24 @@ A mathematical account, with references and the relation to known results, is in
 `A ↦ A″` (a weighted extended Rees algebra along the fixed locus of a cyclic stabiliser) on
 multigraded rings until the torus action is free, then take `Proj` of a ray subring.
 
-| directory under `QHKernels/` | content |
+| directory under `QHKernels/` | mathematical unit |
 |---|---|
-| `Spec.lean`, `Spec/` | all statements (`def X : Prop`) |
-| `RouteC/` | the resolution: units, free quotients, the step, weighted Rees algebras, termination |
-| `SchemeCoh/`, `ProjCoh/` | sheaf cohomology, Čech criterion, cohomology of `Proj` |
-| `CechRees/` | Čech complexes of localisations; invariance under one step ("Lemma K") |
-| `GradedCech/`, `GradedDuality/` | graded local cohomology of polynomial rings and hypersurfaces |
-| `RationalO/` | statement 2 and the structure-sheaf half of statement 3 |
-| `Omega/` | Kähler differentials and the canonical sheaf |
-| `RationalOmega/`, `RationalOmega2/` … `RationalOmega5/` | the `ω` half of statement 3 |
-| `GeneralOmega/`, `OmegaDuality/`, `CompleteIntersection/` | statements 4–6 |
-| `Examples/`, `ExamplesRational/` | the examples |
-| `Tests/` | general theorems applied to concrete rings (E₈ in every characteristic, cones, one example traced through every step) |
-| `TestsIndependent/` | the same cohomology computed a second way from Mathlib only (Mayer–Vietoris): cubic cone `H¹ ≠ 0`, `A₁` cone `H¹ = 0` |
-| `Witness/` | non-vacuity witnesses |
-| `StackyFan/`, `SemiQH.lean`, `Rees.lean`, `Solution.lean` | earlier, independent results |
+| `Spec/Main.lean` | **start here**: the seven headline statements, with file:line and paper theorem |
+| `Spec.lean`, `Spec/` | all statements (`def X : Prop`), and the constructions they need (`Spec/OmegaDefs.lean`) |
+| `Resolution/` | Theorem A: the construction of `X′` (units, free quotients, the step, weighted Rees algebras, termination) |
+| `StructureSheaf/` | Theorem B: the `𝒪` side (start, step, chain, hypersurfaces) |
+| `TopForms/` | Theorem C: the `ω` side — `Hypersurface/` (canonical module of a hypersurface), `ProjStart/` (Proj charts and the start), `StepRoot/` and `StepFine/` (one step of the construction), `Chain/` (assembly along the construction), `General/` (the general statement) |
+| `Bridge/` | Theorem D and Corollary E (`ρ`, Gorenstein/CM type); for complete intersections the residue map `ρ` and the combined statement of Theorem F (`CIMain.lean`); the two-quadrics example |
+| `CompleteIntersection/` | Theorem F, `𝒪` side: local cohomology of complete intersections |
+| `Foundations/` | tools used by several units: `SchemeCoh/` (sheaf cohomology, Čech criterion), `ProjCoh/` (cohomology of `Proj`), `CechRees/` (Čech complexes of localisations, "Lemma K"), `GradedCech/`, `GradedDuality/` (graded local cohomology), `Differentials/` (Kähler differentials, exterior powers), `ProjProper.lean` |
+| `Examples/` | `Basic/`, `Rational/` (the examples), `Tests/` (general theorems applied to concrete rings: E₈ in every characteristic, cones, one example traced through every step), `Independent/` (the same cohomology computed a second way from Mathlib only, Mayer–Vietoris) |
+| `Witness/` | non-vacuity witnesses (one concrete object satisfying all hypotheses of a statement) |
+| `Early/` | earlier results not used by the headline theorems (`StackyFan/`, `SemiQH.lean`, `Rees.lean`, `Solution.lean`: proofs of `Spec.lean`) |
 
-Directory names such as `RationalOmega2` … `5` and file prefixes `M2`, `M5` record the order of
-work, not the content; a re-organisation by content is planned.
+Folders are named by mathematical unit (2026-12-12).  Namespaces were NOT renamed, so that the
+theorem names in `targets.txt` stay valid: e.g. the files in `TopForms/StepFine/` declare
+`QHKernels.RationalOmega5.*`, those in `Resolution/` declare `QHKernels.RouteC.*`.  See
+`ARCHITECTURE.md` for the layers and the dependency rule.
 
 ## Trust base
 

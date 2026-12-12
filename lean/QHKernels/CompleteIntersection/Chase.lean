@@ -14,7 +14,7 @@ until `verify.sh --strict` passes in CI on main.
 * `SESData`, `exact_of_ses`, `coboundary_of_ses`: the diagram chases for `0 → G₁ → G → G₂ → 0`.
 * `exact_iff_of_iso`: transport of exactness along isomorphisms matching the pieces.
 -/
-public import QHKernels.CechRees.Complex
+public import QHKernels.Foundations.CechRees.Complex
 
 @[expose] public section
 

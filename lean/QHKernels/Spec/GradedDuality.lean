@@ -5,7 +5,7 @@ Spec/GradedDuality.lean — statement drafts for graded local duality over a wei
 ring, at the level of graded pieces and dimensions (docs/notes-ja/rationality-route-c-2026-12-10.md,
 T4, T7, (S-Hyp); lean/PLAN-rationality.md, package W4 and the sharp form of G3/G4).
 
-STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/GradedDuality/*.lean
+STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts are in QHKernels/Foundations/GradedDuality/*.lean
 (they compile locally; draft, not verified).
 
 Setting.  `k` a field (any characteristic), `P = k[x_1..x_N] = MvPolynomial (Fin N) k`,

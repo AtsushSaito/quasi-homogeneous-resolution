@@ -7,8 +7,8 @@ Witness/DualQuadrics.lean — non-vacuity witness (gate step 8 of scripts/verify
 
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
-public import QHKernels.Examples.A1Grading
-public import QHKernels.OmegaDuality.ExampleQuadrics
+public import QHKernels.Examples.Basic.A1Grading
+public import QHKernels.Bridge.ExampleQuadrics
 
 @[expose] public section
 

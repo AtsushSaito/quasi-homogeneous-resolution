@@ -22,10 +22,10 @@ Auxiliary facts are in the namespace `QHKernels.Witness.Om5`.
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Spec.RationalOmega5Step
-public import QHKernels.RationalOmega5.FineRootGraded
-public import QHKernels.RouteC.ReesDescent
-public import QHKernels.RouteC.ReesFixed
-public import QHKernels.RouteC.ReesBaseChange
+public import QHKernels.TopForms.StepFine.FineRootGraded
+public import QHKernels.Resolution.ReesDescent
+public import QHKernels.Resolution.ReesFixed
+public import QHKernels.Resolution.ReesBaseChange
 public import Mathlib.RingTheory.Kaehler.Polynomial
 
 @[expose] public section

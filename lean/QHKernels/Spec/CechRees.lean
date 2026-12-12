@@ -9,7 +9,7 @@ rings only.
 STATUS: drafted by AI, unreviewed.  Compiles.  Proof drafts for `LocCechDSq`,
 `PolyCechExactBelowTop`, `PolyCechExactTop`, `KMonoExact`, `KMonoDegreeZero`,
 `PolyCechTopNotExact`, `LocCechExactOfLocal` and `ReesCechExactOfLocal` are in
-QHKernels/CechRees/*.lean (they compile locally; draft).
+QHKernels/Foundations/CechRees/*.lean (they compile locally; draft).
 `ReesCechLocalModel` and `ReesCechDegreeZero` had no proof draft when this file was written; a
 proof draft registered since then is listed in `lean/targets.txt`.
 

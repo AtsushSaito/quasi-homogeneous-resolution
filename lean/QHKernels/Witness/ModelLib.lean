@@ -16,11 +16,11 @@ Content.  Over `k = ℚ`:
 All names are in the namespace `QHKernels.Witness.Model`.
 * General facts about valid stages (`exists_ray_ne_zero`, `bot_mem_good`, `one_lt_step_n`).
 -/
-public import QHKernels.RouteC.ModelMain
-public import QHKernels.Examples.A1Main
-public import QHKernels.Examples.A1Grading
-public import QHKernels.Examples.A1Weighted
-public import QHKernels.ExamplesRational.Main
+public import QHKernels.Resolution.ModelMain
+public import QHKernels.Examples.Basic.A1Main
+public import QHKernels.Examples.Basic.A1Grading
+public import QHKernels.Examples.Basic.A1Weighted
+public import QHKernels.Examples.Rational.Main
 
 @[expose] public section
 

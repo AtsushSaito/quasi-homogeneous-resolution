@@ -12,7 +12,7 @@ Instances used: the `A_1` cone `ℚ[x, y, z] / (x y − z²)` with the standard 
 
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
-public import QHKernels.ExamplesRational.Main
+public import QHKernels.Examples.Rational.Main
 
 @[expose] public section
 

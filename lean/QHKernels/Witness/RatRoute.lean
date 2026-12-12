@@ -17,19 +17,19 @@ STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Witness.ModelLib
 public import QHKernels.Witness.RatA1
-public import QHKernels.RationalO.Reach
-public import QHKernels.RationalO.TheoremO
-public import QHKernels.RationalO.HypTop
-public import QHKernels.RationalOmega.HypOmega
-public import QHKernels.RationalOmega2.Assemble
-public import QHKernels.RationalOmega3.Start
-public import QHKernels.RationalOmega3.RadicalIff
+public import QHKernels.StructureSheaf.Reach
+public import QHKernels.StructureSheaf.TheoremO
+public import QHKernels.StructureSheaf.HypTop
+public import QHKernels.TopForms.Hypersurface.HypOmega
+public import QHKernels.TopForms.Chain.Assemble
+public import QHKernels.TopForms.ProjStart.Start
+public import QHKernels.TopForms.ProjStart.RadicalIff
 public import QHKernels.Spec.RationalOmega3Proj
-public import QHKernels.ProjCoh.RayProj
-public import QHKernels.RouteC.M2Rees
-public import QHKernels.RouteC.Ray
-public import QHKernels.RouteC.ModelStart
-public import QHKernels.RationalOmega3.StartKaehler
+public import QHKernels.Foundations.ProjCoh.RayProj
+public import QHKernels.Resolution.M2Rees
+public import QHKernels.Resolution.Ray
+public import QHKernels.Resolution.ModelStart
+public import QHKernels.TopForms.ProjStart.StartKaehler
 
 @[expose] public section
 

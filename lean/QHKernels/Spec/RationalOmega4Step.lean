@@ -10,7 +10,7 @@ ring in the parameter (`A′` over `k[τ]`, `A″` over `k[τ″]`), the input o
 STATUS: drafted by AI, unreviewed.
 
 Reviewing burden.  No auxiliary definition; every `def` is a `Prop` statement.  Both have a
-proof draft (compiles locally) in QHKernels/RationalOmega4/StepTau*.lean.
+proof draft (compiles locally) in QHKernels/TopForms/StepRoot/StepTau*.lean.
 
 Statements.
 * `ReesFormallySmoothOverTau` — `k` any commutative ring, `A` a smooth `ZMod r`-graded

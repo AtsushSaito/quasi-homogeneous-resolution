@@ -8,8 +8,8 @@ STATUS: drafted by an AI assistant; compiles locally (draft).  Nothing here coun
 until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Spec.GradedDuality
-public import QHKernels.ExamplesRational.Main
-public import QHKernels.GradedDuality.PolyTop
+public import QHKernels.Examples.Rational.Main
+public import QHKernels.Foundations.GradedDuality.PolyTop
 
 @[expose] public section
 

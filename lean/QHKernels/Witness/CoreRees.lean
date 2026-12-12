@@ -14,8 +14,8 @@ STATUS 2026-12-11: drafted by an AI assistant; compiles locally (draft).  Nothin
 verified until `verify.sh --strict` passes in CI on main.
 -/
 public import QHKernels.Witness.CoreRing
-public import QHKernels.RouteC.ReesFixed
-public import QHKernels.RouteC.ReesSmooth
+public import QHKernels.Resolution.ReesFixed
+public import QHKernels.Resolution.ReesSmooth
 
 @[expose] public section
 

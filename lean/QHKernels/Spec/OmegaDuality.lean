@@ -5,7 +5,7 @@ Spec/OmegaDuality.lean — statement drafts: the "Gorenstein-type" bridge from t
 condition of Spec/GeneralOmega.lean to the Čech complex (local cohomology) of `R` itself, for a
 GENERAL graded ring `R`, and its corollaries.
 
-STATUS: drafted by AI, unreviewed.  Proof drafts are in QHKernels/OmegaDuality/ (they compile
+STATUS: drafted by AI, unreviewed.  Proof drafts are in QHKernels/Bridge/ (they compile
 locally; draft, not verified).
 
 Reviewing burden.  One abbreviation that is a `Prop` with parameters (`TopFormGenerator`); every

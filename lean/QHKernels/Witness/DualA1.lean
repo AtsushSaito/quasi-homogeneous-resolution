@@ -20,7 +20,7 @@ No witness is degenerate.
 STATUS: drafted by an AI assistant; compiles locally (draft).
 -/
 public import QHKernels.Witness.CIA1
-public import QHKernels.OmegaDuality.CIMain
+public import QHKernels.Bridge.CIMain
 
 @[expose] public section
 

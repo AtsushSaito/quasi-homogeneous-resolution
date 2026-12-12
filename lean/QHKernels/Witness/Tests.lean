@@ -11,9 +11,9 @@ exponent zero in `k`; `ZMod 2`, `ZMod 3` or `ℚ` for the closed instances; the 
 with weights `(1, 3, 2)` and `(1, 1, 1)` (Witness/ModelLib.lean) for the chains.  No degenerate
 instance.
 -/
-public import QHKernels.Tests.Instances
-public import QHKernels.Tests.Chain
-public import QHKernels.Tests.ByHandO
+public import QHKernels.Examples.Tests.Instances
+public import QHKernels.Examples.Tests.Chain
+public import QHKernels.Examples.Tests.ByHandO
 public import QHKernels.Witness.ModelLib
 public import Mathlib.Algebra.Field.ZMod
 

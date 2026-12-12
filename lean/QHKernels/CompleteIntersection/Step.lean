@@ -16,7 +16,7 @@ until `verify.sh --strict` passes in CI on main.
 * `cechRegularElementStep : Spec.CechRegularElementStep`.
 -/
 public import QHKernels.CompleteIntersection.Chase
-public import QHKernels.RationalOmega2.Transfer
+public import QHKernels.TopForms.Chain.Transfer
 public import QHKernels.Spec.CompleteIntersection
 
 @[expose] public section

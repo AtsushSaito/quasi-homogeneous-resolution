@@ -19,7 +19,7 @@ this file.
 Reviewing burden.  Only `def`s; the only definition that is not a `Prop` is `rayProjMap ℬ ψ`, the
 composite `Proj ℬ → Spec ℬ_0 → Spec R` for a ring map `ψ : R → ℬ_0` (no proof inside).
 `awayCechRes` and `AwayCechExactAt` are in Spec/CechCompare.lean.
-The ray subring is NOT constructed here (its grading needs proofs: RouteC/Ray.lean,
+The ray subring is NOT constructed here (its grading needs proofs: Resolution/Ray.lean,
 `rayGrading.gradedAlgebra`).  As in Spec/RouteCRay.lean it is characterised: the statements are
 for EVERY ℕ-graded `k`-algebra `(S, ℬ)` with `φ : S → A` satisfying `IsRaySubring 𝒜 χ ℬ φ`, and
 every `ψ : R → ℬ_0` with `φ ∘ ψ = θ` (there is exactly one such `ψ`, `φ` being injective;

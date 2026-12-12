@@ -13,7 +13,7 @@ other `def` is a `Prop`.  No proof inside (the term `Nat.le_add_left 2 2 : 2 ≤
 argument of `ciMinor`).
 
 WHAT HAS A PROOF DRAFT AND WHAT HAS NOT ("proof draft" = compiles locally).
-With a proof draft in QHKernels/OmegaDuality/ExampleQuadrics.lean:
+With a proof draft in QHKernels/Bridge/ExampleQuadrics.lean:
 * `TwoQuadricsJacobian` — the Jacobian condition: a power of every `x̄_i` lies in the ideal of the
   bordered minors (`ciMinor`) of the two quadrics.  No hypothesis.
 * `TwoQuadricsOmegaCechIff` — for every grading of `R` with `x̄_i` of degree `1`: the degree-`n`
